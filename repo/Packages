@@ -3389,17 +3389,17 @@ Name: EmojiPort (iOS 10.0-11.4)
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojiport_10.json
 
 Package: com.ps.emojiportwt
-Version: 1.4.4
+Version: 1.4.5
 Architecture: iphoneos-arm
 Maintainer: PoomSmart
 Installed-Size: 304
 Depends: firmware (>= 10.0), firmware (<< 12.0), com.ps.emojiattributes (>= 1.4.5), com.ps.emojilibrary (>= 1.6.1), com.ps.emojiport10resources (>= 1.9.0)
 Conflicts: com.ps.emoji10wt
-Filename: ./debs/emojiport/com.ps.emojiportwt_1.4.4_iphoneos-arm.deb
-Size: 14872
-MD5sum: 2119f58ede62b2c0a371143587c87676
-SHA1: 08c2d79de4a668d8570c43886194aaea479a39e1
-SHA256: 34fcbadceb93da1a211a44a2bbfef3cf12709abe0602cf1f98e877379efa82ad
+Filename: ./debs/emojiport/com.ps.emojiportwt_1.4.5_iphoneos-arm.deb
+Size: 14976
+MD5sum: a54366699cb9c7c46abdf9b58b69a9f6
+SHA1: ed77848ee1b52d26cd31122db654bb7065597f3c
+SHA256: 521150e7f60230e2861db15af035b277ca008aa6207e28b70582267be02690ac
 Section: Tweaks
 Description: Latest emojis for iOS 10.0-11.4
 Author: PoomSmart

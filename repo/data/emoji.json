@@ -222,7 +222,7 @@
     "ios": "[10.0, 11.4.1]!",
     "changes": [
       {
-        "version": "1.4.4",
+        "version": "1.4.5",
         "details": [
           "Fixed emoji keyword search to use LocaleData_16",
           "Depends on EmojiPort Resources (iOS 10+) 1.9.0+"
