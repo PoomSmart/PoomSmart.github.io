@@ -220,7 +220,7 @@
       },
       {
         "version": "0.0.3",
-        "details": "Fixed crash in some processes"
+        "details": "Fixed crashing in some processes"
       },
       {
         "version": "0.0.2",
@@ -235,6 +235,10 @@
     "description": "<p>Backports latest SF Symbols to your device.</p><br/><p>For developers who want to benefit from the latest SF Symbols in their app, include <code>com.ps.sfsymbols</code> in your control file.</p><br/><p>There are two SFSymbols packages that have to be used together:</p>",
     "extra_content": "<ol><li><b>SFSymbols</b>: Makes the system uses SF Symbols from SFSymbolAssets package</li><li><b>SFSymbolsAssets</b>: Contains the actual SF Symbols assets, will be updated when the newer version came out (usually with iOS update)</li></ol>",
     "changes": [
+      {
+        "version": "1.2.1",
+        "details": "Fixed crashing on iOS 17+"
+      },
       {
         "version": "1.2.0",
         "details": "Improved iOS 13 - 14 support"

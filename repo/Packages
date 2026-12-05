@@ -7925,6 +7925,42 @@ Depiction: https://poomsmart.github.io/repo/depictions/sfsymbols.html
 Name: SFSymbols
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/sfsymbols.json
 
+Package: com.ps.sfsymbols
+Version: 1.2.1
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 204
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), firmware (<< 18.0), com.ps.sfsymbolsassets
+Filename: ./debs/backport/com.ps.sfsymbols_1.2.1_iphoneos-arm.deb
+Size: 18756
+MD5sum: 340eaf5f9c171da8abe3c949b1d5ca8e
+SHA1: 27ea1fa22e10ca347e285ad5cc4d9da37f83c4cc
+SHA256: 99e5c4b3939746eb7e105b7945a94d7644f1c149744eb8a4d34833931a5c6f9e
+Section: Tweaks
+Description: Backports latest SF Symbols to older iOS versions.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/sfsymbols.html
+Name: SFSymbols
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/sfsymbols.json
+
+Package: com.ps.sfsymbols
+Version: 1.2.1
+Architecture: iphoneos-arm64
+Maintainer: PoomSmart
+Installed-Size: 204
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), firmware (<< 18.0), com.ps.sfsymbolsassets
+Filename: ./debs/backport/com.ps.sfsymbols_1.2.1_iphoneos-arm64.deb
+Size: 17210
+MD5sum: 7b7423c95fbb460fdc1202ca5933af8a
+SHA1: 9fe247062bd819f5ee704a0d684cbba93c350776
+SHA256: af7582a5b8c9d255a6502945654068e64feea1e019b9571aabf18c557dbaf0db
+Section: Tweaks
+Description: Backports latest SF Symbols to older iOS versions.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/sfsymbols.html
+Name: SFSymbols
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/sfsymbols.json
+
 Package: com.ps.sfsymbolsassets
 Version: 18.6
 Architecture: iphoneos-arm64
