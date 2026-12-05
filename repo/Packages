@@ -1063,10 +1063,10 @@ Maintainer: PoomSmart
 Installed-Size: 344
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 7.0), com.opa334.altlist (>= 1.0.4)
 Filename: ./debs/app/com.ps.cahighfps_1.5.0_iphoneos-arm64.deb
-Size: 8622
-MD5sum: 09730f2a0ea65ea6af83145c15970930
-SHA1: f545f603a216af542213c3d9f115bc1d45ff9c2a
-SHA256: f5b2525d382d6148fe558d5f59ae8728be6a239409fb0af57e2a5787d448aa2a
+Size: 8602
+MD5sum: 6d0ede6308d8588a9222d0b3c5261462
+SHA1: 08ccb68584977fcfe6750341fb1b632d9b4584d3
+SHA256: 664ceb7d738bcc4287a3020ad4e52e4ea33cf7bb14c03a2ec1e3ed6e9553aef4
 Section: Tweaks
 Description: Makes CoreAnimation, Metal, and OpenGL apps use the highest available FPS, or a custom rate.
 Author: PoomSmart
@@ -1081,10 +1081,10 @@ Maintainer: PoomSmart
 Installed-Size: 408
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 7.0), com.opa334.altlist (>= 1.0.4)
 Filename: ./debs/app/com.ps.cahighfps_1.5.0_iphoneos-arm.deb
-Size: 11878
-MD5sum: 185f560735ba9f90cbade16f48724ce9
-SHA1: 5581d49e873ba4d1afb18f56d5acb7f81cc18558
-SHA256: b64e50fa64bb9644c95ef07f04d313ecac42d8796806bc5b1a17c88f7bea9df9
+Size: 11864
+MD5sum: 4b25abc227c7caa5eb84d7dd2d3c89c1
+SHA1: 781586f63759ba31481832efa3bf090a8e22fb3e
+SHA256: 8885f418510834559a5137fd9f6609222125f68662730d9bcc44663859a0796d
 Section: Tweaks
 Description: Makes CoreAnimation, Metal, and OpenGL apps use the highest available FPS, or a custom rate.
 Author: PoomSmart
