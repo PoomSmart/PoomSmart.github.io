@@ -7968,10 +7968,10 @@ Maintainer: PoomSmart
 Installed-Size: 204
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), firmware (<< 18.0), com.ps.sfsymbolsassets
 Filename: ./debs/backport/com.ps.sfsymbols_1.2.1_iphoneos-arm.deb
-Size: 18756
-MD5sum: 340eaf5f9c171da8abe3c949b1d5ca8e
-SHA1: 27ea1fa22e10ca347e285ad5cc4d9da37f83c4cc
-SHA256: 99e5c4b3939746eb7e105b7945a94d7644f1c149744eb8a4d34833931a5c6f9e
+Size: 18722
+MD5sum: 364cbddb3bceaa2b916d466a9546d3f4
+SHA1: d42b8e7d4f37ef577ad119c2a5086bc271af0cf8
+SHA256: 162b661ff6530668629622bfacfd293483ce8a944c27dab5729ad2ef978df8e6
 Section: Tweaks
 Description: Backports latest SF Symbols to older iOS versions.
 Author: PoomSmart
@@ -7986,10 +7986,10 @@ Maintainer: PoomSmart
 Installed-Size: 204
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), firmware (<< 18.0), com.ps.sfsymbolsassets
 Filename: ./debs/backport/com.ps.sfsymbols_1.2.1_iphoneos-arm64.deb
-Size: 17210
-MD5sum: 7b7423c95fbb460fdc1202ca5933af8a
-SHA1: 9fe247062bd819f5ee704a0d684cbba93c350776
-SHA256: af7582a5b8c9d255a6502945654068e64feea1e019b9571aabf18c557dbaf0db
+Size: 17048
+MD5sum: e5aa5bded75f04445a7c22dda8c9bbaa
+SHA1: 2c415eff477ff0f165b35628567144e7061fad60
+SHA256: 32f71a47431b4eb4d24ea143bdd7e5bd29ccc7a43ad8387f056cc880ce1e3c89
 Section: Tweaks
 Description: Backports latest SF Symbols to older iOS versions.
 Author: PoomSmart
