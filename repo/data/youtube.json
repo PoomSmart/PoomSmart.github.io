@@ -592,8 +592,11 @@
     "description": "<p>A helper tweak to add buttons on YouTube's video overlay.</p>",
     "changes": [
       {
-        "version": "2.3.11",
-        "details": "Added fr localization"
+        "version": "2.3.12",
+        "details": [
+          "Fixed app crash on YouTube version 21.49.5 and higher (contributed by synistr)",
+          "Added fr localization"
+        ]
       },
       {
         "version": "2.3.10",

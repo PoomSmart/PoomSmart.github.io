@@ -16086,16 +16086,16 @@ Name: YTVideoOverlay
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytvideooverlay.json
 
 Package: com.ps.ytvideooverlay
-Version: 2.3.11
+Version: 2.3.12
 Architecture: iphoneos-arm64
 Maintainer: PoomSmart
 Installed-Size: 152
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 11.0)
-Filename: ./debs/youtube/ytvideooverlay/com.ps.ytvideooverlay_2.3.11_iphoneos-arm64.deb
-Size: 17192
-MD5sum: 0ce4856ce11e4c84600bd3e55e46679a
-SHA1: 710dd05bab88e17dafb503fda56fb75dfe1b88cd
-SHA256: 6fddaa832cdfb5543da0c8aa17fe7570c933a418aad2f6925628b306502816d0
+Filename: ./debs/youtube/ytvideooverlay/com.ps.ytvideooverlay_2.3.12_iphoneos-arm64.deb
+Size: 17146
+MD5sum: c59dc6f032dd2c21d424fd7f710da357
+SHA1: b225bee324a1cdbd7a7b0e61a6c2065c0057bacc
+SHA256: 6db7352651249bd355cb06682d076791dba7343b12a5a74acb678c34463b9bff
 Section: Tweaks
 Description: A helper tweak to add buttons on YouTube video overlay.
 Author: PoomSmart
@@ -16104,16 +16104,16 @@ Name: YTVideoOverlay
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytvideooverlay.json
 
 Package: com.ps.ytvideooverlay
-Version: 2.3.11
+Version: 2.3.12
 Architecture: iphoneos-arm
 Maintainer: PoomSmart
 Installed-Size: 136
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 11.0)
-Filename: ./debs/youtube/ytvideooverlay/com.ps.ytvideooverlay_2.3.11_iphoneos-arm.deb
-Size: 17246
-MD5sum: 261bed12cd437144885ecc3ae9e529d9
-SHA1: d30f2ab35f35deb26c9e7734d6a0efd8e5e1841c
-SHA256: a10faee29f8077fa09cf63897104dfe03937c8f604864e2e6c27df7778d00bde
+Filename: ./debs/youtube/ytvideooverlay/com.ps.ytvideooverlay_2.3.12_iphoneos-arm.deb
+Size: 17154
+MD5sum: 1c16ce06d14a5280942d839d7dff6f42
+SHA1: dc92f922738ee3f37520dae5bdb9d1934b178175
+SHA256: 9398b2182e525b372ae275b19c2489e68046757f96729623031a4921afd555fa
 Section: Tweaks
 Description: A helper tweak to add buttons on YouTube video overlay.
 Author: PoomSmart
