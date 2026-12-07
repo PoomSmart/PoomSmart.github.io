@@ -60,6 +60,15 @@
     "description": "<p>Provides polyfills for some JavaScript features that are not available on old iOS versions.</p><p>Check out this <a href=\"https://github.com/PoomSmart/Polyfills/blob/main/WKExperimentalFeatures.md\">page</a> for recommended experimental WebKit features to enable to further enhance web compatibility.</p><p>In 2025, iOS 15 and lower are considered \"old\". A lot of websites would outright stop working on these versions as they no longer provide necessary polyfills.</p>",
     "changes": [
       {
+        "version": "2.36.2",
+        "details": [
+          "Fixed polyfills not injecting on iOS 8 and 9, where only the first user script runs",
+          "A failing polyfill no longer stops the scripts that follow it",
+          "Fixed CSS.escape, reflect-metadata, postMessage options and ElementInternals throwing on older iOS (contributed by @ichitaso)",
+          "color-mix, media query ranges and CSS layers now inject only the rules they rewrite (contributed by @ichitaso)"
+        ]
+      },
+      {
         "version": "2.36.1",
         "details": "Fixed premature module resolution during concurrent imports (< 16.4, contributed by @joshrad-dev)"
       },
