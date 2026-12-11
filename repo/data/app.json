@@ -60,6 +60,10 @@
     "description": "<p>Provides polyfills for some JavaScript features that are not available on old iOS versions.</p><p>Check out this <a href=\"https://github.com/PoomSmart/Polyfills/blob/main/WKExperimentalFeatures.md\">page</a> for recommended experimental WebKit features to enable to further enhance web compatibility.</p><p>In 2025, iOS 15 and lower are considered \"old\". A lot of websites would outright stop working on these versions as they no longer provide necessary polyfills.</p>",
     "changes": [
       {
+        "version": "2.36.3",
+        "details": "Fixed Float16Array Symbol.toStringTag and receiver checks (< 18.2, contributed by @getBoolean)"
+      },
+      {
         "version": "2.36.2",
         "details": [
           "Fixed polyfills not injecting on iOS 8 and 9, where only the first user script runs",

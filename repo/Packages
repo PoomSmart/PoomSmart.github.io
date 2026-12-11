@@ -6958,6 +6958,42 @@ Depiction: https://poomsmart.github.io/repo/depictions/polyfills.html
 Name: Polyfills
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/polyfills.json
 
+Package: com.ps.polyfills
+Version: 2.36.3
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 2164
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 8.0), preferenceloader, com.ps.polyfillsregexp (>= 1.3.1), com.ps.customsecheaders | firmware (>= 16.4)
+Filename: ./debs/app/polyfills/com.ps.polyfills_2.36.3_iphoneos-arm.deb
+Size: 369728
+MD5sum: fde7601f4b100ac3ec0e8f5272c3d316
+SHA1: 398287b55d8d98e5444ea74844500a89d8b4ba30
+SHA256: 5c0f62cbc8a583cd7e97b5aedecdc7190397e559171026d4fa10509a58c995ff
+Section: Tweaks
+Description: Injects JavaScript Polyfills to iOS web views.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/polyfills.html
+Name: Polyfills
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/polyfills.json
+
+Package: com.ps.polyfills
+Version: 2.36.3
+Architecture: iphoneos-arm64
+Maintainer: PoomSmart
+Installed-Size: 1988
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 8.0), preferenceloader, com.ps.polyfillsregexp (>= 1.3.1), com.ps.customsecheaders | firmware (>= 16.4)
+Filename: ./debs/app/polyfills/com.ps.polyfills_2.36.3_iphoneos-arm64.deb
+Size: 316092
+MD5sum: 708cc14bef5cc12eaa02025eaa392b4b
+SHA1: 56c73d2479ffcac15da8064d9e9e7663156eedb1
+SHA256: b37080adabf5d976068cca0fba9fd0e8e31065cf6c170aad19f1f741b5f0e834
+Section: Tweaks
+Description: Injects JavaScript Polyfills to iOS web views.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/polyfills.html
+Name: Polyfills
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/polyfills.json
+
 Package: com.ps.polyfillscc
 Version: 1.0.0
 Architecture: iphoneos-arm
