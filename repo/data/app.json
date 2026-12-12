@@ -480,18 +480,6 @@
     ]
   },
   {
-    "file": "steamweblegacycompat",
-    "title": "SteamWebLegacyCompat",
-    "ios": "[14.1, 16.3.1]",
-    "description": "<p><b>NOTICE: The tweak has been deprecated. Use Reynard browser to access the website instead.</b></p><p>Makes Steam website more accessible on iOS 16.3 and lower by injecting JS with unsupported syntax removed.</p>",
-    "changes": [
-      {
-        "version": "1.0.1",
-        "details": "Fixed compatibility on iOS 14"
-      }
-    ]
-  },
-  {
     "file": "githublegacyfix",
     "title": "GitHub Legacy Fix",
     "ios": "[13.0, 16.0)",

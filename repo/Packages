@@ -8261,6 +8261,44 @@ Description: Flipswitch for SmartTap.
 Author: PoomSmart
 Name: SmartTap Flipswitch
 
+Package: com.ps.smoothcursor
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 152
+Depends: mobilesubstrate, firmware (>= 6.0)
+Conflicts: org.thebigboss.smoothcursor, com.ps.smoothcursorios13
+Replaces: org.thebigboss.smoothcursor, com.ps.smoothcursorios13
+Provides: org.thebigboss.smoothcursor, com.ps.smoothcursorios13
+Filename: ./debs/keyboard/com.ps.smoothcursor_1.0.0_iphoneos-arm.deb
+Size: 6600
+MD5sum: 12e86948672d3014e3d3d9bfee30d0f0
+SHA1: ff5ef607a163ed5762db0193e93974cd4cb74673
+SHA256: 2dbcf04ba6c34a9ab381d17e50a20bb98fda09b3ccb9a92f4201fab89d7548c5
+Section: Tweaks
+Description: Office 2013-styled cursor animation.
+Author: PoomSmart
+Name: SmoothCursor
+
+Package: com.ps.smoothcursor
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: PoomSmart
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 6.0)
+Conflicts: org.thebigboss.smoothcursor, com.ps.smoothcursorios13
+Replaces: org.thebigboss.smoothcursor, com.ps.smoothcursorios13
+Provides: org.thebigboss.smoothcursor, com.ps.smoothcursorios13
+Filename: ./debs/keyboard/com.ps.smoothcursor_1.0.0_iphoneos-arm64.deb
+Size: 4926
+MD5sum: 6ecf58e9e05a72241d85455c014916c7
+SHA1: c97e8e67dac8098ae465f1822b2f0d5cb61fa6cb
+SHA256: 567a100917605302dc474b5920360f2f26a82621db0eaeef0cd099e87fcac26b
+Section: Tweaks
+Description: Office 2013-styled cursor animation.
+Author: PoomSmart
+Name: SmoothCursor
+
 Package: com.ps.smoothcursorios13
 Version: 0.0.1
 Architecture: iphoneos-arm64
@@ -8381,42 +8419,6 @@ Description: Always show zoom slider in camera app.
 Author: PoomSmart
 Depiction: http://PoomSmart.github.io/repo/staticzoom/index.html
 Name: StaticZoom
-
-Package: com.ps.steamweblegacycompat
-Version: 1.0.1
-Architecture: iphoneos-arm64
-Maintainer: PoomSmart
-Installed-Size: 2180
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.1), firmware (<< 16.4)
-Filename: ./debs/app/steam/com.ps.steamweblegacycompat_1.0.1_iphoneos-arm64.deb
-Size: 310696
-MD5sum: 83d7332edc21145281377f2cc33c9280
-SHA1: 2d7d926e082ab5e3dfb500cbe4570fe2c8829c62
-SHA256: 92a94a698ea2c4df66da829ed1857e112bf0fded71304afd4415c80977608aaf
-Section: Tweaks
-Description: Makes Steam website functional on iOS 14.1 - 16.3
-Author: PoomSmart
-Depiction: https://poomsmart.github.io/repo/depictions/steamweblegacycompat.html
-Name: SteamWebLegacyCompat
-Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/steamweblegacycompat.json
-
-Package: com.ps.steamweblegacycompat
-Version: 1.0.1
-Architecture: iphoneos-arm
-Maintainer: PoomSmart
-Installed-Size: 2180
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.1), firmware (<< 16.4)
-Filename: ./debs/app/steam/com.ps.steamweblegacycompat_1.0.1_iphoneos-arm.deb
-Size: 311270
-MD5sum: c9514bc4525bc1319f0582da1543ffa8
-SHA1: 2bee8a9fa5ddec5eff0ded7d48cab8340ecf2909
-SHA256: 7b75b90a02a01864eb117079c35fd3f23c75551985521098486f35066ed77295
-Section: Tweaks
-Description: Makes Steam website functional on iOS 14.1 - 16.3
-Author: PoomSmart
-Depiction: https://poomsmart.github.io/repo/depictions/steamweblegacycompat.html
-Name: SteamWebLegacyCompat
-Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/steamweblegacycompat.json
 
 Package: com.ps.stillcaptureenabler
 Version: 1.0.0
