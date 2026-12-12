@@ -27,6 +27,10 @@
     "featured_as_banner": true,
     "changes": [
       {
+        "version": "1.4.1",
+        "details": "Tapping the Control Center flashlight icon changes the LED mode instead of collapsing the module"
+      },
+      {
         "version": "1.4.0",
         "details": [
           "Stock Camera torch follows the selected LED mode",
