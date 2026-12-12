@@ -125,7 +125,7 @@
     "ios": "[5.1,)",
     "changes": [
       {
-        "version": "1.8.0~b7",
+        "version": "1.8.0",
         "details": "Fixed 0-9, * and # emojis showing incorrect image on iOS 6 keyboard"
       },
       {

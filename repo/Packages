@@ -2596,6 +2596,42 @@ Depiction: https://poomsmart.github.io/repo/depictions/emojilayout.html
 Name: EmojiLayout
 
 Package: com.ps.emojilibrary
+Version: 1.8.0
+Architecture: iphoneos-arm64
+Maintainer: PoomSmart
+Installed-Size: 424
+Filename: ./debs/emojiport/com.ps.emojilibrary_1.8.0_iphoneos-arm64.deb
+Size: 36800
+MD5sum: fa07d271c7f0145b50e0a0673ddfb910
+SHA1: 4476bfe62d46397a60835bba446e2fd5ddd79c09
+SHA256: 4b921021f71ca6ddca546fe0b5d516a8c5ca1d8f6647b973e3d722efccb57626
+Section: Development
+Description: Master library for PoomSmart's emoji tweaks.
+Tag: role::developer
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/emojilibrary.html
+Name: EmojiLibrary
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojilibrary.json
+
+Package: com.ps.emojilibrary
+Version: 1.8.0
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 648
+Filename: ./debs/emojiport/com.ps.emojilibrary_1.8.0_iphoneos-arm.deb
+Size: 100776
+MD5sum: 6972fb83c7d8f474292f4a4023c6e3e1
+SHA1: 56e7506a750088edb39e6abcd4b0894f3ba4e0f5
+SHA256: b9f44017cfc2fb9d5c698f6357ece39156ebee1759605afd22c865c0cb207921
+Section: Development
+Description: Master library for PoomSmart's emoji tweaks.
+Tag: role::developer
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/emojilibrary.html
+Name: EmojiLibrary
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojilibrary.json
+
+Package: com.ps.emojilibrary
 Version: 1.8.0~b6
 Architecture: iphoneos-arm
 Maintainer: PoomSmart
@@ -2623,42 +2659,6 @@ Size: 36868
 MD5sum: 742ed56dd80f2e977935d90bd77e261c
 SHA1: 35adb85f09980cb58c92e92d6b41a8f4e27d3340
 SHA256: 3d1b4dfafa642f1e7e4c878d59f0118dd6838e4071189c28342108748d1ce7e4
-Section: Development
-Description: Master library for PoomSmart's emoji tweaks.
-Tag: role::developer
-Author: PoomSmart
-Depiction: https://poomsmart.github.io/repo/depictions/emojilibrary.html
-Name: EmojiLibrary
-Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojilibrary.json
-
-Package: com.ps.emojilibrary
-Version: 1.8.0~b7
-Architecture: iphoneos-arm64
-Maintainer: PoomSmart
-Installed-Size: 424
-Filename: ./debs/emojiport/com.ps.emojilibrary_1.8.0~b7_iphoneos-arm64.deb
-Size: 36836
-MD5sum: cd7fd3f3034b9291642f5ec3ea97d384
-SHA1: 50c3b87d77aba88a91336807f7e6a2d503f7831a
-SHA256: 42898b2ff23da031b415e065c0345f375194bd69983ce70f0d3a6faf49cfc2ff
-Section: Development
-Description: Master library for PoomSmart's emoji tweaks.
-Tag: role::developer
-Author: PoomSmart
-Depiction: https://poomsmart.github.io/repo/depictions/emojilibrary.html
-Name: EmojiLibrary
-Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojilibrary.json
-
-Package: com.ps.emojilibrary
-Version: 1.8.0~b7
-Architecture: iphoneos-arm
-Maintainer: PoomSmart
-Installed-Size: 680
-Filename: ./debs/emojiport/com.ps.emojilibrary_1.8.0~b7_iphoneos-arm.deb
-Size: 100102
-MD5sum: 7051e5d204273bf2b50ab788dbe8b3cb
-SHA1: 8bb0734e16d51b9f1b6ef1dd78ca3f35d0b223dc
-SHA256: dd2ba59857922eda5174e467d3674f31ced91db5dc85adf52efc2925ef3e9b57
 Section: Development
 Description: Master library for PoomSmart's emoji tweaks.
 Tag: role::developer
