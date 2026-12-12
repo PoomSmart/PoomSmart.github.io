@@ -336,6 +336,42 @@ Depiction: https://poomsmart.github.io/repo/depictions/amber.html
 Name: Amber
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/amber.json
 
+Package: com.ps.amber
+Version: 1.4.0
+Architecture: iphoneos-arm64
+Maintainer: PoomSmart
+Installed-Size: 304
+Depends: mobilesubstrate, gsc.camera-flash, firmware (>= 7.0)
+Filename: ./debs/camera/com.ps.amber_1.4.0_iphoneos-arm64.deb
+Size: 8894
+MD5sum: e20afb54133fb3e50d14a33f8be8445e
+SHA1: 449b547bd655f8473e8f7afc9ad72530711f4437
+SHA256: 48bf1ed9fc913d16e184e09cbe3240dcac2d3733f0e31698a1da30d1afbfa231
+Section: Tweaks
+Description: Amber-ifies your flashlight LEDs.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/amber.html
+Name: Amber
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/amber.json
+
+Package: com.ps.amber
+Version: 1.4.0
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 304
+Depends: mobilesubstrate, gsc.camera-flash, firmware (>= 7.0)
+Filename: ./debs/camera/com.ps.amber_1.4.0_iphoneos-arm.deb
+Size: 9544
+MD5sum: a36079f022475e3d9eeab9cd1920a512
+SHA1: 45f4df7d975cf1ec251d99e7159d8e8462d34f19
+SHA256: b7d0d3d09b47b20a6267437b29ce7060d89fed3c5b271175401bf66b568ef74c
+Section: Tweaks
+Description: Amber-ifies your flashlight LEDs.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/amber.html
+Name: Amber
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/amber.json
+
 Package: com.ps.ambercctoggle
 Version: 1.0.0
 Architecture: iphoneos-arm
@@ -367,6 +403,22 @@ Section: Tweaks
 Description: Control Center toggle for Amber tweak.
 Author: PoomSmart
 Name: Amber CC Toggle
+
+Package: com.ps.amberflipswitch
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 60
+Depends: firmware (>= 7.0), firmware (<< 11.0), gsc.camera-flash, com.a3tweaks.flipswitch, com.ps.amber (>= 1.4.0)
+Filename: ./debs/camera/com.ps.amberflipswitch_1.0.0_iphoneos-arm.deb
+Size: 6060
+MD5sum: 889eaa9e6ed1869898a15e9f82df2175
+SHA1: 92ccca63c9381e281f164bbd2ca61db426816d01
+SHA256: 7b7749548bccd599b0b1d3fa826d2110a3e31a1759e56697cf6c4d5a2c88db7f
+Section: Tweaks
+Description: Flipswitch toggle for Amber.
+Author: PoomSmart
+Name: Amber Flipswitch
 
 Package: com.ps.anysuggestemojiim
 Version: 1.0.1
