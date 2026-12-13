@@ -13243,6 +13243,42 @@ Depiction: https://poomsmart.github.io/repo/depictions/ytclassicvideoquality.htm
 Name: YTClassicVideoQuality
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytclassicvideoquality.json
 
+Package: com.ps.ytclassicvideoquality
+Version: 1.5.3
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 56
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 11.0)
+Filename: ./debs/youtube/ytclassicvideoquality/com.ps.ytclassicvideoquality_1.5.3_iphoneos-arm.deb
+Size: 4318
+MD5sum: c9359d590b9070bcf8b15f3ea6129ac2
+SHA1: 0bc1b4a8bd958560500ed1c5a5072aad8a132125
+SHA256: a5b3016a34113a13c321ceabc8165d7cd1d4e9043e9907e4a41a12ca077b0bda
+Section: Tweaks
+Description: Reverts to the original video quality selector in YouTube app.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/ytclassicvideoquality.html
+Name: YTClassicVideoQuality
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytclassicvideoquality.json
+
+Package: com.ps.ytclassicvideoquality
+Version: 1.5.3
+Architecture: iphoneos-arm64
+Maintainer: PoomSmart
+Installed-Size: 72
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 11.0)
+Filename: ./debs/youtube/ytclassicvideoquality/com.ps.ytclassicvideoquality_1.5.3_iphoneos-arm64.deb
+Size: 4340
+MD5sum: 6753534d8b1fb9b33e6d949c9b1561e2
+SHA1: 6c741c54f30fcf53333b586c36ebdb248f627f36
+SHA256: 66566f57817bebfdf7e1cc3df49a08b9cafa0d9279fd8f3f82a3d4d6f075acfb
+Section: Tweaks
+Description: Reverts to the original video quality selector in YouTube app.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/ytclassicvideoquality.html
+Name: YTClassicVideoQuality
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytclassicvideoquality.json
+
 Package: com.ps.ytdarker
 Version: 1.0.3
 Architecture: iphoneos-arm
