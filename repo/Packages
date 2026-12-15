@@ -408,6 +408,42 @@ Depiction: https://poomsmart.github.io/repo/depictions/amber.html
 Name: Amber
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/amber.json
 
+Package: com.ps.amber
+Version: 1.4.2
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 308
+Depends: mobilesubstrate, gsc.camera-flash, firmware (>= 7.0)
+Filename: ./debs/camera/com.ps.amber_1.4.2_iphoneos-arm.deb
+Size: 11912
+MD5sum: 79798690e8dcb9c42f898865f8df06b6
+SHA1: 1ab51f687ac14a3717178b00acc1fc5bc4d5494d
+SHA256: fd3631c0e6ead60d9178aacc77114bf18dd068f09fc3833a28dc9314ca3432c9
+Section: Tweaks
+Description: Amber-ifies your flashlight LEDs.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/amber.html
+Name: Amber
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/amber.json
+
+Package: com.ps.amber
+Version: 1.4.2
+Architecture: iphoneos-arm64
+Maintainer: PoomSmart
+Installed-Size: 308
+Depends: mobilesubstrate, gsc.camera-flash, firmware (>= 7.0)
+Filename: ./debs/camera/com.ps.amber_1.4.2_iphoneos-arm64.deb
+Size: 10968
+MD5sum: f308acfbe4e1f54051c45590ea7ecaa8
+SHA1: 115c57c9bd17e26f17704d77d72cd88180426a18
+SHA256: f77e9840dbb4ca7c160c9fe1e5fa55f0ee8e02cfb8f34d3911cc98ab3e5c4cc4
+Section: Tweaks
+Description: Amber-ifies your flashlight LEDs.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/amber.html
+Name: Amber
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/amber.json
+
 Package: com.ps.ambercctoggle
 Version: 1.0.0
 Architecture: iphoneos-arm

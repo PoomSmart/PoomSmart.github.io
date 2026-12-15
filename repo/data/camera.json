@@ -27,6 +27,10 @@
     "featured_as_banner": true,
     "changes": [
       {
+        "version": "1.4.2",
+        "details": "On iOS 18 and later, tapping the flashlight icon in the expanded Control Center module changes the LED mode"
+      },
+      {
         "version": "1.4.1",
         "details": "Tapping the Control Center flashlight icon changes the LED mode instead of collapsing the module"
       },
