@@ -786,6 +786,10 @@
     "description": "<p>Adds a video quality to the video overlay where you can easily change the video quality.</p><p>Install YTClassicVideoQuality alongside this tweak to make video quality list appear right away.</p>",
     "changes": [
       {
+        "version": "1.3.8",
+        "details": "Fixed the quality label staying blank until tapped on recent YouTube versions"
+      },
+      {
         "version": "1.3.7",
         "details": "Added fr localization"
       },

@@ -11081,6 +11081,42 @@ Depiction: https://poomsmart.github.io/repo/depictions/youquality.html
 Name: YouQuality
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/youquality.json
 
+Package: com.ps.youquality
+Version: 1.3.8
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 112
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 11.0), com.ps.ytvideooverlay (>= 2.1.1)
+Filename: ./debs/youtube/youquality/com.ps.youquality_1.3.8_iphoneos-arm.deb
+Size: 6786
+MD5sum: 73f09e0ead4ec05d93a4e3e13c89292b
+SHA1: f1c9b0c801bbdbcc4d4b27e0b6d13cc4848319ea
+SHA256: 4be0bc3018978d33684bb77b5f63ada58b787ec851b8bda51aca97a7d76112d4
+Section: Tweaks
+Description: Views/changes video quality in iOS YouTube app faster.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/youquality.html
+Name: YouQuality
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/youquality.json
+
+Package: com.ps.youquality
+Version: 1.3.8
+Architecture: iphoneos-arm64
+Maintainer: PoomSmart
+Installed-Size: 128
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 11.0), com.ps.ytvideooverlay (>= 2.1.1)
+Filename: ./debs/youtube/youquality/com.ps.youquality_1.3.8_iphoneos-arm64.deb
+Size: 6668
+MD5sum: 4f847d6d9a24c6120d7bc44644c98cd2
+SHA1: a71ddab260bf674aafab56aefe7b4c2e5661d6d0
+SHA256: 8aa69e2703ee536cc416343755fa6d9c8178c8c0886d4680eee00cd2f11f4284
+Section: Tweaks
+Description: Views/changes video quality in iOS YouTube app faster.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/youquality.html
+Name: YouQuality
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/youquality.json
+
 Package: com.ps.youremembercaption
 Version: 1.1.0
 Architecture: iphoneos-arm
