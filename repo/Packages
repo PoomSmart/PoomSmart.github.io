@@ -15565,6 +15565,42 @@ Depiction: https://poomsmart.github.io/repo/depictions/ytuhd.html
 Name: YTUHD
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytuhd.json
 
+Package: com.ps.ytuhd
+Version: 2.7.2
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 1196
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 11.0), com.opa334.libundirect (>= 1.1.6)
+Filename: ./debs/youtube/ytuhd/com.ps.ytuhd_2.7.2_iphoneos-arm.deb
+Size: 414230
+MD5sum: 9b28be49aacb119bc4a1a91358741ec4
+SHA1: 3aa08db9d8b16c73a5b81824c82e4df0e041c1f1
+SHA256: ade45bbd05a53be4cc98e08affc5bd25c9e50634f8cbdaffc00ae462e1dc2c38
+Section: Tweaks
+Description: Unlocks 1440p and 2160p resolutions in iOS YouTube app.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/ytuhd.html
+Name: YTUHD
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytuhd.json
+
+Package: com.ps.ytuhd
+Version: 2.7.2
+Architecture: iphoneos-arm64
+Maintainer: PoomSmart
+Installed-Size: 1212
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 11.0), com.opa334.libundirect (>= 1.1.6)
+Filename: ./debs/youtube/ytuhd/com.ps.ytuhd_2.7.2_iphoneos-arm64.deb
+Size: 413948
+MD5sum: 49ea563e1be698a8a1f4bcd4b7cc2745
+SHA1: 9e90a5be6ff212a71a6ffa20d1bba39b6d87020d
+SHA256: a5773b6d962b2ec565c69196e1ec8c71ac242dfafa29a4d758e9ed78aad6a3e0
+Section: Tweaks
+Description: Unlocks 1440p and 2160p resolutions in iOS YouTube app.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/ytuhd.html
+Name: YTUHD
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytuhd.json
+
 Package: com.ps.ytunshorts
 Version: 1.0.1
 Architecture: iphoneos-arm64
