@@ -698,6 +698,80 @@ Depiction: https://poomsmart.github.io/repo/depictions/apppad.html
 Name: AppPad
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/apppad.json
 
+Package: com.ps.apppad
+Version: 1.1.3
+Architecture: iphoneos-arm64
+Maintainer: PoomSmart
+Installed-Size: 188
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.4), firmware (>= 9.0)
+Conflicts: com.yourepo.isaact1012.requirefullarm64e, com.matrix.requirefull
+Filename: ./debs/springboard/com.ps.apppad_1.1.3_iphoneos-arm64.deb
+Size: 14722
+MD5sum: adb879e7a637dcd6d83b2150fb391fea
+SHA1: fe71483b8433b32bfeabc25ed21e21718a074114
+SHA256: c606ab2d2b8d2875f557c49b42bb0be36ab2a3fc723ea01ffffa634db25bfbe5
+Section: Tweaks
+Description: Full screen, Split and Slideover for every app on iPad.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/apppad.html
+Name: AppPad
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/apppad.json
+
+Package: com.ps.apppad
+Version: 1.1.3
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 220
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.4), firmware (>= 9.0)
+Conflicts: com.yourepo.isaact1012.requirefullarm64e, com.matrix.requirefull
+Filename: ./debs/springboard/com.ps.apppad_1.1.3_iphoneos-arm.deb
+Size: 16026
+MD5sum: 6db4d7a44939b8d19bcf16b524a95826
+SHA1: 6ebb9520a97a9e4f64aedaa63aa142a17ec139b2
+SHA256: bb53e23c10c63a5881d17c68331b0780c1b50c495451c250fc4b60a7d5fa512e
+Section: Tweaks
+Description: Full screen, Split and Slideover for every app on iPad.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/apppad.html
+Name: AppPad
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/apppad.json
+
+Package: com.ps.appphone
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: PoomSmart
+Installed-Size: 188
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.4), firmware (>= 9.0)
+Filename: ./debs/springboard/com.ps.appphone_1.0.0_iphoneos-arm64.deb
+Size: 13462
+MD5sum: 0534a6e9e2703f17b47e67811c3ef867
+SHA1: 00dea15ecdc12767fa4afb346c954f03c7543a05
+SHA256: 859e8834d3b1e8a8a9b1e129b7e5342b81b5146970fc689cbf26be40aa1c790d
+Section: Tweaks
+Description: Runs apps in iPhone mode on iPad.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/appphone.html
+Name: AppPhone
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/appphone.json
+
+Package: com.ps.appphone
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 220
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.4), firmware (>= 9.0)
+Filename: ./debs/springboard/com.ps.appphone_1.0.0_iphoneos-arm.deb
+Size: 15498
+MD5sum: aa82360f9bebae139795043eae79f9cb
+SHA1: b885899d710f8ce0afbbe08518bbdf178fd618e8
+SHA256: 4d1d25a4791d5f6cd0f44fdfdc3093b1608522812d2b84367a9995785ed060bd
+Section: Tweaks
+Description: Runs apps in iPhone mode on iPad.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/appphone.html
+Name: AppPhone
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/appphone.json
+
 Package: com.ps.assistivetouchflipswitch
 Version: 1.0.0
 Architecture: iphoneos-arm
