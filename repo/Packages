@@ -2634,6 +2634,44 @@ Icon: file:///Library/PreferenceBundles/EFMPref.bundle/EFMPref@2x.png
 Name: EmojiFontManager
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojifontmanager.json
 
+Package: com.ps.emojifontmanager
+Version: 1.5.1
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 336
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 5.1)
+Filename: ./debs/emojifontmanager/com.ps.emojifontmanager_1.5.1_iphoneos-arm.deb
+Size: 41758
+MD5sum: 3cb44f0a782bdd83161cd4a5b7514859
+SHA1: 59fdcd472bbd9325beac515a87e797fe12b7bd1d
+SHA256: 31f3359d240f3b544c62ac6d15eac3bbd8405b84b1d2b8fcfd23229de294b9c7
+Section: Tweaks
+Description: Emoji font override and management.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/emojifontmanager.html
+Icon: file:///Library/PreferenceBundles/EFMPref.bundle/EFMPref@2x.png
+Name: EmojiFontManager
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojifontmanager.json
+
+Package: com.ps.emojifontmanager
+Version: 1.5.1
+Architecture: iphoneos-arm64
+Maintainer: PoomSmart
+Installed-Size: 372
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 5.1)
+Filename: ./debs/emojifontmanager/com.ps.emojifontmanager_1.5.1_iphoneos-arm64.deb
+Size: 32666
+MD5sum: 2e64d7bf44cebccf1ac66065621ebee8
+SHA1: 641806b181dbca7ccba3dd66a48f4d099900181a
+SHA256: 62259c7cdd268188aeb38cc8f211406f28e3d2c03d9fa5aed7c595e295dd3a65
+Section: Tweaks
+Description: Emoji font override and management.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/emojifontmanager.html
+Icon: file:///Library/PreferenceBundles/EFMPref.bundle/EFMPref@2x.png
+Name: EmojiFontManager
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojifontmanager.json
+
 Package: com.ps.emojifontpxefm
 Version: 17.0.0
 Architecture: iphoneos-arm

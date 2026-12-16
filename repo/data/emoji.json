@@ -42,8 +42,12 @@
   {
     "file": "emojifontmanager",
     "title": "EmojiFontManager",
-    "ios": "[6.0,)",
+    "ios": "[5.1,)",
     "changes": [
+      {
+        "version": "1.5.1",
+        "details": "Allows installation on iOS 5.1 (untested)"
+      },
       {
         "version": "1.5.0",
         "details": "Fixed the tweak not working on home screen widgets"
