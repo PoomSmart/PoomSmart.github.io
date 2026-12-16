@@ -14078,6 +14078,42 @@ Name: YouTube Legacy
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytlegacy.json
 
 Package: com.ps.ytlegacy
+Version: 1.15.1
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 5676
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 11.0), com.ps.youspeed | firmware (>= 15.0), com.ps.ytclassicvideoquality | firmware (>= 15.0), weeb.lillie.youtubedislikesreturn (>= 1.13.9) | firmware (>= 15.0)
+Filename: ./debs/youtube/ytlegacy/com.ps.ytlegacy_1.15.1_iphoneos-arm.deb
+Size: 564642
+MD5sum: 34a771b61bef45830b4cbd5b7d97166b
+SHA1: 76351d276f7b409d5fa64d1c64afeb7c0643745b
+SHA256: 9a9108cfe18f0b3a1910ef9b709d88c169e6e8f4c221f11215f7dd0111ce9b78
+Section: Tweaks
+Description: Makes old YouTube versions work again.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/ytlegacy.html
+Name: YouTube Legacy
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytlegacy.json
+
+Package: com.ps.ytlegacy
+Version: 1.15.1
+Architecture: iphoneos-arm64
+Maintainer: PoomSmart
+Installed-Size: 5672
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 11.0), com.ps.youspeed | firmware (>= 15.0), com.ps.ytclassicvideoquality | firmware (>= 15.0), weeb.lillie.youtubedislikesreturn (>= 1.13.9) | firmware (>= 15.0)
+Filename: ./debs/youtube/ytlegacy/com.ps.ytlegacy_1.15.1_iphoneos-arm64.deb
+Size: 562338
+MD5sum: 12670950ea944ebbd2e756a86ce5b041
+SHA1: 99925e39006169bb5f033c71d39cde6edcd6ad19
+SHA256: 744c7a7307aa00f719d47f3de7beb8d137f6bc5302646c78bb9143e2c75d3a41
+Section: Tweaks
+Description: Makes old YouTube versions work again.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/ytlegacy.html
+Name: YouTube Legacy
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytlegacy.json
+
+Package: com.ps.ytlegacy
 Version: 1.2.0
 Architecture: iphoneos-arm
 Maintainer: PoomSmart
