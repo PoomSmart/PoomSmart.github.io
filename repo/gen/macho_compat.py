@@ -5,6 +5,7 @@ import gzip
 import io
 import lzma
 import os
+import re
 import struct
 import tarfile
 from concurrent.futures import ThreadPoolExecutor
@@ -35,6 +36,29 @@ _PLATFORM_IOSSIMULATOR = 7
 _ARM_SUBTYPES = {6: "armv6", 9: "armv7", 11: "armv7s"}
 _32BIT_ARCHS = frozenset(_ARM_SUBTYPES.values())
 
+_MH_EXECUTE = 0x2
+_MH_DYLIB = 0x6
+_MH_BUNDLE = 0x8
+_CODE_FILETYPES = frozenset({_MH_EXECUTE, _MH_DYLIB, _MH_BUNDLE})
+
+# First iOS release that shipped each architecture. A slice for a newer
+# architecture does not have to support an older claimed minimum.
+_ARCH_FLOOR = {
+    "armv6": (1, 0, 0),
+    "armv7": (3, 0, 0),
+    "armv7s": (6, 0, 0),
+    "arm64": (7, 0, 0),
+    "arm64e": (12, 0, 0),
+}
+_ROOTLESS_ARCHITECTURES = frozenset({"iphoneos-arm64", "iphoneos-arm64e"})
+_ROOTLESS_FLOOR = (15, 0, 0)
+# Claim iOS 4 while the binaries were built for iOS 5. Left as published.
+_DEPLOYMENT_CLAIM_WHITELIST = frozenset({
+    "com.ps.staticzoom",
+    "com.ps.tapformore",
+})
+_FIRMWARE_MIN = re.compile(r"firmware\s*\(\s*>=\s*([^)\s]+)\s*\)", re.IGNORECASE)
+
 
 class MachOCompatError(ValueError):
     pass
@@ -51,35 +75,135 @@ def check_latest_debs(records, repo_dir: Path) -> None:
     latest = _latest_records(records)
     if not latest:
         return
+    depictions = _depiction_versions()
     workers = os.cpu_count() or 1
     with ThreadPoolExecutor(max_workers=workers) as executor:
-        grouped = executor.map(partial(_record_hits, repo_dir=repo_dir), latest)
-        hits = [line for lines in grouped for line in lines]
-    if hits:
-        raise MachOCompatError(
-            "The following binaries are incompatible with the iOS version they claim:\n"
-            + "\n".join(hits)
+        grouped = executor.map(
+            partial(_record_hits, repo_dir=repo_dir, depictions=depictions), latest
         )
+        compat_hits: list[str] = []
+        deploy_hits: list[str] = []
+        for compat, deploy in grouped:
+            compat_hits.extend(compat)
+            deploy_hits.extend(deploy)
+    parts: list[str] = []
+    if compat_hits:
+        parts.append(
+            "The following binaries are incompatible with the iOS version they claim:\n"
+            + "\n".join(compat_hits)
+        )
+    if deploy_hits:
+        parts.append(
+            "The following packages claim an iOS version their binaries were not built for:\n"
+            + "\n".join(deploy_hits)
+        )
+    if parts:
+        raise MachOCompatError("\n\n".join(parts))
 
 
-def _record_hits(record, repo_dir: Path) -> list[str]:
+def _record_hits(record, repo_dir: Path, depictions) -> tuple[list[str], list[str]]:
     filename = record.fields.get("Filename", "")
     deb_path = _resolve_deb(filename, repo_dir)
     try:
-        found = issues_in_deb(deb_path)
+        found, deployments = _inspect_deb(deb_path)
+        claim = _effective_claim(record, depictions)
     except (OSError, ValueError, tarfile.TarError, lzma.LZMAError) as error:
         raise MachOCompatError(f"{filename or deb_path}: {error}") from error
-    return [
+    compat = [
         f"  {record.package} {record.version} {filename} {member} "
         f"{issue.arch}: {issue.rule}"
         for member, issue in found
     ]
+    deploy: list[str] = []
+    if claim is not None and record.package not in _DEPLOYMENT_CLAIM_WHITELIST:
+        gap = _deployment_gap(claim, deployments)
+        if gap:
+            deploy.append(f"  {record.package} {record.version} {filename}: {gap}")
+    return compat, deploy
+
+
+def _depiction_versions() -> dict[str, tuple[int, int, int]]:
+    from .data_loader import load_all_tweaks, parse_ios_range
+
+    versions = {}
+    for entry in load_all_tweaks():
+        ios = entry.get("ios")
+        if ios:
+            versions[entry["file"]] = _parse_version(parse_ios_range(ios).min)
+    return versions
+
+
+def _effective_claim(record, depictions: dict[str, tuple[int, int, int]]):
+    """Lowest iOS this deb says it supports, or None when it makes no claim."""
+    from .data_loader import DEPICTION_URL_PATTERN
+
+    versions = []
+    match = DEPICTION_URL_PATTERN.match(record.depiction or "")
+    if match:
+        depicted = depictions.get(match.group(1))
+        if depicted is not None:
+            versions.append(depicted)
+    firmware = [
+        _parse_version(text) for text in _FIRMWARE_MIN.findall(record.fields.get("Depends", ""))
+    ]
+    if firmware:
+        versions.append(max(firmware))
+    if not versions:
+        return None
+    claim = min(versions)
+    if record.fields.get("Architecture", "") in _ROOTLESS_ARCHITECTURES:
+        claim = max(claim, _ROOTLESS_FLOOR)
+    return claim
+
+
+def _deployment_gap(claim, deployments) -> str | None:
+    """Return why no binary can load on ``claim``, or None when one can."""
+    if not deployments:
+        return None
+    relevant = [
+        built for arch, built in deployments if _ARCH_FLOOR.get(arch, (0, 0, 0)) <= claim
+    ]
+    if any(built <= claim for built in relevant):
+        return None
+    if not relevant:
+        return (
+            f"claims iOS {_format_version(claim)} but has no binary "
+            "for an architecture from that iOS"
+        )
+    oldest = min(relevant)
+    return (
+        f"claims iOS {_format_version(claim)} but binaries were built "
+        f"for iOS {_format_version(oldest)}"
+    )
+
+
+def _parse_version(text: str) -> tuple[int, int, int]:
+    parts = text.split(".")
+    if not 1 <= len(parts) <= 3 or not all(part.isdigit() for part in parts):
+        raise ValueError(f"invalid iOS version {text!r}")
+    numbers = [int(part) for part in parts]
+    while len(numbers) < 3:
+        numbers.append(0)
+    return numbers[0], numbers[1], numbers[2]
+
+
+def _format_version(version: tuple[int, int, int]) -> str:
+    major, minor, patch = version
+    if patch:
+        return f"{major}.{minor}.{patch}"
+    return f"{major}.{minor}"
 
 
 def issues_in_deb(path: Path) -> list[tuple[str, SliceIssue]]:
     """Return ``(tar member, issue)`` for every incompatible slice in a deb."""
+    found, _deployments = _inspect_deb(path)
+    return found
+
+
+def _inspect_deb(path: Path):
     payload = _data_tar_bytes(path)
     found: list[tuple[str, SliceIssue]] = []
+    deployments: list[tuple[str, tuple[int, int, int]]] = []
     with tarfile.open(fileobj=io.BytesIO(payload), mode="r:") as archive:
         for member in archive.getmembers():
             if not member.isfile() or member.size < 4:
@@ -92,6 +216,17 @@ def issues_in_deb(path: Path) -> list[tuple[str, SliceIssue]]:
                 continue
             for issue in issues_in_macho(blob):
                 found.append((member.name, issue))
+            deployments.extend(code_deployments(blob))
+    return found, deployments
+
+
+def code_deployments(data: bytes) -> list[tuple[str, tuple[int, int, int]]]:
+    """Return ``(arch, deployment target)`` for dylibs, bundles, and executables."""
+    found = []
+    for image in _images(data):
+        if image.filetype not in _CODE_FILETYPES or not image.minoses:
+            continue
+        found.append((image.arch, max(image.minoses)))
     return found
 
 
@@ -228,6 +363,7 @@ def _fat_images(data: bytes, magic: int):
 class _Image:
     arch: str
     caps: int
+    filetype: int
     sections: tuple[str, ...]
     segments: tuple[str, ...]
     minoses: tuple[tuple[int, int, int], ...]
@@ -249,12 +385,12 @@ def _parse_thin(data: bytes) -> _Image:
     if is_64:
         if len(data) < 32:
             raise ValueError("truncated Mach-O header")
-        cputype, cpusubtype, _filetype, ncmds, sizeofcmds, _flags, _reserved = struct.unpack_from(
+        cputype, cpusubtype, filetype, ncmds, sizeofcmds, _flags, _reserved = struct.unpack_from(
             endian + "IIIIIII", data, 4
         )
         command_offset = 32
     else:
-        cputype, cpusubtype, _filetype, ncmds, sizeofcmds, _flags = struct.unpack_from(
+        cputype, cpusubtype, filetype, ncmds, sizeofcmds, _flags = struct.unpack_from(
             endian + "IIIIII", data, 4
         )
         command_offset = 28
@@ -297,6 +433,7 @@ def _parse_thin(data: bytes) -> _Image:
     return _Image(
         arch=_arch_name(cputype, cpusubtype),
         caps=(cpusubtype >> 24) & 0xFF,
+        filetype=filetype,
         sections=tuple(sections),
         segments=tuple(segments),
         minoses=tuple(minoses),

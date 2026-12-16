@@ -5,7 +5,12 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from gen.macho_compat import issues_in_macho
+from gen.macho_compat import (
+    _deployment_gap,
+    _effective_claim,
+    code_deployments,
+    issues_in_macho,
+)
 
 
 def _version(major, minor=0, patch=0):
@@ -41,15 +46,23 @@ def _build_version(major, minor=0, patch=0):
     return struct.pack("<IIIIII", 0x32, 24, 2, _version(major, minor, patch), 0, 0)
 
 
-def _macho(cputype, cpusubtype, commands, bits):
+def _macho(cputype, cpusubtype, commands, bits, filetype=6):
     payload = b"".join(commands)
     if bits == 32:
         header = struct.pack(
-            "<IIIIIII", 0xFEEDFACE, cputype, cpusubtype, 6, len(commands), len(payload), 0
+            "<IIIIIII", 0xFEEDFACE, cputype, cpusubtype, filetype, len(commands), len(payload), 0
         )
     else:
         header = struct.pack(
-            "<IIIIIIII", 0xFEEDFACF, cputype, cpusubtype, 6, len(commands), len(payload), 0, 0
+            "<IIIIIIII",
+            0xFEEDFACF,
+            cputype,
+            cpusubtype,
+            filetype,
+            len(commands),
+            len(payload),
+            0,
+            0,
         )
     return header + payload
 
@@ -142,6 +155,59 @@ class MachOCompatTests(unittest.TestCase):
         )
         issues = issues_in_macho(_fat([arm64, armv7]))
         self.assertEqual([issue.arch for issue in issues], ["armv7"])
+
+    def test_code_deployments_reads_dylib_minos_and_skips_objects(self):
+        dylib = _macho(0x0100000C, 0, [_min_iphone(5)], 64)
+        obj = _macho(0x0100000C, 0, [_min_iphone(5)], 64, filetype=1)
+        self.assertEqual(code_deployments(dylib), [("arm64", (5, 0, 0))])
+        self.assertEqual(code_deployments(obj), [])
+
+    def test_deployment_gap_when_every_relevant_slice_is_newer(self):
+        gap = _deployment_gap((4, 0, 0), [("armv7", (5, 0, 0)), ("arm64", (7, 0, 0))])
+        self.assertIn("iOS 4.0", gap)
+        self.assertIn("iOS 5.0", gap)
+
+    def test_deployment_gap_passes_when_an_older_slice_covers_the_claim(self):
+        self.assertIsNone(
+            _deployment_gap((6, 0, 0), [("armv7", (6, 0, 0)), ("arm64", (11, 0, 0))])
+        )
+
+    def test_deployment_gap_fails_when_only_a_newer_architecture_is_present(self):
+        gap = _deployment_gap((5, 0, 0), [("arm64", (7, 0, 0))])
+        self.assertIn("no binary", gap)
+        self.assertIsNone(_deployment_gap((7, 0, 0), [("arm64", (7, 0, 0))]))
+
+    def test_effective_claim_uses_the_highest_firmware_lower_bound(self):
+        record = _record("", "iphoneos-arm", "firmware (>= 4.0), firmware (>= 6.0)")
+        self.assertEqual(_effective_claim(record, {}), (6, 0, 0))
+
+    def test_effective_claim_uses_the_lower_of_depiction_and_firmware(self):
+        record = _record(
+            "https://poomsmart.github.io/repo/depictions/amber.html",
+            "iphoneos-arm",
+            "firmware (>= 11.0)",
+        )
+        depictions = {"amber": (7, 0, 0)}
+        self.assertEqual(_effective_claim(record, depictions), (7, 0, 0))
+
+    def test_effective_claim_lifts_rootless_packages_to_ios_15(self):
+        record = _record(
+            "https://poomsmart.github.io/repo/depictions/emojilibrary.html",
+            "iphoneos-arm64",
+            "firmware (>= 5.1)",
+        )
+        depictions = {"emojilibrary": (5, 1, 0)}
+        self.assertEqual(_effective_claim(record, depictions), (15, 0, 0))
+
+
+class _Record:
+    def __init__(self, depiction, architecture, depends):
+        self.depiction = depiction
+        self.fields = {"Architecture": architecture, "Depends": depends}
+
+
+def _record(depiction, architecture, depends):
+    return _Record(depiction, architecture, depends)
 
 
 if __name__ == "__main__":
