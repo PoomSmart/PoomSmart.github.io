@@ -25,6 +25,10 @@
     "ios": "[5.1,)",
     "changes": [
       {
+        "version": "1.10.3",
+        "details": "On iOS 5.1, emoji display no longer crashes. 32-bit devices no longer have to install libundirect."
+      },
+      {
         "version": "1.10.2",
         "details": "Kills chronod process after (un)installation"
       },
@@ -45,8 +49,8 @@
     "ios": "[5.1,)",
     "changes": [
       {
-        "version": "1.5.1",
-        "details": "Allows installation on iOS 5.1 (untested)"
+        "version": "1.5.2",
+        "details": "On iOS 5.1, opening the font list and reloading fonts no longer crashes."
       },
       {
         "version": "1.5.0",
@@ -109,9 +113,13 @@
   {
     "file": "emojilayout",
     "title": "EmojiLayout",
-    "ios": "[6.0, 8.2]!",
+    "ios": "[5.1, 8.2]!",
     "no_sileo": true,
     "changes": [
+      {
+        "version": "1.2.1",
+        "details": "EmojiLayout now runs on iOS 5.1."
+      },
       {
         "version": "1.2.0",
         "details": "Compiled with ARC, iOS 6 minimum compatibility as of this version"
@@ -128,6 +136,10 @@
     "title": "EmojiLibrary",
     "ios": "[5.1,)",
     "changes": [
+      {
+        "version": "1.8.1",
+        "details": "On iOS 5.1, inserting emoji and opening the skin tone popup no longer crash."
+      },
       {
         "version": "1.8.0",
         "details": "Fixed 0-9, * and # emojis showing incorrect image on iOS 6 keyboard"
@@ -149,6 +161,10 @@
     "ios": "[5.1, 5.1.1]!",
     "no_sileo": true,
     "changes": [
+      {
+        "version": "1.1.0",
+        "details": "On iOS 5.1, opening the emoji keyboard and switching categories no longer crash. Category titles from Food & Drink onward show the right name."
+      },
       {
         "version": "1.0.12",
         "details": "Fixed incorrect emoji category icon ordering"

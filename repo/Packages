@@ -2154,6 +2154,44 @@ Depiction: https://poomsmart.github.io/repo/depictions/emojiattributes.html
 Name: EmojiAttributes
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojiattributes.json
 
+Package: com.ps.emojiattributes
+Version: 1.10.3
+Architecture: iphoneos-arm64
+Maintainer: PoomSmart
+Installed-Size: 476
+Depends: firmware (>= 5.1), mobilesubstrate, com.opa334.libundirect (>= 1.1.6) | cy+cpu.arm
+Conflicts: com.ps.flexmoji
+Filename: ./debs/emojiport/com.ps.emojiattributes_1.10.3_iphoneos-arm64.deb
+Size: 34522
+MD5sum: 24733f8fa429790e469352ce2d763ffc
+SHA1: 143ee4baba9c0e6e497ce373b21e14b9e72478ae
+SHA256: d0efab2168f88b74a3a2598ebbb3a6eda8aee3cca246bb3884a53f0a50d6772c
+Section: Tweaks
+Description: Various under-the-hood fixes for emoji display.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/emojiattributes.html
+Name: EmojiAttributes
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojiattributes.json
+
+Package: com.ps.emojiattributes
+Version: 1.10.3
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 632
+Depends: firmware (>= 5.1), mobilesubstrate, com.opa334.libundirect (>= 1.1.6) | cy+cpu.arm
+Conflicts: com.ps.flexmoji
+Filename: ./debs/emojiport/com.ps.emojiattributes_1.10.3_iphoneos-arm.deb
+Size: 57840
+MD5sum: 9c57e9cdf65d71a26e45cc5a8213b754
+SHA1: f8ae50b15624d9650048fff47fea00fdec77e843
+SHA256: 59fef5bdd5f86dd60e83f56c4e2d839972ac62144d53693d74b1b19d77801b9e
+Section: Tweaks
+Description: Various under-the-hood fixes for emoji display.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/emojiattributes.html
+Name: EmojiAttributes
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojiattributes.json
+
 Package: com.ps.emojidarkstyle
 Version: 1.0.6
 Architecture: iphoneos-arm
@@ -2635,16 +2673,16 @@ Name: EmojiFontManager
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojifontmanager.json
 
 Package: com.ps.emojifontmanager
-Version: 1.5.1
-Architecture: iphoneos-arm
+Version: 1.5.2
+Architecture: iphoneos-arm64
 Maintainer: PoomSmart
-Installed-Size: 336
+Installed-Size: 372
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 5.1)
-Filename: ./debs/emojifontmanager/com.ps.emojifontmanager_1.5.1_iphoneos-arm.deb
-Size: 41758
-MD5sum: 3cb44f0a782bdd83161cd4a5b7514859
-SHA1: 59fdcd472bbd9325beac515a87e797fe12b7bd1d
-SHA256: 31f3359d240f3b544c62ac6d15eac3bbd8405b84b1d2b8fcfd23229de294b9c7
+Filename: ./debs/emojifontmanager/com.ps.emojifontmanager_1.5.2_iphoneos-arm64.deb
+Size: 32708
+MD5sum: f3b45d87afeb246fa35ea9898c7f0ee0
+SHA1: e6d38748a579e8f7248e97fee98de6dba63add2c
+SHA256: 4a08e7b58bac0204eac96b961bfc6026943a0b61f9d67b4029150f19b983c7ce
 Section: Tweaks
 Description: Emoji font override and management.
 Author: PoomSmart
@@ -2654,16 +2692,16 @@ Name: EmojiFontManager
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojifontmanager.json
 
 Package: com.ps.emojifontmanager
-Version: 1.5.1
-Architecture: iphoneos-arm64
+Version: 1.5.2
+Architecture: iphoneos-arm
 Maintainer: PoomSmart
-Installed-Size: 372
+Installed-Size: 336
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 5.1)
-Filename: ./debs/emojifontmanager/com.ps.emojifontmanager_1.5.1_iphoneos-arm64.deb
-Size: 32666
-MD5sum: 2e64d7bf44cebccf1ac66065621ebee8
-SHA1: 641806b181dbca7ccba3dd66a48f4d099900181a
-SHA256: 62259c7cdd268188aeb38cc8f211406f28e3d2c03d9fa5aed7c595e295dd3a65
+Filename: ./debs/emojifontmanager/com.ps.emojifontmanager_1.5.2_iphoneos-arm.deb
+Size: 44782
+MD5sum: 47adbac2399adf1c8f6078cf858decd4
+SHA1: e6f671218dbe1e29c64f1900979b6c902f6ba234
+SHA256: a1e2c1650edf9f32e161d45e33f9bda24c77a6a1d54f9ebb1e9eb7541549c336
 Section: Tweaks
 Description: Emoji font override and management.
 Author: PoomSmart
@@ -2743,6 +2781,24 @@ Author: PoomSmart
 Depiction: https://poomsmart.github.io/repo/depictions/emojilayout.html
 Name: EmojiLayout
 
+Package: com.ps.emojilayout
+Version: 1.2.1
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 152
+Depends: preferenceloader, firmware (>= 5.1), firmware (<< 8.3)
+Filename: ./debs/emojiport/com.ps.emojilayout_1.2.1_iphoneos-arm.deb
+Size: 38852
+MD5sum: 1446947eb26dba13ffbc145f4dc38090
+SHA1: 1ef007dde84007b36438ad95ce1aeca349263757
+SHA256: f8581dcc9901cc0add4f4b3e2b8faa85c543286efb8a1f41bf7ea3be54bb413c
+Section: Tweaks
+Description: Layout the emoji keyboard.
+Tag: compatible::ios6, compatible::ios7, compatible::ios8
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/emojilayout.html
+Name: EmojiLayout
+
 Package: com.ps.emojilibrary
 Version: 1.8.0
 Architecture: iphoneos-arm64
@@ -2815,6 +2871,42 @@ Depiction: https://poomsmart.github.io/repo/depictions/emojilibrary.html
 Name: EmojiLibrary
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojilibrary.json
 
+Package: com.ps.emojilibrary
+Version: 1.8.1
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 648
+Filename: ./debs/emojiport/com.ps.emojilibrary_1.8.1_iphoneos-arm.deb
+Size: 100302
+MD5sum: 874119c6ed5e5f5b42e14c804ce6e8ed
+SHA1: 8b587facc6dbbefc7d63b0e26e1d9005e939ef58
+SHA256: cb0a0191c60b8471cbfac0d255f1889a5b1a2b6441a044ad5a862c241414c1e1
+Section: Development
+Description: Master library for PoomSmart's emoji tweaks.
+Tag: role::developer
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/emojilibrary.html
+Name: EmojiLibrary
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojilibrary.json
+
+Package: com.ps.emojilibrary
+Version: 1.8.1
+Architecture: iphoneos-arm64
+Maintainer: PoomSmart
+Installed-Size: 424
+Filename: ./debs/emojiport/com.ps.emojilibrary_1.8.1_iphoneos-arm64.deb
+Size: 36786
+MD5sum: 0e55aa3b58e89b61517225dbaecba687
+SHA1: ab1718c2f22e79d612401b22833a4a5a385ee761
+SHA256: 061b875d121f47559fd980c8e0cc2030a3fa05b0c8a84af7053ee78fe8d4d55c
+Section: Development
+Description: Master library for PoomSmart's emoji tweaks.
+Tag: role::developer
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/emojilibrary.html
+Name: EmojiLibrary
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojilibrary.json
+
 Package: com.ps.emojilocalization
 Version: 1.1.2
 Architecture: iphoneos-arm
@@ -2843,6 +2935,23 @@ Size: 18380
 MD5sum: 672036f6ee34a27f162640fc2dc2ccb9
 SHA1: 7906a6197bce810e8f14156837b2e47ad8f41bff
 SHA256: 483cefcc3217888a469e58b5cc1c68486f68111c7a8db8bd85413c9d07a6fe81
+Section: Tweaks
+Description: Latest localization for emoji keyboard.
+Tag: compatible::ios5, compatible::ios6, compatible::ios7, compatible::ios8, compatible::ios9
+Author: PoomSmart
+Name: EmojiLocalization
+
+Package: com.ps.emojilocalization
+Version: 1.1.4
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 252
+Depends: mobilesubstrate, firmware (>= 5.1), firmware (<< 9.1)
+Filename: ./debs/emojiport/com.ps.emojilocalization_1.1.4_iphoneos-arm.deb
+Size: 18706
+MD5sum: dfdaec4c0dc05fee3c4e9c9071c3f27a
+SHA1: b4158d0b15accbaa90381a64ebf9a1d036e7796a
+SHA256: 3ab74748d3451f55e20febd9d876468eb0b3f18dafbd7665e9b3bda1fc5f463c
 Section: Tweaks
 Description: Latest localization for emoji keyboard.
 Tag: compatible::ios5, compatible::ios6, compatible::ios7, compatible::ios8, compatible::ios9
@@ -3097,6 +3206,25 @@ Size: 25014
 MD5sum: 27880eb31d0f343a313ff0aff2798e0d
 SHA1: df693b77ac32bc61a86295be90ca58d795385c3e
 SHA256: 2c9064a402404d568a1f15724702b492556477df9334e4ebf6fb79f59a2e6364
+Section: Tweaks
+Description: Latest emojis for iOS 5.1
+Tag: compatible::ios5
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/emojiport_5_1.html
+Name: EmojiPort (iOS 5.1)
+
+Package: com.ps.emojiportalpha
+Version: 1.1.0
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 112
+Depends: mobilesubstrate, preferenceloader, firmware (>= 5.1), firmware (<< 6.0), com.ps.emojilayout (>= 1.2.1), com.ps.emojiattributes (>= 1.10.3), com.ps.emojilocalization (>= 1.1.4), com.ps.emojilibrary (>= 1.8.1)
+Conflicts: com.ps.emoji10alpha
+Filename: ./debs/emojiport/com.ps.emojiportalpha_1.1.0_iphoneos-arm.deb
+Size: 24570
+MD5sum: 4f6e69fe86f4818436e714d28d4a92b4
+SHA1: 8a3fc028dacb4904d45a41c5fb95866b7a07b94f
+SHA256: dff8fb514b41b9dac2de9620ba71a112e738572730dccdb5f04fee26ca13a8fd
 Section: Tweaks
 Description: Latest emojis for iOS 5.1
 Tag: compatible::ios5
