@@ -9300,6 +9300,42 @@ Name: YouChooseQuality
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/youchoosequality.json
 
 Package: com.ps.youchoosequality
+Version: 1.0.12
+Architecture: iphoneos-arm64
+Maintainer: PoomSmart
+Installed-Size: 208
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 11.0)
+Filename: ./debs/youtube/youchoosequality/com.ps.youchoosequality_1.0.12_iphoneos-arm64.deb
+Size: 15268
+MD5sum: 6e9f9cd32ca47fd6730a78a5ff7bbd1f
+SHA1: cd03ff5ad9b5b9069a41f6a8c19f2ba0ff1455b9
+SHA256: 7244cfaf57ee5acff73232f8cc0f446d791b012831156d401294ad9de9b0f768
+Section: Tweaks
+Description: Auto-selects the video quality of choice in iOS YouTube app.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/youchoosequality.html
+Name: YouChooseQuality
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/youchoosequality.json
+
+Package: com.ps.youchoosequality
+Version: 1.0.12
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 192
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 11.0)
+Filename: ./debs/youtube/youchoosequality/com.ps.youchoosequality_1.0.12_iphoneos-arm.deb
+Size: 15342
+MD5sum: e1eb6811b111599c9c1a90218861a415
+SHA1: a38226806be2dfa79788f6f398b4bde43ff5a217
+SHA256: dabe1750753a4386a1dde464e0a50a255dcad54b7edc7adc6eb0342ab796867b
+Section: Tweaks
+Description: Auto-selects the video quality of choice in iOS YouTube app.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/youchoosequality.html
+Name: YouChooseQuality
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/youchoosequality.json
+
+Package: com.ps.youchoosequality
 Version: 1.0.2
 Architecture: iphoneos-arm64
 Maintainer: PoomSmart

@@ -1076,6 +1076,13 @@
     "description": "<p>Auto-selects the video quality of choice in iOS YouTube app.</p>",
     "changes": [
       {
+        "version": "1.0.12",
+        "details": [
+          "Fixed Shorts freezing or buffering while audio keeps playing. A short that is not already at the chosen quality restarts once from the beginning.",
+          "Added the rest of localizations."
+        ]
+      },
+      {
         "version": "1.0.11",
         "details": "Added ko localization"
       },
