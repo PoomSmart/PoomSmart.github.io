@@ -1054,6 +1054,44 @@ Depiction: https://poomsmart.github.io/repo/depictions/blurrybadges.html
 Name: BlurryBadges (iOS 13+)
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/blurrybadges.json
 
+Package: com.ps.blurrybadges
+Version: 1.5.5
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 436
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: org.thebigboss.blurrybadges, com.spicat.blurrybadges
+Filename: ./debs/springboard/com.ps.blurrybadges_1.5.5_iphoneos-arm.deb
+Size: 45352
+MD5sum: 3fac0b07e74bd0e56f656a9782744187
+SHA1: 2a603bbceec379a587ac43fa9d3b0ec34719b315
+SHA256: 5ea8d271ead1907c0adfe0accbdf690c64136303ccda8506b4cd381db073e1f7
+Section: Tweaks
+Description: Colored blur for SpringBoard icon badges.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/blurrybadges.html
+Name: BlurryBadges (iOS 13+)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/blurrybadges.json
+
+Package: com.ps.blurrybadges
+Version: 1.5.5
+Architecture: iphoneos-arm64
+Maintainer: PoomSmart
+Installed-Size: 436
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: org.thebigboss.blurrybadges, com.spicat.blurrybadges
+Filename: ./debs/springboard/com.ps.blurrybadges_1.5.5_iphoneos-arm64.deb
+Size: 43292
+MD5sum: ed8e307464dd7a41c5c24912ef098a9d
+SHA1: 78aeaecee895f5dbce2a6b3fdbece617bde50b59
+SHA256: ca7aa8babc221e9c9ee47540eb69d401218c073741392cb27f28f15a5eda8f17
+Section: Tweaks
+Description: Colored blur for SpringBoard icon badges.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/blurrybadges.html
+Name: BlurryBadges (iOS 13+)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/blurrybadges.json
+
 Package: com.ps.boldtextflipswitch
 Version: 1.0.0
 Architecture: iphoneos-arm
@@ -8610,40 +8648,6 @@ Section: Tweaks
 Description: Office 2013-styled cursor animation.
 Author: PoomSmart
 Name: SmoothCursor
-
-Package: com.ps.smoothcursorios13
-Version: 0.0.1
-Architecture: iphoneos-arm64
-Maintainer: PoomSmart
-Installed-Size: 168
-Depends: mobilesubstrate, firmware (>= 6.0)
-Conflicts: org.thebigboss.smoothcursor
-Filename: ./debs/keyboard/com.ps.smoothcursorios13_0.0.1_iphoneos-arm64.deb
-Size: 2984
-MD5sum: 8998472b4706063d7513b62483a4aa59
-SHA1: 7bf3543ddedccc2af54f65ac498ea45317246bf4
-SHA256: a0d6d8dccd184fae9ccde5da0babe9b51af62312a862ad17eccf5d5e0bbe1e5b
-Section: Tweaks
-Description: Office 2013-styled cursor animation.
-Author: PoomSmart
-Name: SmoothCursor (iOS 13+)
-
-Package: com.ps.smoothcursorios13
-Version: 0.0.1
-Architecture: iphoneos-arm
-Maintainer: PoomSmart
-Installed-Size: 136
-Depends: mobilesubstrate, firmware (>= 12.0)
-Conflicts: org.thebigboss.smoothcursor
-Filename: ./debs/keyboard/com.ps.smoothcursorios13_0.0.1_iphoneos-arm.deb
-Size: 2474
-MD5sum: 5839234c825ee565451f6ed4d05a8dba
-SHA1: 226eddc87867a7c1e403a71bf46352d141554c93
-SHA256: 7b9be90adb0cdd24a4f9f32f6aee378f11228bee8acae0db69ef2a28e5ad5ef5
-Section: Tweaks
-Description: Office 2013-styled cursor animation.
-Author: PoomSmart
-Name: SmoothCursor iOS 13
 
 Package: com.ps.smoothkb
 Version: 1.0.3
