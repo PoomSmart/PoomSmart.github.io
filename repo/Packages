@@ -4158,6 +4158,22 @@ Description: "Programmatically" enable picture in picture feature.
 Author: PoomSmart
 Name: ForceInPicture
 
+Package: com.ps.frontmostapp
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: PoomSmart
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 27.0)
+Filename: ./debs/springboard/com.ps.frontmostapp_1.0.0_iphoneos-arm64.deb
+Size: 3366
+MD5sum: 0ab7c5eac9473004d57a5766ee0d6be8
+SHA1: d0a921af4a8d977240713a0948fc1cf9d0ece43a
+SHA256: 00fc103085698b352674c4eb0079b5edd5ca3c8c8191e1e645ea45a686b0294c
+Section: Tweaks
+Description: Restores -[SpringBoard _accessibilityFrontMostApplication] on iOS 27 and later.
+Author: PoomSmart
+Name: FrontMostApp
+
 Package: com.ps.gboardall
 Version: 1.0.2
 Architecture: iphoneos-arm64
