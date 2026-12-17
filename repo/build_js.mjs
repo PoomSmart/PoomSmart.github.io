@@ -11,6 +11,7 @@ const SITE_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..
 const JS_FILES = [
   ["misc/iosver.js", "misc/iosver.min.js"],
   ["assets/emojiport.js", "assets/emojiport.min.js"],
+  ["assets/depiction-theme.js", "assets/depiction-theme.min.js"],
 ];
 
 function validateEs5(code, outputRel) {

@@ -16,6 +16,8 @@ except ImportError:
 
 root = Path(__file__).resolve().parent
 repo_root = root.parent
+site_root = repo_root.parent
+theme_script = (site_root / "assets" / "depiction-theme.min.js").read_text(encoding="utf-8").strip()
 templates_dir = repo_root / "templates"
 screenshots_dir = repo_root / "screenshots"
 depictions_dir = repo_root / "depictions"
@@ -195,6 +197,7 @@ def _prepare_depiction(entry, strict=False):
         description=description,
         extra_content=extra_content,
         source_code=html.escape(source_code) if source_code is not None else None,
+        theme_script=theme_script,
         debug=entry.get("debug"),
     ), minify_js=False, minify_css=False)
 

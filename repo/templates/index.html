@@ -4,8 +4,9 @@
 <head>
     <meta charset="utf-8">
     <title>{{ title }}</title>
-    <meta name="viewport" content="initial-scale=1, maximum-scale=1, user-scalable=0">
-    <link rel="stylesheet" href="../../assets/ios7.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0, shrink-to-fit=no">
+    <script>{{ theme_script }}</script>
+    <noscript><link rel="stylesheet" href="../../assets/ios7.min.css"></noscript>
     <link rel="stylesheet" href="../../assets/misc.min.css">
     <script src="../../assets/ios7.min.js"></script>
 </head>
@@ -47,7 +48,7 @@
 {% for change in changes %}
             <li>
 {% if change.details is iterable and (change.details is not string and change.details is not mapping) %}
-                <div style="display: flex;">
+                <div class="change">
                     <p>{{ change.version }}:&nbsp;</p>
                     <div>
 {% for subchange in change.details %}

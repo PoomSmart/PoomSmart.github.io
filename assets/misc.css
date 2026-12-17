@@ -1,18 +1,58 @@
+main {
+    display: block;
+}
+
+.screenshots-container,
+.overflow-x {
+    width: 1px;
+    min-width: 100%;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
 .screenshots-container {
-    width: 100%;
     max-height: 284px;
     white-space: nowrap;
-    overflow-x: auto;
 }
 
 .screenshots-container > img {
-    display: inline-flex;
+    display: inline-block;
+    vertical-align: top;
 }
 
-.overflow-x {
-    overflow-x: auto;
+.overflow-x > pre {
+    display: inline-block;
+    margin: 0;
 }
 
 .ios-main {
     max-width: 100%;
+    word-wrap: break-word;
+}
+
+.change {
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: flex;
+}
+
+.change > p {
+    -webkit-box-flex: 0;
+    -webkit-flex: none;
+    flex: none;
+}
+
+.change > div {
+    min-width: 0;
+    -webkit-box-flex: 1;
+    -webkit-flex: 1 1 auto;
+    flex: 1 1 auto;
+    word-wrap: break-word;
+}
+
+.ios-table > ul li .change p {
+    margin: 0;
+    padding: 0;
 }

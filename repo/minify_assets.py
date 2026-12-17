@@ -10,6 +10,7 @@ BUILD_JS = REPO_ROOT / "build_js.mjs"
 
 CSS_FILES = (
     ("assets/misc.css", "assets/misc.min.css"),
+    ("assets/ios6.css", "assets/ios6.min.css"),
     ("assets/site.css", "assets/site.min.css"),
     ("assets/emojiport.css", "assets/emojiport.min.css"),
 )

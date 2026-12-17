@@ -167,6 +167,12 @@ class DepictionTests(unittest.TestCase):
                 generated_count = rendering.generate_depictions([entry])
 
             self.assertEqual(generated_count, 1)
+            html = (depictions_dir / "smoothkb.html").read_text(encoding="utf-8")
+            self.assertIn("width=device-width", html)
+            self.assertIn("ios6.min.css", html)
+            self.assertIn("ios7.min.css", html)
+            self.assertNotIn("var legacy", html)
+            self.assertNotIn("function ()", html)
             self.assertTrue((depictions_dir / "smoothkb.html").exists())
             self.assertTrue((sileo_depictions_dir / "smoothkb.json").exists())
 
@@ -246,6 +252,7 @@ class DepictionTests(unittest.TestCase):
             assets_dir = tmp_path / "assets"
             assets_dir.mkdir()
             (assets_dir / "misc.css").write_text(".foo { color: red; }\n", encoding="utf-8")
+            (assets_dir / "ios6.css").write_text(".qux { color: red; }\n", encoding="utf-8")
             (assets_dir / "site.css").write_text(".bar { color: blue; }\n", encoding="utf-8")
             (assets_dir / "emojiport.css").write_text(".baz { color: green; }\n", encoding="utf-8")
 
@@ -255,6 +262,7 @@ class DepictionTests(unittest.TestCase):
                 minify_assets.main()
 
             self.assertEqual((assets_dir / "misc.min.css").read_text(encoding="utf-8"), ".foo{color:red}\n")
+            self.assertEqual((assets_dir / "ios6.min.css").read_text(encoding="utf-8"), ".qux{color:red}\n")
             self.assertEqual((assets_dir / "site.min.css").read_text(encoding="utf-8"), ".bar{color:blue}\n")
             self.assertEqual((assets_dir / "emojiport.min.css").read_text(encoding="utf-8"), ".baz{color:green}\n")
 
