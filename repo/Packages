@@ -2079,44 +2079,6 @@ Author: PoomSmart
 Name: EModeji
 
 Package: com.ps.emojiattributes
-Version: 1.10.0~b3
-Architecture: iphoneos-arm64
-Maintainer: PoomSmart
-Installed-Size: 472
-Depends: firmware (>= 5.1), mobilesubstrate, com.opa334.libundirect (>= 1.1.6)
-Conflicts: com.ps.flexmoji
-Filename: ./debs/emojiport/com.ps.emojiattributes_1.10.0~b3_iphoneos-arm64.deb
-Size: 34198
-MD5sum: 3e108d1eb0a1f878364dec2d2b07c440
-SHA1: b0a9886f92b9e1aac68f69b246d121061d2715ba
-SHA256: 82aa36c49da170f6df0b130798fbb35e112dd71a8f62929242c06a5fffd9722b
-Section: Tweaks
-Description: Various under-the-hood fixes for emoji display.
-Author: PoomSmart
-Depiction: https://poomsmart.github.io/repo/depictions/emojiattributes.html
-Name: EmojiAttributes
-Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojiattributes.json
-
-Package: com.ps.emojiattributes
-Version: 1.10.0~b3
-Architecture: iphoneos-arm
-Maintainer: PoomSmart
-Installed-Size: 632
-Depends: firmware (>= 5.1), mobilesubstrate, com.opa334.libundirect (>= 1.1.6)
-Conflicts: com.ps.flexmoji
-Filename: ./debs/emojiport/com.ps.emojiattributes_1.10.0~b3_iphoneos-arm.deb
-Size: 57288
-MD5sum: 218d4ecb5f3ca34935dbc3b86f9ea6ce
-SHA1: 81073b9422838f028aad3520d6eab26787150e17
-SHA256: 7b2ec76003e7c60f7c89e61d0b888098b2ab58f7d47240768edde2499b81e133
-Section: Tweaks
-Description: Various under-the-hood fixes for emoji display.
-Author: PoomSmart
-Depiction: https://poomsmart.github.io/repo/depictions/emojiattributes.html
-Name: EmojiAttributes
-Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojiattributes.json
-
-Package: com.ps.emojiattributes
 Version: 1.10.1
 Architecture: iphoneos-arm
 Maintainer: PoomSmart
@@ -3025,78 +2987,6 @@ Size: 1841994
 MD5sum: bd4fd1a141be632623f1d3cade4deee8
 SHA1: d04a619f629ec2df7134dc75016717209e8eef11
 SHA256: 382e49b7fce3f8bbf5b5225f5ce1ff119a4ca3611cc87ebd7765f8b0b77fd813
-Section: Tweaks
-Description: Latest emoji localization and metadata for iOS 10+
-Author: PoomSmart
-Depiction: https://poomsmart.github.io/repo/depictions/emojiport10resources.html
-Name: EmojiPort Resources (iOS 10+)
-Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojiport10resources.json
-
-Package: com.ps.emojiport10resources
-Version: 1.8.0
-Architecture: iphoneos-arm
-Maintainer: PoomSmart
-Installed-Size: 285688
-Depends: firmware (>= 10.0)
-Filename: ./debs/emojiport/com.ps.emojiport10resources_1.8.0_iphoneos-arm.deb
-Size: 73240638
-MD5sum: f287e3d834b930471a043a14130bb732
-SHA1: e823ecad43badde15ef481ccf99f363800a3bb9c
-SHA256: 27a79ae207fe5f65f03ab5732daaf016b53ef6cd2e42720f31481b9254ade69d
-Section: Tweaks
-Description: Latest emoji localization and metadata for iOS 10+
-Author: PoomSmart
-Depiction: https://poomsmart.github.io/repo/depictions/emojiport10resources.html
-Name: EmojiPort Resources (iOS 10+)
-Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojiport10resources.json
-
-Package: com.ps.emojiport10resources
-Version: 1.8.0
-Architecture: iphoneos-arm64
-Maintainer: PoomSmart
-Installed-Size: 285688
-Depends: firmware (>= 10.0)
-Filename: ./debs/emojiport/com.ps.emojiport10resources_1.8.0_iphoneos-arm64.deb
-Size: 73237568
-MD5sum: b1316929b287607195d0fe14d0f0793c
-SHA1: 25c845958106d8dca031578724b17f7fd10a2747
-SHA256: 772a1ba1d9fe32a2fff3276c2f705a1769953e668ffb640006d21a4ca1b39895
-Section: Tweaks
-Description: Latest emoji localization and metadata for iOS 10+
-Author: PoomSmart
-Depiction: https://poomsmart.github.io/repo/depictions/emojiport10resources.html
-Name: EmojiPort Resources (iOS 10+)
-Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojiport10resources.json
-
-Package: com.ps.emojiport10resources
-Version: 1.9.0
-Architecture: iphoneos-arm64
-Maintainer: PoomSmart
-Installed-Size: 237624
-Depends: firmware (>= 10.0), com.ps.emojiport10resources-assets17 | com.ps.emojiport10resources-assets16
-Filename: ./debs/emojiport/com.ps.emojiport10resources_1.9.0_iphoneos-arm64.deb
-Size: 49728258
-MD5sum: 2dede638912c8b4bc0466a1ff5b4ab93
-SHA1: e2c0083820f9ef8a310f2b2ddc596ae4736476e9
-SHA256: 489d7543c31db96c2d57dc24fe17031ce20454890dd9daa61ec2da58496482b7
-Section: Tweaks
-Description: Latest emoji localization and metadata for iOS 10+
-Author: PoomSmart
-Depiction: https://poomsmart.github.io/repo/depictions/emojiport10resources.html
-Name: EmojiPort Resources (iOS 10+)
-Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojiport10resources.json
-
-Package: com.ps.emojiport10resources
-Version: 1.9.0
-Architecture: iphoneos-arm
-Maintainer: PoomSmart
-Installed-Size: 237624
-Depends: firmware (>= 10.0), com.ps.emojiport10resources-assets17 | com.ps.emojiport10resources-assets16
-Filename: ./debs/emojiport/com.ps.emojiport10resources_1.9.0_iphoneos-arm.deb
-Size: 49722658
-MD5sum: 359dd5c30677470a39eafaad9268ed79
-SHA1: 03b331b19fb820d151f9f2ea0015d2e78b37e4ea
-SHA256: a92d7f54f4dfab10d398cd96ef4e994c377d643344551d990b5e0476770f31db
 Section: Tweaks
 Description: Latest emoji localization and metadata for iOS 10+
 Author: PoomSmart

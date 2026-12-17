@@ -7,14 +7,6 @@
       {
         "version": "1.10.0",
         "details": "Moved iOS 12+ search indexes into a separate package so iOS 10-11 installs use much less space"
-      },
-      {
-        "version": "1.9.0",
-        "details": "Extracted iOS 16- and iOS 17+ assets into separate resource tweaks"
-      },
-      {
-        "version": "1.8.0",
-        "details": "Updated to iOS 26.4 assets"
       }
     ],
     "description": "<p>Up-to-date emoji assets (bitmap, localization, metadata) specific to iOS 10 and above.</p>"
@@ -35,10 +27,6 @@
       {
         "version": "1.10.1",
         "details": "Fixed memory leak issues"
-      },
-      {
-        "version": "1.10.0~b3",
-        "details": "Fixed the tweak broken on iOS 12.1 - 15.3"
       }
     ],
     "description": "<p>Various under-the-hood fixes for emoji display. See <a target=\"_blank\" href=\"https://github.com/PoomSmart/EmojiAttributes/blob/master/README.md\">here</a> for more information.</p>"
