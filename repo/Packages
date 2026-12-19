@@ -1386,6 +1386,48 @@ Depiction: https://poomsmart.github.io/repo/depictions/camelapsedplus.html
 Name: CamElapsed+
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/camelapsedplus.json
 
+Package: com.ps.camelapsedplus
+Version: 1.0.2
+Architecture: iphoneos-arm64
+Maintainer: PoomSmart
+Installed-Size: 196
+Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
+Conflicts: org.thebigboss.camelapsedplus
+Replaces: org.thebigboss.camelapsedplus
+Provides: org.thebigboss.camelapsedplus
+Filename: ./debs/camera/com.ps.camelapsedplus_1.0.2_iphoneos-arm64.deb
+Size: 20274
+MD5sum: 554ccbca4449bf15ecb9ca589d70c583
+SHA1: c3462896dfd667c705fd5cce7c95d8a5057a82e2
+SHA256: e2671651666c3835931bb0599c1c5eb5853eaf0fffed58f1c6d48b9bbe66d7f1
+Section: Tweaks
+Description: Adds sub-seconds to an elapsed time when recording a video in iOS Camera app.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/camelapsedplus.html
+Name: CamElapsed+
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/camelapsedplus.json
+
+Package: com.ps.camelapsedplus
+Version: 1.0.2
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 164
+Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
+Conflicts: org.thebigboss.camelapsedplus
+Replaces: org.thebigboss.camelapsedplus
+Provides: org.thebigboss.camelapsedplus
+Filename: ./debs/camera/com.ps.camelapsedplus_1.0.2_iphoneos-arm.deb
+Size: 20314
+MD5sum: d96156ff193f6a674b0d6edd12469c93
+SHA1: d053db74b2ce9b0c67fabf276ee381c15365ceb4
+SHA256: abc1794637c7b784a631277e1d8f5aefe572ad7b1d2ad2226606ec9f973dc349
+Section: Tweaks
+Description: Adds sub-seconds to an elapsed time when recording a video in iOS Camera app.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/camelapsedplus.html
+Name: CamElapsed+
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/camelapsedplus.json
+
 Package: com.ps.cameragridflipswitch
 Version: 1.0.0
 Architecture: iphoneos-arm

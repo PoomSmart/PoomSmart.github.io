@@ -182,7 +182,15 @@
     "title": "CamElapsed+",
     "ios": "[11.0,)",
     "screenshots": true,
-    "no_changelog": true,
+    "changes": [
+      {
+        "version": "1.0.2",
+        "details": [
+          "Fixed a crash on iOS 26 and later when recording a video with a sub-second time format selected.",
+          "On iOS 26 and later, the sub-second elapsed time now shows while recording, and the time badge resizes to fit it."
+        ]
+      }
+    ],
     "description": "<p>Adds sub-seconds to an elapsed time when recording a video in iOS Camera app.</p>"
   },
   {
