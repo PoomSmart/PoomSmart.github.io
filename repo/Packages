@@ -7923,6 +7923,48 @@ Depiction: https://poomsmart.github.io/repo/depictions/recordntorch.html
 Name: Record 'n' Torch (iOS 11+)
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/recordntorch.json
 
+Package: com.ps.recordntorch
+Version: 1.8.5
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 136
+Depends: mobilesubstrate, firmware (>= 11.0), gsc.camera-flash, firmware (<< 27.0) | com.opa334.libundirect (>= 1.1.6)
+Conflicts: org.thebigboss.recordntorch, com.spicat.recordntorch
+Replaces: org.thebigboss.recordntorch, com.spicat.recordntorch
+Provides: org.thebigboss.recordntorch, com.spicat.recordntorch
+Filename: ./debs/camera/com.ps.recordntorch_1.8.5_iphoneos-arm.deb
+Size: 6764
+MD5sum: f8eb7674ec5855efda1b05c4a0853bfe
+SHA1: 1c5e292abd9155917864bb3a743bc78d841860f0
+SHA256: 92cb56bf40cbd1181ab8fb77c017df43cb352c97a5ac2a340e96f9763d0994aa
+Section: Tweaks
+Description: Toggles flashlight LEDs while recording video.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/recordntorch.html
+Name: Record 'n' Torch (iOS 11+)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/recordntorch.json
+
+Package: com.ps.recordntorch
+Version: 1.8.5
+Architecture: iphoneos-arm64
+Maintainer: PoomSmart
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 11.0), gsc.camera-flash, firmware (<< 27.0) | com.opa334.libundirect (>= 1.1.6)
+Conflicts: org.thebigboss.recordntorch, com.spicat.recordntorch
+Replaces: org.thebigboss.recordntorch, com.spicat.recordntorch
+Provides: org.thebigboss.recordntorch, com.spicat.recordntorch
+Filename: ./debs/camera/com.ps.recordntorch_1.8.5_iphoneos-arm64.deb
+Size: 6516
+MD5sum: af584353fab070336a408a7195881501
+SHA1: 81c723598fb456ae6f5aadccde6f424583de5af0
+SHA256: 7220a7a75dccc23498e1b1eabaa1725cc84412397ece61ca186f28c97a543a9a
+Section: Tweaks
+Description: Toggles flashlight LEDs while recording video.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/recordntorch.html
+Name: Record 'n' Torch (iOS 11+)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/recordntorch.json
+
 Package: com.ps.recordpause
 Version: 2.0.2
 Architecture: iphoneos-arm64
