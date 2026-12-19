@@ -178,6 +178,18 @@
     "description": "<p>An iOS application to control individual flashlight LEDs. <a target=\"_blank\" href=\"https://github.com/PoomSmart/TrollLEDs\">README</a></p><br/><p><a target=\"_blank\" href=\"https://github.com/PoomSmart/TrollLEDs/releases\">Changelog</a></p>"
   },
   {
+    "file": "cameramodes",
+    "title": "CameraModes",
+    "ios": "[11.0,)",
+    "changes": [
+      {
+        "version": "1.2.3",
+        "details": "On iOS 27, camera modes you disable are hidden from the mode selector."
+      }
+    ],
+    "description": "<p>Specifies available camera modes.</p>"
+  },
+  {
     "file": "camelapsedplus",
     "title": "CamElapsed+",
     "ios": "[11.0,)",

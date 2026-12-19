@@ -1485,6 +1485,48 @@ Description: Specify available camera modes.
 Author: PoomSmart
 Name: CameraModes
 
+Package: com.ps.cameramodes
+Version: 1.2.3
+Architecture: iphoneos-arm64
+Maintainer: PoomSmart
+Installed-Size: 400
+Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
+Conflicts: org.thebigboss.cameramodes
+Replaces: org.thebigboss.cameramodes
+Provides: org.thebigboss.cameramodes
+Filename: ./debs/camera/com.ps.cameramodes_1.2.3_iphoneos-arm64.deb
+Size: 36650
+MD5sum: 3b67517e502747fe8f2653ba6c2c2a4f
+SHA1: 59d5221c3cea1b8ca2a1fb4c8e10a739bdae57dd
+SHA256: 23e6fd377bbfb55923482fdf90fbc459caadb6b75a21ecd425dbceac20d5f3ab
+Section: Tweaks
+Description: Specifies available camera modes.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/cameramodes.html
+Name: CameraModes
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/cameramodes.json
+
+Package: com.ps.cameramodes
+Version: 1.2.3
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 336
+Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
+Conflicts: org.thebigboss.cameramodes
+Replaces: org.thebigboss.cameramodes
+Provides: org.thebigboss.cameramodes
+Filename: ./debs/camera/com.ps.cameramodes_1.2.3_iphoneos-arm.deb
+Size: 37684
+MD5sum: aaa37bb6215d297bb1336c762708ba92
+SHA1: 301e28a8cc4d1c411155d06755cd9bf259c7912a
+SHA256: 3153c2b2f681773857761b7fe1aa13600a76c020c09c62137ca88c53e92ccf72
+Section: Tweaks
+Description: Specifies available camera modes.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/cameramodes.html
+Name: CameraModes
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/cameramodes.json
+
 Package: com.ps.camswitchdown
 Version: 1.5.0
 Architecture: iphoneos-arm
