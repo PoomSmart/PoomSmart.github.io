@@ -236,7 +236,7 @@ def generate_depictions(entries, strict=False):
 
         sileo_output_path = sileo_depictions_dir / f"{file_name}.json"
         with sileo_output_path.open("w", encoding="utf-8") as out_file:
-            json.dump(prepared["sileo_data"], out_file)
+            json.dump(prepared["sileo_data"], out_file, separators=(",", ":"))
         print(f"Generated {sileo_output_path}")
 
     return generated_count

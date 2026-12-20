@@ -1,3 +1,4 @@
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -174,7 +175,11 @@ class DepictionTests(unittest.TestCase):
             self.assertNotIn("var legacy", html)
             self.assertNotIn("function ()", html)
             self.assertTrue((depictions_dir / "smoothkb.html").exists())
-            self.assertTrue((sileo_depictions_dir / "smoothkb.json").exists())
+            sileo_json = (sileo_depictions_dir / "smoothkb.json").read_text(encoding="utf-8")
+            self.assertEqual(
+                sileo_json,
+                json.dumps(json.loads(sileo_json), separators=(",", ":")),
+            )
 
     def test_generate_depictions_uses_executor_for_multiple_entries(self):
         class FakeExecutor:
