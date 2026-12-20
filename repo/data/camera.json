@@ -251,5 +251,21 @@
         ]
       }
     ]
+  },
+  {
+    "file": "stillcaptureenabler",
+    "title": "Still Capture Enabler",
+    "ios": "[15.0,)",
+    "description": "<p>Takes still images during video recording in the iPad Camera app.</p>",
+    "changes": [
+      {
+        "version": "1.0.1",
+        "details": "Fixed tweak not working on iPadOS 27"
+      },
+      {
+        "version": "1.0.0",
+        "details": "Initial release."
+      }
+    ]
   }
 ]

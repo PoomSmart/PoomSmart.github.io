@@ -8800,6 +8800,42 @@ Description: Takes still images during video recording for iPadOS.
 Author: PoomSmart
 Name: Still Capture Enabler (iPadOS 15+)
 
+Package: com.ps.stillcaptureenabler
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: PoomSmart
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), gsc.ipad, gsc.still-camera | gsc.front-facing-camera
+Filename: ./debs/camera/com.ps.stillcaptureenabler_1.0.1_iphoneos-arm64.deb
+Size: 5160
+MD5sum: f8505084232124b4f19e09334eecd203
+SHA1: 931d7647a7ae661c40a5a53970d2bf477baa5d73
+SHA256: c9a252e6d678b10ffcdfb381b193f3ad1a30c770bd2941eb79105b733911f6aa
+Section: Tweaks
+Description: Takes still images during video recording for iPadOS.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/stillcaptureenabler.html
+Name: Still Capture Enabler (iPadOS 15+)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/stillcaptureenabler.json
+
+Package: com.ps.stillcaptureenabler
+Version: 1.0.1
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), gsc.ipad, gsc.still-camera | gsc.front-facing-camera
+Filename: ./debs/camera/com.ps.stillcaptureenabler_1.0.1_iphoneos-arm.deb
+Size: 5088
+MD5sum: 98f879baa893dfeb426072dadbdcba50
+SHA1: d71ae7661bf822e1a1afaf957aa04b81b63d3e2b
+SHA256: 403dd5db2f5cfda2fdfcdc1c2472f95acd9b1159992ffc8b73af225bc9a3e992
+Section: Tweaks
+Description: Takes still images during video recording for iPadOS.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/stillcaptureenabler.html
+Name: Still Capture Enabler (iPadOS 15+)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/stillcaptureenabler.json
+
 Package: com.ps.tapformore
 Version: 1.0.2
 Architecture: iphoneos-arm
