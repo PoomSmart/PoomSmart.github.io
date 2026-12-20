@@ -122,9 +122,13 @@
   {
     "file": "tapvideoconfig",
     "title": "TapVideoConfig",
-    "ios": "[11.0,)",
-    "description": "<p>Taps the Camera framerate indicator to pick a video configuration. Video and Slo-mo keep separate preferences. Pair with VideoHFR to use slo-mo HFR rates in Video mode.</p>",
+    "ios": "[11.0, 26.0)",
+    "description": "<p>Taps the Camera framerate indicator to pick a video configuration. Video and Slo-mo keep separate preferences. Pair with VideoHFR to use slo-mo HFR rates in Video mode. Not for iOS 26+, which has a first-party FORMAT picker.</p>",
     "changes": [
+      {
+        "version": "1.0.5",
+        "details": "Updated the maximum supported iOS version to iOS 18.x, as iOS 26+ already provide the quality selection out of the box."
+      },
       {
         "version": "1.0.4",
         "details": [

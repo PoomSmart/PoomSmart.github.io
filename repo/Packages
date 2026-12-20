@@ -8986,6 +8986,48 @@ Depiction: https://poomsmart.github.io/repo/depictions/tapvideoconfig.html
 Name: TapVideoConfig
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/tapvideoconfig.json
 
+Package: com.ps.tapvideoconfig
+Version: 1.0.5
+Architecture: iphoneos-arm64
+Maintainer: PoomSmart
+Installed-Size: 172
+Depends: mobilesubstrate, firmware (>= 11.0), firmware (<< 26.0)
+Conflicts: com.spicat.tapvideoconfig
+Replaces: com.spicat.tapvideoconfig
+Provides: com.spicat.tapvideoconfig
+Filename: ./debs/camera/com.ps.tapvideoconfig_1.0.5_iphoneos-arm64.deb
+Size: 8800
+MD5sum: b3bb83cd61b5d96cd5ec62c046b8bc78
+SHA1: 05e32ce8743f2f3124e679498bdb2df9354aa40d
+SHA256: 122bd29b5abae8ec44a0c8e958a65dec58ae997424c418c59c2d80575010ea97
+Section: Tweaks
+Description: Changes video configuration directly in iOS Camera app.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/tapvideoconfig.html
+Name: TapVideoConfig
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/tapvideoconfig.json
+
+Package: com.ps.tapvideoconfig
+Version: 1.0.5
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 140
+Depends: mobilesubstrate, firmware (>= 11.0), firmware (<< 26.0)
+Conflicts: com.spicat.tapvideoconfig
+Replaces: com.spicat.tapvideoconfig
+Provides: com.spicat.tapvideoconfig
+Filename: ./debs/camera/com.ps.tapvideoconfig_1.0.5_iphoneos-arm.deb
+Size: 11034
+MD5sum: ff0a6d5ad32f843d1e07215be9fef885
+SHA1: 35295516f86dd56eb8dae6c4cb1b0e61312def5c
+SHA256: bc2b4ee29b355d837dac1bbb4c56a8dd1de05015111c3117d73f4f8460807b7a
+Section: Tweaks
+Description: Changes video configuration directly in iOS Camera app.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/tapvideoconfig.html
+Name: TapVideoConfig
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/tapvideoconfig.json
+
 Package: com.ps.tossfaceefm
 Version: 15.0.0
 Architecture: iphoneos-arm
