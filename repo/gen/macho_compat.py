@@ -367,6 +367,7 @@ class _Image:
     sections: tuple[str, ...]
     segments: tuple[str, ...]
     minoses: tuple[tuple[int, int, int], ...]
+    ptrauth_objc_class_ro: bool = False
 
 
 def _parse_thin(data: bytes) -> _Image:
@@ -398,6 +399,7 @@ def _parse_thin(data: bytes) -> _Image:
     sections: list[str] = []
     segments: list[str] = []
     minoses: list[tuple[int, int, int]] = []
+    ptrauth_objc_class_ro = False
     for _ in range(ncmds):
         if command_offset + 8 > len(data):
             raise ValueError("truncated load command")
@@ -419,7 +421,20 @@ def _parse_thin(data: bytes) -> _Image:
                 start = section_offset + index * section_size
                 if start + 16 > command_offset + cmdsize:
                     raise ValueError("truncated section list")
-                sections.append(_c_string(data[start : start + 16]))
+                sectname = _c_string(data[start : start + 16])
+                sections.append(sectname)
+                if (
+                    cmd == _LC_SEGMENT_64
+                    and sectname == "__objc_data"
+                    and not ptrauth_objc_class_ro
+                    and start + 52 <= command_offset + cmdsize
+                ):
+                    _addr, sect_size, sect_off = struct.unpack_from(
+                        endian + "QQI", data, start + 32
+                    )
+                    ptrauth_objc_class_ro = _has_ptrauth_objc_class_ro(
+                        data, sect_off, sect_size, endian
+                    )
         elif cmd == _LC_VERSION_MIN_IPHONEOS:
             version = struct.unpack_from(endian + "I", data, command_offset + 8)[0]
             minoses.append(_unpack_version(version))
@@ -437,7 +452,23 @@ def _parse_thin(data: bytes) -> _Image:
         sections=tuple(sections),
         segments=tuple(segments),
         minoses=tuple(minoses),
+        ptrauth_objc_class_ro=ptrauth_objc_class_ro,
     )
+
+
+def _has_ptrauth_objc_class_ro(data: bytes, offset: int, size: int, endian: str) -> bool:
+    """Detect arm64e auth-rebase fixups with class_ro discriminator 0x61F8 in __objc_data."""
+    end = min(offset + size, len(data))
+    for pos in range(offset, end - 39, 40):
+        word = struct.unpack_from(endian + "Q", data, pos + 32)[0]
+        auth = (word >> 63) & 1
+        bind = (word >> 62) & 1
+        diversity = (word >> 32) & 0xFFFF
+        addr_div = (word >> 48) & 1
+        key = (word >> 49) & 3
+        if auth == 1 and bind == 0 and diversity == 0x61F8 and addr_div == 1 and key == 2:
+            return True
+    return False
 
 
 def _slice_issues(image: _Image) -> list[SliceIssue]:
@@ -449,14 +480,25 @@ def _slice_issues(image: _Image) -> list[SliceIssue]:
                 "32-bit slice linked without ld-classic (__picsymbolstub5)",
             )
         )
-    if image.arch == "arm64e" and image.caps == 0x80 and _below(image.minoses, 14):
+    if image.arch == "arm64e" and image.caps == 0x80 and _below(image.minoses, (14, 0, 0)):
         issues.append(
             SliceIssue(
                 image.arch,
                 "arm64e ABI 0x80 is incompatible with iOS earlier than 14.0",
             )
         )
-    if "__DATA_CONST" in image.segments and _below(image.minoses, 9):
+    if (
+        image.arch == "arm64e"
+        and image.ptrauth_objc_class_ro
+        and _below(image.minoses, (15, 4, 0))
+    ):
+        issues.append(
+            SliceIssue(
+                image.arch,
+                "arm64e ObjC class_ro ptrauth is incompatible with iOS earlier than 15.4",
+            )
+        )
+    if "__DATA_CONST" in image.segments and _below(image.minoses, (9, 0, 0)):
         issues.append(
             SliceIssue(
                 image.arch,
@@ -477,8 +519,11 @@ def _arch_name(cputype: int, cpusubtype: int) -> str:
     return f"cpu({cputype},{subtype})"
 
 
-def _below(minoses: tuple[tuple[int, int, int], ...], major: int) -> bool:
-    return any(version < (major, 0, 0) for version in minoses)
+def _below(
+    minoses: tuple[tuple[int, int, int], ...],
+    floor: tuple[int, int, int],
+) -> bool:
+    return any(version < floor for version in minoses)
 
 
 def _unpack_version(packed: int) -> tuple[int, int, int]:

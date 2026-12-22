@@ -120,6 +120,20 @@ class MachOCompatTests(unittest.TestCase):
         )
         self.assertEqual(issues_in_macho(image), [])
 
+    def test_arm64e_class_ro_ptrauth_below_ios_15_4_fails(self):
+        image = _arm64e_with_objc_data(15, 0, auth_class_ro=True)
+        issues = issues_in_macho(image)
+        self.assertEqual([issue.arch for issue in issues], ["arm64e"])
+        self.assertIn("15.4", issues[0].rule)
+
+    def test_arm64e_class_ro_ptrauth_on_ios_15_4_passes(self):
+        image = _arm64e_with_objc_data(15, 4, auth_class_ro=True)
+        self.assertEqual(issues_in_macho(image), [])
+
+    def test_arm64e_plain_class_ro_below_ios_15_4_passes(self):
+        image = _arm64e_with_objc_data(15, 0, auth_class_ro=False)
+        self.assertEqual(issues_in_macho(image), [])
+
     def test_data_const_below_ios_9_fails(self):
         image = _macho(
             0x0100000C,
@@ -208,6 +222,36 @@ class _Record:
 
 def _record(depiction, architecture, depends):
     return _Record(depiction, architecture, depends)
+
+
+def _arm64e_with_objc_data(major, minor, auth_class_ro):
+    # 32-byte mach_header_64 + 152-byte LC_SEGMENT_64 (1 section) + 24-byte LC_BUILD_VERSION = 208
+    sect_off = 208
+    sect_size = 40
+    sect = struct.pack(
+        "<16s16sQQIIIIIIII",
+        b"__objc_data".ljust(16, b"\0"),
+        b"__DATA".ljust(16, b"\0"),
+        0,
+        sect_size,
+        sect_off,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+    )
+    prefix = struct.pack("<16sQQQQIIII", b"__DATA".ljust(16, b"\0"), 0, 0, 0, 0, 7, 3, 1, 0)
+    seg = struct.pack("<II", 0x19, 8 + len(prefix) + len(sect)) + prefix + sect
+    image = _macho(0x0100000C, 2 | (0x80 << 24), [seg, _build_version(major, minor)], 64)
+    if auth_class_ro:
+        # auth=1, bind=0, key=DA(2), addrDiv=1, diversity=0x61F8
+        word = (1 << 63) | (2 << 49) | (1 << 48) | (0x61F8 << 32)
+    else:
+        word = 0xC000
+    return image + b"\0" * 32 + struct.pack("<Q", word)
 
 
 if __name__ == "__main__":
