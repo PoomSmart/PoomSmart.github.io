@@ -7,11 +7,11 @@
     "changes": [
       {
         "version": "1.1.0",
-        "details": "Fixed Bluetooth not turning off on iOS 15"
+        "details": "Fixed Bluetooth not turning off on iOS 15."
       },
       {
         "version": "1.0.0",
-        "details": "Compiled with ARC"
+        "details": "Compiled with ARC."
       }
     ]
   },
@@ -24,11 +24,11 @@
     "changes": [
       {
         "version": "1.5.5",
-        "details": "Fixed crashing on iOS 27+"
+        "details": "Fixed crashing on iOS 27+."
       },
       {
         "version": "1.5.4",
-        "details": "Fixed support on iOS 18+"
+        "details": "Fixed support on iOS 18+."
       }
     ]
   },
@@ -60,7 +60,7 @@
     "changes": [
       {
         "version": "1.4.0",
-        "details": "Removed icon grid size overrides, please use PadGrid to adjust this instead"
+        "details": "Removed icon grid size overrides, please use PadGrid to adjust this instead."
       }
     ]
   },
@@ -72,15 +72,15 @@
     "changes": [
       {
         "version": "1.1.3",
-        "details": "Added a Settings icon"
+        "details": "Added a Settings icon."
       },
       {
         "version": "1.1.2",
-        "details": "(Rootless-only) Fixed preference not working"
+        "details": "(Rootless-only) Fixed preference not working."
       },
       {
         "version": "1.1.1",
-        "details": "Fixed tweak not being injected into SpringBoard sometimes"
+        "details": "Fixed tweak not being injected into SpringBoard sometimes."
       }
     ]
   },
@@ -92,7 +92,7 @@
     "changes": [
       {
         "version": "1.0.0",
-        "details": "Initial release"
+        "details": "Initial release."
       }
     ]
   },
@@ -104,15 +104,15 @@
     "changes": [
       {
         "version": "1.2.0",
-        "details": "Added Reduce edge insets option for iPadOS 15+"
+        "details": "Added Reduce edge insets option for iPadOS 15+."
       },
       {
         "version": "1.1.2",
-        "details": "Made IconOrder an option for icon layout persistence library"
+        "details": "Made IconOrder an option for icon layout persistence library."
       },
       {
         "version": "1.1.1",
-        "details": "Added folder rows and columns settings (iOS 14+, contributed by @UInt2048)"
+        "details": "Added folder rows and columns settings (iOS 14+, contributed by @UInt2048)."
       }
     ]
   }

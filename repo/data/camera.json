@@ -8,14 +8,14 @@
       {
         "version": "1.0.0",
         "details": [
-          "720p60 on iPhone 4s and 1080p60 on iPhone 5s",
-          "High Profile H.264 for 5s 1080p60",
-          "Install gated to iPhone 4s and 5s"
+          "720p60 on iPhone 4s and 1080p60 on iPhone 5s.",
+          "High Profile H.264 for 5s 1080p60.",
+          "Install gated to iPhone 4s and 5s."
         ]
       },
       {
         "version": "1.0.0~b1",
-        "details": "Compiled with the latest SDK"
+        "details": "Compiled with the latest SDK."
       }
     ]
   },
@@ -28,58 +28,58 @@
     "changes": [
       {
         "version": "1.4.2",
-        "details": "On iOS 18 and later, tapping the flashlight icon in the expanded Control Center module changes the LED mode"
+        "details": "On iOS 18 and later, tapping the flashlight icon in the expanded Control Center module changes the LED mode."
       },
       {
         "version": "1.4.1",
-        "details": "Tapping the Control Center flashlight icon changes the LED mode instead of collapsing the module"
+        "details": "Tapping the Control Center flashlight icon changes the LED mode instead of collapsing the module."
       },
       {
         "version": "1.4.0",
         "details": [
-          "Stock Camera torch follows the selected LED mode",
-          "Restored iOS 7 support. The Control Center tap stays on iOS 13 and newer",
-          "On iOS 7-10, install the separate AmberFlipswitch package to switch modes"
+          "Stock Camera torch follows the selected LED mode.",
+          "Restored iOS 7 support. The Control Center tap stays on iOS 13 and newer.",
+          "On iOS 7-10, install the separate AmberFlipswitch package to switch modes."
         ]
       },
       {
         "version": "1.3.0",
-        "details": "Added iOS 18+ support"
+        "details": "Added iOS 18+ support."
       },
       {
         "version": "1.2.4",
-        "details": "Optimized the code that detects the camera version"
+        "details": "Optimized the code that detects the camera version."
       },
       {
         "version": "1.2.3",
-        "details": "Re-added support for iOS 13, you can tap the flashlight icon to switch between modes"
+        "details": "Re-added support for iOS 13, you can tap the flashlight icon to switch between modes."
       },
       {
         "version": "1.2.2",
-        "details": "Removed debug logging"
+        "details": "Removed debug logging."
       },
       {
         "version": "1.2.1",
         "details": [
-          "You can also tap the text under the flashlight icon to switch between modes",
-          "Some code refactoring"
+          "You can also tap the text under the flashlight icon to switch between modes.",
+          "Some code refactoring."
         ]
       },
       {
         "version": "1.2.0",
-        "details": "You now tap the flashlight icon to switch between modes instead of swiping, iOS 14+"
+        "details": "You now tap the flashlight icon to switch between modes instead of swiping, iOS 14+."
       },
       {
         "version": "1.1.1",
-        "details": "Fixed respring bug when expanding the flashlight CC button"
+        "details": "Fixed respring bug when expanding the flashlight CC button."
       },
       {
         "version": "1.1.0",
-        "details": "Rootless mode (Swipe-only), iOS 11+"
+        "details": "Rootless mode (Swipe-only), iOS 11+."
       },
       {
         "version": "1.0.2",
-        "details": "Fixed crashing on iOS 12 when opening flashlight CC module"
+        "details": "Fixed crashing on iOS 12 when opening flashlight CC module."
       }
     ],
     "description": "<p>Requires iOS 7 or newer. The selected mode applies to the flashlight and to the torch in the Camera app.</p><br/><p><b>iOS 13+:</b> tap the flashlight icon in the expanded Control Center flashlight module to switch between default, amber-only, and all LEDs. Check this <a target=\"_blank\" href=\"https://twitter.com/PoomSmart/status/1614107542342492160\">video</a> for how it works.</p><br/><p><b>iOS 7-10:</b> install the separate AmberFlipswitch package. It turns the amber LEDs on and off. Hold the switch to choose amber-only or all LEDs.</p><br/><p>Read <a target=\"_blank\" href=\"https://github.com/PoomSmart/Amber/blob/rootless/README.md\">here</a> for more information.</p>"
@@ -91,29 +91,29 @@
     "changes": [
       {
         "version": "1.1.4",
-        "details": "Added iOS 18+ support"
+        "details": "Added iOS 18+ support."
       },
       {
         "version": "1.1.3",
-        "details": "Optimized the code that detects the camera version"
+        "details": "Optimized the code that detects the camera version."
       },
       {
         "version": "1.1.2",
-        "details": "Removed debug logging"
+        "details": "Removed debug logging."
       },
       {
         "version": "1.1.1",
-        "details": "Fixed support for H10ISP cameras"
+        "details": "Fixed support for H10ISP cameras."
       },
       {
         "version": "1.1.0",
-        "details": "Rootless mode (Enabled-only)"
+        "details": "Rootless mode (Enabled-only)."
       },
       {
         "version": "1.0.0",
         "details": [
-          "Fixed blackout settings icon when dark mode is active",
-          "Added arm64e slice to the Flipswitch module"
+          "Fixed blackout settings icon when dark mode is active.",
+          "Added arm64e slice to the Flipswitch module."
         ]
       }
     ],
@@ -132,8 +132,8 @@
       {
         "version": "1.0.4",
         "details": [
-          "Fixed iOS 12 framerate indicator text",
-          "Slo-mo and Video use separate configuration preferences"
+          "Fixed iOS 12 framerate indicator text.",
+          "Slo-mo and Video use separate configuration preferences."
         ]
       }
     ]
@@ -146,7 +146,7 @@
     "changes": [
       {
         "version": "1.0.0",
-        "details": "Initial release"
+        "details": "Initial release."
       }
     ]
   },
@@ -161,7 +161,7 @@
       },
       {
         "version": "1.8.4",
-        "details": "Allows installation on iOS 11"
+        "details": "Allows installation on iOS 11."
       }
     ],
     "description": "<p>Toggles torch while recording video on iOS camera app.</p>"
@@ -217,27 +217,27 @@
     "changes": [
       {
         "version": "2.0.7",
-        "details": "Added support for iOS 9 - 10"
+        "details": "Added support for iOS 9 - 10."
       },
       {
         "version": "2.0.6",
-        "details": "Added support for iOS 11 - 12"
+        "details": "Added support for iOS 11 - 12."
       },
       {
         "version": "2.0.5",
-        "details": "Allows installation on iOS 13"
+        "details": "Allows installation on iOS 13."
       },
       {
         "version": "2.0.4",
-        "details": "Improved type encoding for added methods"
+        "details": "Improved type encoding for added methods."
       },
       {
         "version": "2.0.3",
-        "details": "Fixed button layout in RTL"
+        "details": "Fixed button layout in RTL."
       },
       {
         "version": "2.0.2",
-        "details": "Disabled pause/resume feature for unsupported recording modes"
+        "details": "Disabled pause/resume feature for unsupported recording modes."
       }
     ]
   },
@@ -250,8 +250,8 @@
       {
         "version": "1.3.0",
         "details": [
-          "PT button in Photos to open internal settings",
-          "Fixed crash when tapping Done on iOS 14"
+          "PT button in Photos to open internal settings.",
+          "Fixed crash when tapping Done on iOS 14."
         ]
       }
     ]
@@ -264,7 +264,7 @@
     "changes": [
       {
         "version": "1.0.1",
-        "details": "Fixed tweak not working on iPadOS 27"
+        "details": "Fixed tweak not working on iPadOS 27."
       },
       {
         "version": "1.0.0",

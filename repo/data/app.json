@@ -8,13 +8,13 @@
       {
         "version": "2.5.0",
         "details": [
-          "Requires Polyfills version 2.34.0 or higher",
-          "Removed most JS and CSS according to what the newest Polyfills tweak can fix"
+          "Requires Polyfills version 2.34.0 or higher.",
+          "Removed most JS and CSS according to what the newest Polyfills tweak can fix."
         ]
       },
       {
         "version": "2.4.0",
-        "details": "Updated JS and CSS for the recent GitHub changes"
+        "details": "Updated JS and CSS for the recent GitHub changes."
       }
     ]
   },
@@ -26,30 +26,30 @@
     "changes": [
       {
         "version": "1.3.13",
-        "details": "Updated CSS for the recent ChatGPT changes"
+        "details": "Updated CSS for the recent ChatGPT changes."
       },
       {
         "version": "1.3.1",
-        "details": "Made the JS code injected only once"
+        "details": "Made the JS code injected only once."
       },
       {
         "version": "1.3.0",
         "details": [
-          "Fixed the tweak not working on iOS 15.0 - 15.3",
-          "Made the CSS code loaded from files"
+          "Fixed the tweak not working on iOS 15.0 - 15.3.",
+          "Made the CSS code loaded from files."
         ]
       },
       {
         "version": "1.2.0",
         "details": [
-          "Depends on Polyfills 1.12.0+",
-          "Made the JS code loaded from files",
-          "Allows installation on iOS 14, but the functionality is still broken"
+          "Depends on Polyfills 1.12.0+.",
+          "Made the JS code loaded from files.",
+          "Allows installation on iOS 14, but the functionality is still broken."
         ]
       },
       {
         "version": "1.1.0",
-        "details": "Allows installation on iOS 15.4 - 15.8, fixing a small layout bug with the chat input box"
+        "details": "Allows installation on iOS 15.4 - 15.8, fixing a small layout bug with the chat input box."
       }
     ]
   },
@@ -62,407 +62,407 @@
       {
         "version": "2.37.0",
         "details": [
-          "Added URL.parse polyfill (< 18.0)",
-          "Added URL.canParse polyfill (< 17.0)"
+          "Added URL.parse polyfill (< 18.0).",
+          "Added URL.canParse polyfill (< 17.0)."
         ]
       },
       {
         "version": "2.36.3",
-        "details": "Fixed Float16Array Symbol.toStringTag and receiver checks (< 18.2, contributed by @getBoolean)"
+        "details": "Fixed Float16Array Symbol.toStringTag and receiver checks (< 18.2, contributed by @getBoolean)."
       },
       {
         "version": "2.36.2",
         "details": [
-          "Fixed polyfills not injecting on iOS 8 and 9, where only the first user script runs",
-          "A failing polyfill no longer stops the scripts that follow it",
-          "Fixed CSS.escape, reflect-metadata, postMessage options and ElementInternals throwing on older iOS (contributed by @ichitaso)",
-          "color-mix, media query ranges and CSS layers now inject only the rules they rewrite (contributed by @ichitaso)"
+          "Fixed polyfills not injecting on iOS 8 and 9, where only the first user script runs.",
+          "A failing polyfill no longer stops the scripts that follow it.",
+          "Fixed CSS.escape, reflect-metadata, postMessage options and ElementInternals throwing on older iOS (contributed by @ichitaso).",
+          "color-mix, media query ranges and CSS layers now inject only the rules they rewrite (contributed by @ichitaso)."
         ]
       },
       {
         "version": "2.36.1",
-        "details": "Fixed premature module resolution during concurrent imports (< 16.4, contributed by @joshrad-dev)"
+        "details": "Fixed premature module resolution during concurrent imports (< 16.4, contributed by @joshrad-dev)."
       },
       {
         "version": "2.36.0",
-        "details": "Added window.postMessage options polyfill (< 13.4, contributed by @homerserejo)"
+        "details": "Added window.postMessage options polyfill (< 13.4, contributed by @homerserejo)."
       },
       {
         "version": "2.35.0",
         "details": [
-          "Moved polyfills settings to inside a dedicated page, and they are now searchable",
-          "Added description for each polyfill"
+          "Moved polyfills settings to inside a dedicated page, and they are now searchable.",
+          "Added description for each polyfill."
         ]
       },
       {
         "version": "2.34.0",
         "details": [
-          "Note: This release is heavily inspired by SafariModernizer by T4MAG0",
-          "Added a native bridge for cross-origin CSS fetches and script eval under the page CSP (iOS 14+)",
-          "Rewrote regex lookbehind and function name(name) so those scripts parse (< 16.4)",
-          "Re-executed classic scripts that use class static blocks (< 16.4)",
-          "Added import maps (< 16.4)",
-          "Added declarative shadow DOM, ElementInternals and adoptedStyleSheets polyfills (< 16.4)",
-          "Added Popover polyfill (< 17.0) and invoker commands polyfill (< 26.2)",
-          "Fixed CSP nonce scripts that fail to run (< 15.4)",
-          "Added stylesheet :has() and @property polyfills (< 15.4)",
-          "Added overflow: clip (< 16.0), color-mix() (< 16.2), CSS nesting (< 17.2), light-dark() (< 17.5) and anchor positioning (< 26.0)",
-          "CSS polyfills now apply inside shadow DOM",
-          "Fixed edge cases in existing CSS polyfills"
+          "Note: This release is heavily inspired by SafariModernizer by T4MAG0.",
+          "Added a native bridge for cross-origin CSS fetches and script eval under the page CSP (iOS 14+).",
+          "Rewrote regex lookbehind and function name(name) so those scripts parse (< 16.4).",
+          "Re-executed classic scripts that use class static blocks (< 16.4).",
+          "Added import maps (< 16.4).",
+          "Added declarative shadow DOM, ElementInternals and adoptedStyleSheets polyfills (< 16.4).",
+          "Added Popover polyfill (< 17.0) and invoker commands polyfill (< 26.2).",
+          "Fixed CSP nonce scripts that fail to run (< 15.4).",
+          "Added stylesheet :has() and @property polyfills (< 15.4).",
+          "Added overflow: clip (< 16.0), color-mix() (< 16.2), CSS nesting (< 17.2), light-dark() (< 17.5) and anchor positioning (< 26.0).",
+          "CSS polyfills now apply inside shadow DOM.",
+          "Fixed edge cases in existing CSS polyfills."
         ]
       },
       {
         "version": "2.33.0",
         "details": [
-          "Added LockManager / navigator.locks polyfill (< 15.4)",
-          "Minified the remaining polyfills that were not actually minified"
+          "Added LockManager / navigator.locks polyfill (< 15.4).",
+          "Minified the remaining polyfills that were not actually minified."
         ]
       },
       {
         "version": "2.32.0",
         "details": [
-          "Added URLSearchParams and fetch/Headers/Request/Response polyfills (< 10.3)",
-          "Added TextEncoder/TextDecoder polyfills (< 10.3) and TextEncoder.encodeInto (< 14.5)",
-          "Added Element.replaceChildren polyfill (< 14.0)",
-          "Added queueMicrotask polyfill (< 12.1)",
-          "Added AggregateError polyfill and made Promise.any reject with it (< 14.0)",
-          "Added AbortSignal.abort/timeout/any static methods (< 15.0 / 16.0 / 17.4)",
-          "Added WeakMap.getOrInsert and getOrInsertComputed polyfills (< 26.2)"
+          "Added URLSearchParams and fetch/Headers/Request/Response polyfills (< 10.3).",
+          "Added TextEncoder/TextDecoder polyfills (< 10.3) and TextEncoder.encodeInto (< 14.5).",
+          "Added Element.replaceChildren polyfill (< 14.0).",
+          "Added queueMicrotask polyfill (< 12.1).",
+          "Added AggregateError polyfill and made Promise.any reject with it (< 14.0).",
+          "Added AbortSignal.abort/timeout/any static methods (< 15.0 / 16.0 / 17.4).",
+          "Added WeakMap.getOrInsert and getOrInsertComputed polyfills (< 26.2)."
         ]
       },
       {
         "version": "2.31.0",
         "details": [
-          "Added Object.is, Array.of, Array.copyWithin, Array.values, String.repeat, String.fromCodePoint, Math.sign, Object.setPrototypeOf and Element.matches polyfills (< 9.0)",
-          "Added -webkit- prefixes for unprefixed flexbox and transform CSS (< 9.0)",
-          "Added ParentNode.append/prepend and ChildNode.before/after/replaceWith polyfills (< 10.0)",
-          "Added Element.toggleAttribute polyfill (< 12.0)",
-          "Added String.at and TypedArray at/findLast/findLastIndex polyfills (< 15.4)",
-          "Added TypedArray toReversed/toSorted/with polyfills (< 16.0)",
-          "Added String.isWellFormed and toWellFormed polyfills (< 16.4)"
+          "Added Object.is, Array.of, Array.copyWithin, Array.values, String.repeat, String.fromCodePoint, Math.sign, Object.setPrototypeOf and Element.matches polyfills (< 9.0).",
+          "Added -webkit- prefixes for unprefixed flexbox and transform CSS (< 9.0).",
+          "Added ParentNode.append/prepend and ChildNode.before/after/replaceWith polyfills (< 10.0).",
+          "Added Element.toggleAttribute polyfill (< 12.0).",
+          "Added String.at and TypedArray at/findLast/findLastIndex polyfills (< 15.4).",
+          "Added TypedArray toReversed/toSorted/with polyfills (< 16.0).",
+          "Added String.isWellFormed and toWellFormed polyfills (< 16.4)."
         ]
       },
       {
         "version": "2.30.0",
         "details": [
-          "Improved iOS 8 compatibility",
-          "Added Element.closest polyfill (< 9.0)",
-          "Added String.codePointAt polyfill (< 9.0)"
+          "Improved iOS 8 compatibility.",
+          "Added Element.closest polyfill (< 9.0).",
+          "Added String.codePointAt polyfill (< 9.0)."
         ]
       },
       {
         "version": "2.29.2",
         "details": [
-          "Fixed structuredClone polyfill not working at all (< 15.4, regression of 2.28.2)",
-          "Improved viewport relative units polyfill (< 16.4, contributed by @mgefimov)"
+          "Fixed structuredClone polyfill not working at all (< 15.4, regression of 2.28.2).",
+          "Improved viewport relative units polyfill (< 16.4, contributed by @mgefimov)."
         ]
       },
       {
         "version": "2.29.0",
-        "details": "Added webp polyfill (< 14.0)"
+        "details": "Added webp polyfill (< 14.0)."
       },
       {
         "version": "2.28.2",
-        "details": "Updated structuredClone polyfill (< 15.4)"
+        "details": "Updated structuredClone polyfill (< 15.4)."
       },
       {
         "version": "2.28.1",
         "details": [
-          "Fixed {Readable,Writable,Transform}Stream polyfills broken on old iOS versions (< 14.5)",
-          "Fixed a potential bug with website blacklisting on iOS 8"
+          "Fixed {Readable,Writable,Transform}Stream polyfills broken on old iOS versions (< 14.5).",
+          "Fixed a potential bug with website blacklisting on iOS 8."
         ]
       },
       {
         "version": "2.28.0",
         "details": [
-          "Fixed polyfills that mutate CSS breaking some websites (< 18.0)",
-          "Added HTMLImageElement.loading polyfill (< 15.4)",
-          "Added IntersectionObserver polyfill (< 12.1)",
-          "Excluded meta JavaScript files (name starting with A_) from the settings"
+          "Fixed polyfills that mutate CSS breaking some websites (< 18.0).",
+          "Added HTMLImageElement.loading polyfill (< 15.4).",
+          "Added IntersectionObserver polyfill (< 12.1).",
+          "Excluded meta JavaScript files (name starting with A_) from the settings."
         ]
       },
       {
         "version": "2.27.1",
-        "details": "Fixed Safari crashing when opening websites on old iOS versions"
+        "details": "Fixed Safari crashing when opening websites on old iOS versions."
       },
       {
         "version": "2.27.0",
         "details": [
-          "Fixed certain polyfills not transpiled properly",
-          "Added ResizeObserver polyfill (< 13.1)",
-          "Added VisualViewport polyfill (< 13.0)",
-          "Added Performance.timeOrigin polyfill (< 15.0)",
-          "Updated structedClone polyfill (< 15.4)",
-          "Replaced HTMLDialogElement stub with the actual polyfill (< 15.4)",
-          "Fixed EventTarget polyfill not working in some cases (< 14.0)"
+          "Fixed certain polyfills not transpiled properly.",
+          "Added ResizeObserver polyfill (< 13.1).",
+          "Added VisualViewport polyfill (< 13.0).",
+          "Added Performance.timeOrigin polyfill (< 15.0).",
+          "Updated structedClone polyfill (< 15.4).",
+          "Replaced HTMLDialogElement stub with the actual polyfill (< 15.4).",
+          "Fixed EventTarget polyfill not working in some cases (< 14.0)."
         ]
       },
       {
         "version": "2.26.0",
         "details": [
-          "Note: Most of these changes are contributed by iCraze",
-          "Added Set union/intersection/difference/symmetricDifference and subset/superset/disjoint helper methods (< 17.0)",
-          "Added import() JSON module attributes support (< 17.2)",
-          "Improved Object.groupBy and Map.groupBy polyfills (< 17.4)",
-          "Improved Float16Array polyfill (< 18.2)",
-          "Added Promise.try polyfill (< 18.2)",
-          "Added Uint8Array base64/hex encoding methods (< 18.2)",
-          "Added Error.isError polyfill (< 18.4)",
-          "Added Iterator helper methods polyfill (< 18.4)",
-          "Added Map.getOrInsert and Map.getOrInsertComputed polyfills (< 26.2)",
-          "Added Math.sumPrecise polyfill (< 26.2)",
-          "Added Explicit Resource Management polyfill (< 27.1)",
-          "Added Temporal API polyfill (< 27.1)",
-          "Fixed build breaking on older Safari by disabling UglifyJS arrow transforms (< 10.0)"
+          "Note: Most of these changes are contributed by iCraze.",
+          "Added Set union/intersection/difference/symmetricDifference and subset/superset/disjoint helper methods (< 17.0).",
+          "Added import() JSON module attributes support (< 17.2).",
+          "Improved Object.groupBy and Map.groupBy polyfills (< 17.4).",
+          "Improved Float16Array polyfill (< 18.2).",
+          "Added Promise.try polyfill (< 18.2).",
+          "Added Uint8Array base64/hex encoding methods (< 18.2).",
+          "Added Error.isError polyfill (< 18.4).",
+          "Added Iterator helper methods polyfill (< 18.4).",
+          "Added Map.getOrInsert and Map.getOrInsertComputed polyfills (< 26.2).",
+          "Added Math.sumPrecise polyfill (< 26.2).",
+          "Added Explicit Resource Management polyfill (< 27.1).",
+          "Added Temporal API polyfill (< 27.1).",
+          "Fixed build breaking on older Safari by disabling UglifyJS arrow transforms (< 10.0)."
         ]
       },
       {
         "version": "2.25.0",
         "details": [
-          "Improved @layer CSS polyfill for dynamically loaded stylesheets and websites using dark mode, color-mix() and oklch() (< 15.4)",
-          "Added color-mix() support to oklch color space polyfill (< 15.4)",
-          "Added -webkit-backdrop-filter CSS prefix polyfill (< 18.0)",
-          "Improved mask-* CSS properties polyfill (< 15.4)",
-          "Optimized polyfills with shared MutationObserver and CSS fetch cache (< 16.4)",
-          "Fixed polyfills sometimes not loading on the first page navigation",
-          "Fixed custom user agent not applying correctly in some cases",
-          "Fixed Sec-Fetch header injection occasionally dropping responses (< 16.4)",
-          "Improved tweak settings changes taking effect for new tabs without restarting Safari"
+          "Improved @layer CSS polyfill for dynamically loaded stylesheets and websites using dark mode, color-mix() and oklch() (< 15.4).",
+          "Added color-mix() support to oklch color space polyfill (< 15.4).",
+          "Added -webkit-backdrop-filter CSS prefix polyfill (< 18.0).",
+          "Improved mask-* CSS properties polyfill (< 15.4).",
+          "Optimized polyfills with shared MutationObserver and CSS fetch cache (< 16.4).",
+          "Fixed polyfills sometimes not loading on the first page navigation.",
+          "Fixed custom user agent not applying correctly in some cases.",
+          "Fixed Sec-Fetch header injection occasionally dropping responses (< 16.4).",
+          "Improved tweak settings changes taking effect for new tabs without restarting Safari."
         ]
       },
       {
         "version": "2.24.0",
         "details": [
-          "Added per-website custom user agent feature",
-          "Improved reliability in setting custom user agent",
-          "Optimized polyfills with MutationObserver by caching and combining them (< 16.4)",
-          "Added mask-* CSS properties polyfill (< 15.4)",
-          "Added :has() support workaround to document.querySelector(All)() (< 15.4)"
+          "Added per-website custom user agent feature.",
+          "Improved reliability in setting custom user agent.",
+          "Optimized polyfills with MutationObserver by caching and combining them (< 16.4).",
+          "Added mask-* CSS properties polyfill (< 15.4).",
+          "Added :has() support workaround to document.querySelector(All)() (< 15.4)."
         ]
       },
       {
         "version": "2.23.0",
         "details": [
-          "Added nonce HTML global attribute polyfill (< 15.4)",
-          "Added nonce propagation script for dynamically added scripts (< 15.4)"
+          "Added nonce HTML global attribute polyfill (< 15.4).",
+          "Added nonce propagation script for dynamically added scripts (< 15.4)."
         ]
       },
       {
         "version": "2.22.1",
         "details": [
-          "Added youtube.com/tv to User Agent spoofing blacklist so that Opaline signing in works"
+          "Added youtube.com/tv to User Agent spoofing blacklist so that Opaline signing in works."
         ]
       },
       {
         "version": "2.22.0",
         "details": [
-          "Optimized certain polyfills for performance",
-          "Added User Agent spoofing website blacklist",
-          "Added polyfill blacklist for certain websites known to not work"
+          "Optimized certain polyfills for performance.",
+          "Added User Agent spoofing website blacklist.",
+          "Added polyfill blacklist for certain websites known to not work."
         ]
       },
       {
         "version": "2.21.0",
-        "details": "Added HTMLFormElement.requestSubmit polyfill (< 16.0)"
+        "details": "Added HTMLFormElement.requestSubmit polyfill (< 16.0)."
       },
       {
         "version": "2.20.0",
         "details": [
-          "Added polyfill for MediaQueryList.addEventListener (< 14.0, contributed by @mgefimov)",
-          "Added HTMLElement.inert polyfill (< 15.5, contributed by @mgefimov)",
-          "Added support for global blacklist (disabling all polyfills for specific websites)",
-          "Added screen.orientation polyfill (< 16.4)",
-          "Added experimental support for adding Sec-Fetch-* headers to improve website compatibility (>= 11.0, < 16.4)",
-          "Added experimental support for Media Query Range Syntax (< 16.4)",
-          "Updated structuredClone polyfill to the latest version (< 15.4)",
-          "Fixed screen.orientation polyfill not working in some cases (< 16.4)",
-          "Fixed CSS layers polyfill causing infinite loading on some websites (< 15.4)",
-          "Fixed TestFlight apps being broken (< 16.4, contributed by iCraze)",
-          "Made web-streams-polyfill target iOS < 14.5 instead of iOS < 14.1 (< 14.5, contributed by @mgefimov)"
+          "Added polyfill for MediaQueryList.addEventListener (< 14.0, contributed by @mgefimov).",
+          "Added HTMLElement.inert polyfill (< 15.5, contributed by @mgefimov).",
+          "Added support for global blacklist (disabling all polyfills for specific websites).",
+          "Added screen.orientation polyfill (< 16.4).",
+          "Added experimental support for adding Sec-Fetch-* headers to improve website compatibility (>= 11.0, < 16.4).",
+          "Added experimental support for Media Query Range Syntax (< 16.4).",
+          "Updated structuredClone polyfill to the latest version (< 15.4).",
+          "Fixed screen.orientation polyfill not working in some cases (< 16.4).",
+          "Fixed CSS layers polyfill causing infinite loading on some websites (< 15.4).",
+          "Fixed TestFlight apps being broken (< 16.4, contributed by iCraze).",
+          "Made web-streams-polyfill target iOS < 14.5 instead of iOS < 14.1 (< 14.5, contributed by @mgefimov)."
         ]
       },
       {
         "version": "2.16.0",
-        "details": "Added ability to enable/disable and blacklist websites from each polyfill from the tweak settings"
+        "details": "Added ability to enable/disable and blacklist websites from each polyfill from the tweak settings."
       },
       {
         "version": "2.15.0",
         "details": [
-          "Added conditional polyfills for AbortSignal and AbortController (< 15.4)",
-          "Added experimental support for oklch color space (< 15.4)",
-          "Added \"Spoof User Agent\" option in tweak settings to manually spoof user agent to iOS 16.3 (Some websites could break with user agent spoofing enabled such as pinterest.com)",
-          "Improved BroadcastChannel polyfill in strict website policy (< 15.4)",
-          "Improved viewport CSS workaround (< 15.4)",
-          "Fixed Document Fullscreen API polyfill breaking in strict website policy (< 16.4)",
-          "Fixed Document Fullscreen API polyfill breaking some websites (< 16.4)",
-          "Fixed String.startsWith and String.endsWith polyfills not working (< 9.0)",
-          "Disabled user agent spoofing if the existing spoofing targets higher than iOS 16.3 (< 16.4)",
-          "Made scripts from the same folder (scripts, scripts-priority or scripts-post) loaded all at once",
-          "Moved globalThis polyfill to priority scripts (< 12.1)"
+          "Added conditional polyfills for AbortSignal and AbortController (< 15.4).",
+          "Added experimental support for oklch color space (< 15.4).",
+          "Added \"Spoof User Agent\" option in tweak settings to manually spoof user agent to iOS 16.3 (Some websites could break with user agent spoofing enabled such as pinterest.com).",
+          "Improved BroadcastChannel polyfill in strict website policy (< 15.4).",
+          "Improved viewport CSS workaround (< 15.4).",
+          "Fixed Document Fullscreen API polyfill breaking in strict website policy (< 16.4).",
+          "Fixed Document Fullscreen API polyfill breaking some websites (< 16.4).",
+          "Fixed String.startsWith and String.endsWith polyfills not working (< 9.0).",
+          "Disabled user agent spoofing if the existing spoofing targets higher than iOS 16.3 (< 16.4).",
+          "Made scripts from the same folder (scripts, scripts-priority or scripts-post) loaded all at once.",
+          "Moved globalThis polyfill to priority scripts (< 12.1)."
         ]
       },
       {
         "version": "2.12.0",
         "details": [
-          "Added Array.flat, String.trimStart, String.trimEnd and Symbol.description polyfills (< 12.0)",
-          "Added Array.toSorted, Array.toSpliced and Array.with polyfills (< 16.0)",
-          "Added Crypto.subtle polyfill (< 11.0)",
-          "Added Document Fullscreen API polyfill (< 16.4)",
-          "Added Float16Array polyfill (< 18.2)",
-          "Added globalThis polyfill (< 12.1)",
-          "Added navigator.hardwareConcurrency polyfill (< 15.4)",
-          "Added Number.{EPSILON,MAX_SAFE_INTEGER,MIN_SAFE_INTEGER,NEGATIVE_INFINITY,POSITIVE_INFINITY}, Number.isInteger and Number.isSafeInteger polyfills (< 9.0)",
-          "Added Object.fromEntries polyfill (< 12.1)",
-          "Added Object.getOwnPropertyDescriptors, String.padStart and String.padEnd polyfills (< 10.0)",
-          "Added Promise.any polyfill (< 14.0)",
-          "Added Promise.finally polyfill (< 11.1)",
-          "Added Reflect polyfill (< 10.0)",
-          "Added RegExp (Polyfills) tweak as a dependency",
-          "Added RegExp.escape polyfill (< 18.2)",
-          "Added String.matchAll polyfill (< 13.0)",
-          "Added structuredClone polyfill (< 15.4)",
-          "Added support for extended ISO 8601 date format (< 16.0)",
-          "Added support for priority scripts (loaded before any other scripts)",
-          "Added support for smooth behavior in Scrolling API (< 15.4)",
-          "Fixed broken functionalities in BroadcastChannel polyfill (< 15.4)",
-          "Fixed CompressionStream polyfill not working in some cases (< 16.4)",
-          "Fixed Element.matches compatibility workaround still not working correctly (< 15.6)",
-          "Improved BroadcastChannel polyfill error handling (< 15.4)",
-          "Improved safety checks in Document Fullscreen API polyfill (< 16.4)",
-          "Included iOS 15.0 - 15.3 for viewport CSS workaround",
-          "Simplified NodeList.forEach polyfill (< 10.0)",
-          "Spoofed iOS version to 16.3 for devices running under iOS 16.3"
+          "Added Array.flat, String.trimStart, String.trimEnd and Symbol.description polyfills (< 12.0).",
+          "Added Array.toSorted, Array.toSpliced and Array.with polyfills (< 16.0).",
+          "Added Crypto.subtle polyfill (< 11.0).",
+          "Added Document Fullscreen API polyfill (< 16.4).",
+          "Added Float16Array polyfill (< 18.2).",
+          "Added globalThis polyfill (< 12.1).",
+          "Added navigator.hardwareConcurrency polyfill (< 15.4).",
+          "Added Number.{EPSILON,MAX_SAFE_INTEGER,MIN_SAFE_INTEGER,NEGATIVE_INFINITY,POSITIVE_INFINITY}, Number.isInteger and Number.isSafeInteger polyfills (< 9.0).",
+          "Added Object.fromEntries polyfill (< 12.1).",
+          "Added Object.getOwnPropertyDescriptors, String.padStart and String.padEnd polyfills (< 10.0).",
+          "Added Promise.any polyfill (< 14.0).",
+          "Added Promise.finally polyfill (< 11.1).",
+          "Added Reflect polyfill (< 10.0).",
+          "Added RegExp (Polyfills) tweak as a dependency.",
+          "Added RegExp.escape polyfill (< 18.2).",
+          "Added String.matchAll polyfill (< 13.0).",
+          "Added structuredClone polyfill (< 15.4).",
+          "Added support for extended ISO 8601 date format (< 16.0).",
+          "Added support for priority scripts (loaded before any other scripts).",
+          "Added support for smooth behavior in Scrolling API (< 15.4).",
+          "Fixed broken functionalities in BroadcastChannel polyfill (< 15.4).",
+          "Fixed CompressionStream polyfill not working in some cases (< 16.4).",
+          "Fixed Element.matches compatibility workaround still not working correctly (< 15.6).",
+          "Improved BroadcastChannel polyfill error handling (< 15.4).",
+          "Improved safety checks in Document Fullscreen API polyfill (< 16.4).",
+          "Included iOS 15.0 - 15.3 for viewport CSS workaround.",
+          "Simplified NodeList.forEach polyfill (< 10.0).",
+          "Spoofed iOS version to 16.3 for devices running under iOS 16.3."
         ]
       },
       {
         "version": "2.3.0",
         "details": [
-          "Removed RegExp lookbehind polyfill as it is now part of a separate package RegExp Lookbehind (Polyfills)",
-          "Added dynamic import polyfill (< 15.2)",
-          "Added Object.getOwnPropertySymbols polyfill (< 9.0)"
+          "Removed RegExp lookbehind polyfill as it is now part of a separate package RegExp Lookbehind (Polyfills).",
+          "Added dynamic import polyfill (< 15.2).",
+          "Added Object.getOwnPropertySymbols polyfill (< 9.0)."
         ]
       },
       {
         "version": "2.2.3",
-        "details": "Fixed app crash due to problematic RegExp (< 16.4)"
+        "details": "Fixed app crash due to problematic RegExp (< 16.4)."
       },
       {
         "version": "2.2.2",
-        "details": "Fixed RegExp lookbehind polyfill breaking some websites (< 16.4)"
+        "details": "Fixed RegExp lookbehind polyfill breaking some websites (< 16.4)."
       },
       {
         "version": "2.2.1",
-        "details": "Improved RegExp lookbehind polyfill (< 16.4)"
+        "details": "Improved RegExp lookbehind polyfill (< 16.4)."
       },
       {
         "version": "2.2.0",
         "details": [
-          "Made CSS Cascade layers workaround work for dynamically added stylesheets",
-          "Added EventTarget polyfill (< 14.0)",
-          "Readded viewport CSS workaround (< 15.0)",
-          "Fixed HTMLDialogElement stub polyfill not working (< 15.4)"
+          "Made CSS Cascade layers workaround work for dynamically added stylesheets.",
+          "Added EventTarget polyfill (< 14.0).",
+          "Readded viewport CSS workaround (< 15.0).",
+          "Fixed HTMLDialogElement stub polyfill not working (< 15.4)."
         ]
       },
       {
         "version": "2.1.0",
         "details": [
-          "Made the JS code injected as soon as it is loaded from the filesystem",
-          "Simplified polyfill for CompressionStream"
+          "Made the JS code injected as soon as it is loaded from the filesystem.",
+          "Simplified polyfill for CompressionStream."
         ]
       },
       {
         "version": "2.0.0",
         "details": [
-          "Made all JS code loaded from files only when needed by that iOS version to reduce memory footprint on injection",
-          "Added Array.group, Array.groupBy, Array.groupToMap, Object.groupBy, Map.groupBy and Promise.withResolvers polyfills (< 17.4)",
-          "Fixed Element.matches compatibility workaround not working on iOS 15.4 - 15.5 (< 15.6)"
+          "Loaded JS code from files only when needed by the current iOS version to reduce memory footprint.",
+          "Added Array.group, Array.groupBy, Array.groupToMap, Object.groupBy, Map.groupBy and Promise.withResolvers polyfills (< 17.4).",
+          "Fixed Element.matches compatibility workaround not working on iOS 15.4 - 15.5 (< 15.6)."
         ]
       },
       {
         "version": "1.12.0",
         "details": [
-          "Worked around CSS dynamic viewport units not working by replacing `{d,s,l}v{w,h} with just v{w,h} (< 16.4)",
-          "Worked around CSS Cascade layers not working by stripping `@layer` from stylesheets (< 15.4)",
-          "Prevented HTMLDialogElement stub polyfill from being injected if its corresponding experimental WebKit feature is enabled (< 15.4)"
+          "Worked around CSS dynamic viewport units not working by replacing `{d,s,l}v{w,h} with just v{w,h} (< 16.4).",
+          "Worked around CSS Cascade layers not working by stripping `@layer` from stylesheets (< 15.4).",
+          "Prevented HTMLDialogElement stub polyfill from being injected if its corresponding experimental WebKit feature is enabled (< 15.4)."
         ]
       },
       {
         "version": "1.11.0",
         "details": [
-          "Added the settings page to enable/disable the tweak",
-          "Disabled RegExp lookbehind polyfill on twitter.com to avoid breaking the website (< 16.4)"
+          "Added the settings page to enable/disable the tweak.",
+          "Disabled RegExp lookbehind polyfill on twitter.com to avoid breaking the website (< 16.4)."
         ]
       },
       {
         "version": "1.10.0",
         "details": [
-          "Fixed requesting desktop website not working in Safari",
-          "Added Array.from (< 9.0), Array.fromAsync (< 16.4) and Array.includes (< 9.0) polyfills",
-          "Added CSS.escape polyfill (< 10.1)",
-          "Added NodeList.forEach polyfill (< 10.0)",
-          "Added Object.assign (< 9.0), Object.entries (< 10.1) and Object.values (< 10.1) polyfills",
-          "Added Proxy polyfill (< 10.0)",
-          "Added String.startsWith, String.endsWith and String.includes polyfills (< 9.0)",
-          "Added Symbol.asyncIterator polyfill (< 11.1)",
-          "Added WeakSet polyfill (< 9.0)"
+          "Fixed requesting desktop website not working in Safari.",
+          "Added Array.from (< 9.0), Array.fromAsync (< 16.4) and Array.includes (< 9.0) polyfills.",
+          "Added CSS.escape polyfill (< 10.1).",
+          "Added NodeList.forEach polyfill (< 10.0).",
+          "Added Object.assign (< 9.0), Object.entries (< 10.1) and Object.values (< 10.1) polyfills.",
+          "Added Proxy polyfill (< 10.0).",
+          "Added String.startsWith, String.endsWith and String.includes polyfills (< 9.0).",
+          "Added Symbol.asyncIterator polyfill (< 11.1).",
+          "Added WeakSet polyfill (< 9.0)."
         ]
       },
       {
         "version": "1.9.2",
         "details": [
-          "Fixed user agent spoofing not working (regression of 1.9.1)",
-          "Fixed Safari crashing on iOS 8"
+          "Fixed user agent spoofing not working (regression of 1.9.1).",
+          "Fixed Safari crashing on iOS 8."
         ]
       },
       {
         "version": "1.9.1",
         "details": [
-          "Added RegExp lookbehind polyfill (< 16.4)",
-          "Added BroadcastChannel polyfill (< 15.4)",
-          "Added Array.toReversed polyfill (< 16.0)",
-          "Spoofed iOS version to 16.0 for devices running under iOS 16.0",
-          "Fixed websites always loading in desktop mode",
-          "Fixed polyfill compatibility with iOS 13.0 and lower",
-          "Fixed Array.at, Array.findLast and Array.findLastIndex polyfills",
-          "Fixed the same polyfill scripts being injected multiple times",
-          "Restricted certain polyfills to execute only on the maximum unsupported iOS version and lower",
-          "Restricted CompressionStream polyfill to iOS 16.3 and lower",
-          "Restricted ReadableStream, WritableStream and TransformStream polyfills to iOS 14.0 and lower",
-          "Restricted WebStreams polyfill to iOS 14.0 and lower"
+          "Added RegExp lookbehind polyfill (< 16.4).",
+          "Added BroadcastChannel polyfill (< 15.4).",
+          "Added Array.toReversed polyfill (< 16.0).",
+          "Spoofed iOS version to 16.0 for devices running under iOS 16.0.",
+          "Fixed websites always loading in desktop mode.",
+          "Fixed polyfill compatibility with iOS 13.0 and lower.",
+          "Fixed Array.at, Array.findLast and Array.findLastIndex polyfills.",
+          "Fixed the same polyfill scripts being injected multiple times.",
+          "Restricted certain polyfills to execute only on the maximum unsupported iOS version and lower.",
+          "Restricted CompressionStream polyfill to iOS 16.3 and lower.",
+          "Restricted ReadableStream, WritableStream and TransformStream polyfills to iOS 14.0 and lower.",
+          "Restricted WebStreams polyfill to iOS 14.0 and lower."
         ]
       },
       {
         "version": "1.4.0",
         "details": [
-          "Added missing polyfill for Web Streams (necessary for CompressionStream)",
-          "Added Element.checkVisibility polyfill (< 17.4)",
-          "Removed problematic viewport CSS workaround"
+          "Added missing polyfill for Web Streams (necessary for CompressionStream).",
+          "Added Element.checkVisibility polyfill (< 17.4).",
+          "Removed problematic viewport CSS workaround."
         ]
       },
       {
         "version": "1.3.0",
         "details": [
-          "Allows polyfills to be injected into iframes",
-          "Added CompressionStream polyfill (< 16.4)",
-          "Fixed support for old iOS versions"
+          "Allows polyfills to be injected into iframes.",
+          "Added CompressionStream polyfill (< 16.4).",
+          "Fixed support for old iOS versions."
         ]
       },
       {
         "version": "1.2.0",
-        "details": "Added Promise.allSettled and the meta viewport min-width polyfills"
+        "details": "Added Promise.allSettled and the meta viewport min-width polyfills."
       },
       {
         "version": "1.1.1",
-        "details": "Removed the code that removes all other user scripts"
+        "details": "Removed the code that removes all other user scripts."
       },
       {
         "version": "1.1.0",
         "details": [
-          "Minified all JavaScript codes before injecting",
-          "Added support for injecting JavaScript after the document is loaded",
-          "Added Array.findLast, Array.findLastIndex and Object.hasOwn polyfills (< 15.4)",
-          "Added String.replaceAll polyfill (< 13.1)",
-          "Added viewport CSS workaround to fix incomplete page width on iOS 14 and lower"
+          "Minified all JavaScript codes before injecting.",
+          "Added support for injecting JavaScript after the document is loaded.",
+          "Added Array.findLast, Array.findLastIndex and Object.hasOwn polyfills (< 15.4).",
+          "Added String.replaceAll polyfill (< 13.1).",
+          "Added viewport CSS workaround to fix incomplete page width on iOS 14 and lower."
         ]
       }
     ]
@@ -474,15 +474,15 @@
     "changes": [
       {
         "version": "1.3.2",
-        "details": "Added polyfill description"
+        "details": "Added polyfill description."
       },
       {
         "version": "1.3.1",
-        "details": "Fixed infinite recursion issue (regression of 1.3.0, contributed by iCraze)"
+        "details": "Fixed infinite recursion issue (regression of 1.3.0, contributed by iCraze)."
       },
       {
         "version": "1.3.0",
-        "details": "Improved the polyfill in general"
+        "details": "Improved the polyfill in general."
       }
     ]
   },
@@ -494,11 +494,11 @@
     "changes": [
       {
         "version": "1.0.2",
-        "details": "Allows installation on iOS 13 (app version 1.43.0)"
+        "details": "Allows installation on iOS 13 (app version 1.43.0)."
       },
       {
         "version": "1.0.1",
-        "details": "Fixed Organizations page not working on app version 1.78.0 (iOS 14)"
+        "details": "Fixed Organizations page not working on app version 1.78.0 (iOS 14)."
       }
     ]
   }

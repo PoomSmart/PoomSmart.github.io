@@ -6,16 +6,16 @@
     "changes": [
       {
         "version": "1.3.1",
-        "details": "Fixed internet connection issues after rejailbreaking on some devices"
+        "details": "Fixed internet connection issues after rejailbreaking on some devices."
       },
       {
         "version": "1.3.0",
         "details": [
-          "Fixed jetsam memory limit bypass not working presumably since iOS 9, causing the tweak to have never been working when hosts file is very large",
-          "Fixed mDNSResponderHelper not being spawn on modern iOS versions so that the memory limit can be lifted for mDNSResponder",
-          "(Rootless) Added libSandy profile to allow access to /var/jb/etc/hosts",
-          "Added support for rootless jailbreaks (/var/jb/etc/hosts)",
-          "Increased Jetsam memory limit to 512 MB"
+          "Fixed jetsam memory limit bypass not working presumably since iOS 9, causing the tweak to have never been working when hosts file is very large.",
+          "Fixed mDNSResponderHelper not being spawn on modern iOS versions so that the memory limit can be lifted for mDNSResponder.",
+          "(Rootless) Added libSandy profile to allow access to /var/jb/etc/hosts.",
+          "Added support for rootless jailbreaks (/var/jb/etc/hosts).",
+          "Increased Jetsam memory limit to 512 MB."
         ]
       }
     ],
@@ -35,11 +35,11 @@
     "changes": [
       {
         "version": "1.0.1",
-        "details": "Improved compatibility on modern iOS versions"
+        "details": "Improved compatibility on modern iOS versions."
       },
       {
         "version": "1.0.0",
-        "details": "Fixed issues with GoodNotes 5 app"
+        "details": "Fixed issues with GoodNotes 5 app."
       }
     ],
     "description": "<p>A little better Apple Pencil functionalities, even though most of the aimed features are somewhat broken.</p><p>For more details, visit tweak's <a target=\"_blank\" href=\"https://github.com/PoomSmart/PencilPro/blob/master/README.md\">README</a>.</p>"
@@ -52,7 +52,7 @@
     "changes": [
       {
         "version": "1.0.0",
-        "details": "Restricted supported iOS versions to 14.0 - 18.x"
+        "details": "Restricted supported iOS versions to 14.0 - 18.x."
       }
     ]
   },
@@ -65,7 +65,7 @@
     "changes": [
       {
         "version": "1.0.0",
-        "details": "Supports WWDC 2021 Developer Stickers"
+        "details": "Supports WWDC 2021 Developer Stickers."
       }
     ]
   },
@@ -78,7 +78,7 @@
     "changes": [
       {
         "version": "1.0.2",
-        "details": "Removed Shopping tab for recent Instagram versions"
+        "details": "Removed Shopping tab for recent Instagram versions."
       }
     ]
   },
@@ -119,46 +119,46 @@
       {
         "version": "1.5.0",
         "details": [
-          "OpenGL ES and plain Metal presents are no longer held to a 14ms minimum, so they can reach the display's refresh rate",
-          "A 120 FPS request is no longer rewritten to 60 FPS on iPhone"
+          "OpenGL ES and plain Metal presents are no longer held to a 14ms minimum, so they can reach the display's refresh rate.",
+          "A 120 FPS request is no longer rewritten to 60 FPS on iPhone."
         ]
       },
       {
         "version": "1.4.0",
         "details": [
-          "Added FPS slider (0 uses the highest refresh rate)",
-          "Added Systemwide option to apply the chosen FPS to all apps",
-          "Added blacklist for apps to skip when Systemwide is on"
+          "Added FPS slider (0 uses the highest refresh rate).",
+          "Added Systemwide option to apply the chosen FPS to all apps.",
+          "Added blacklist for apps to skip when Systemwide is on."
         ]
       },
       {
         "version": "1.3.3",
         "details": [
-          "Fixed preference not working",
-          "Disabled this tweak on SpringBoard"
+          "Fixed preference not working.",
+          "Disabled this tweak on SpringBoard."
         ]
       },
       {
         "version": "1.3.2",
-        "details": "Removed debug logging"
+        "details": "Removed debug logging."
       },
       {
         "version": "1.3.1",
-        "details": "(Rootless-only) Fixed preference not working"
+        "details": "(Rootless-only) Fixed preference not working."
       },
       {
         "version": "1.3.0",
-        "details": "Reworked support for Metal apps"
+        "details": "Reworked support for Metal apps."
       },
       {
         "version": "1.1.2",
-        "details": "Added iOS 15 support"
+        "details": "Added iOS 15 support."
       },
       {
         "version": "1.1.0",
         "details": [
-          "Added support for an array of Metal-based apps",
-          "Separate system and user apps in sections"
+          "Added support for an array of Metal-based apps.",
+          "Separate system and user apps in sections."
         ]
       }
     ]
@@ -171,7 +171,7 @@
     "changes": [
       {
         "version": "1.0.1",
-        "details": "Support rootless jailbreaks"
+        "details": "Support rootless jailbreaks."
       }
     ]
   },
@@ -183,15 +183,15 @@
     "changes": [
       {
         "version": "2.0.1",
-        "details": "Fixed screen recording not starting"
+        "details": "Fixed screen recording not starting."
       },
       {
         "version": "2.0.0",
         "details": [
-          "Added a Settings page to turn the tweak on or off",
-          "Added optional 120 FPS recording on displays that support it. Playback still follows how often the screen updates",
-          "Added optional HEVC recording on devices that support it",
-          "Added experimental HDR10 recording on displays that support it. The picture may look too bright"
+          "Added a Settings page to turn the tweak on or off.",
+          "Added optional 120 FPS recording on displays that support it. Playback still follows how often the screen updates.",
+          "Added optional HEVC recording on devices that support it.",
+          "Added experimental HDR10 recording on displays that support it. The picture may look too bright."
         ]
       }
     ]
@@ -211,7 +211,7 @@
     "changes": [
       {
         "version": "6.0.1",
-        "details": "Added new languages from iOS 17"
+        "details": "Added new languages from iOS 17."
       }
     ]
   },
@@ -223,15 +223,15 @@
     "changes": [
       {
         "version": "0.0.4",
-        "details": "Added support for iOS 13"
+        "details": "Added support for iOS 13."
       },
       {
         "version": "0.0.3",
-        "details": "Fixed crashing in some processes"
+        "details": "Fixed crashing in some processes."
       },
       {
         "version": "0.0.2",
-        "details": "Properly added support for iOS 15 (credits to @NightwindDev)"
+        "details": "Properly added support for iOS 15 (credits to @NightwindDev)."
       }
     ]
   },
@@ -244,15 +244,15 @@
     "changes": [
       {
         "version": "1.2.1",
-        "details": "Fixed crashing on iOS 17+"
+        "details": "Fixed crashing on iOS 17+."
       },
       {
         "version": "1.2.0",
-        "details": "Improved iOS 13 - 14 support"
+        "details": "Improved iOS 13 - 14 support."
       },
       {
         "version": "1.1.0",
-        "details": "Properly backported CAR support, compatibility should be greatly improved"
+        "details": "Properly backported CAR support, compatibility should be greatly improved."
       }
     ]
   },
@@ -264,11 +264,11 @@
     "changes": [
       {
         "version": "1.0.2",
-        "details": "Fixed crashing to safe mode for some rootless devices"
+        "details": "Fixed crashing to safe mode for some rootless devices."
       },
       {
         "version": "1.0.1",
-        "details": "Allows installation on iOS 16"
+        "details": "Allows installation on iOS 16."
       }
     ]
   },

@@ -6,7 +6,7 @@
     "changes": [
       {
         "version": "1.10.0",
-        "details": "Moved iOS 12+ search indexes into a separate package so iOS 10-11 installs use much less space"
+        "details": "Moved iOS 12+ search indexes into a separate package so iOS 10-11 installs use much less space."
       }
     ],
     "description": "<p>Up-to-date emoji assets (bitmap, localization, metadata) specific to iOS 10 and above.</p>"
@@ -26,11 +26,11 @@
       },
       {
         "version": "1.10.2",
-        "details": "Kills chronod process after (un)installation"
+        "details": "Kills chronod process after (un)installation."
       },
       {
         "version": "1.10.1",
-        "details": "Fixed memory leak issues"
+        "details": "Fixed memory leak issues."
       }
     ],
     "description": "<p>Various under-the-hood fixes for emoji display. See <a target=\"_blank\" href=\"https://github.com/PoomSmart/EmojiAttributes/blob/master/README.md\">here</a> for more information.</p>"
@@ -46,35 +46,35 @@
       },
       {
         "version": "1.5.0",
-        "details": "Fixed the tweak not working on home screen widgets"
+        "details": "Fixed the tweak not working on home screen widgets."
       },
       {
         "version": "1.4.0",
-        "details": "Added more hook (making emojis work on Reynard browser)"
+        "details": "Made emojis work on Reynard browser."
       },
       {
         "version": "1.3.9",
-        "details": "Fixed a memory leak issue"
+        "details": "Fixed a memory leak issue."
       },
       {
         "version": "1.3.8",
-        "details": "Fixed crash on iOS 6 due to using modern-only libroot"
+        "details": "Fixed crash on iOS 6 due to using modern-only libroot."
       },
       {
         "version": "1.3.7",
-        "details": "Sorts fonts alphabetically"
+        "details": "Sorts fonts alphabetically."
       },
       {
         "version": "1.3.6",
-        "details": "Removed debug code"
+        "details": "Removed debug code."
       },
       {
         "version": "1.3.5",
         "details": [
-          "Fixed emojis not rendered correctly on iOS 10",
-          "Use _NSGetExecutablePath to detect process type",
-          "Rootless: Disabled injection into WebContent due to ongoing issues with ElleKit",
-          "Rootful: Fixed theming not working on iOS 12"
+          "Fixed emojis not rendered correctly on iOS 10.",
+          "Use _NSGetExecutablePath to detect process type.",
+          "Rootless: Disabled custom emoji fonts in WebContent due to ongoing issues with ElleKit.",
+          "Rootful: Fixed theming not working on iOS 12."
         ]
       }
     ],
@@ -87,17 +87,17 @@
       {
         "version": "1.0.6",
         "details": [
-          "Fixed font deletion script not working on rootless jailbreaks",
-          "Cleans up partially downloaded font files if downloading fails"
+          "Fixed font deletion script not working on rootless jailbreaks.",
+          "Cleans up partially downloaded font files if downloading fails."
         ]
       },
       {
         "version": "1.0.5",
-        "details": "Fails gracefully if downloading fails for cURL"
+        "details": "Fails gracefully if downloading fails for cURL."
       },
       {
         "version": "1.0.4",
-        "details": "Fall backs to cURL if downloading using wget fails"
+        "details": "Fall backs to cURL if downloading using wget fails."
       }
     ],
     "description": "<p>A simple shell script to download an emoji font for EFM from GitHub releases.</p>"
@@ -114,11 +114,11 @@
       },
       {
         "version": "1.2.0",
-        "details": "Compiled with ARC, iOS 6 minimum compatibility as of this version"
+        "details": "Compiled with ARC, iOS 6 minimum compatibility as of this version."
       },
       {
         "version": "1.1.21",
-        "details": "Recognizes iPad emoji landscape keyboard variant"
+        "details": "Recognizes iPad emoji landscape keyboard variant."
       }
     ],
     "description": "<p>Layout emoji keyboard. Specifically, set number of rows and columns of emoji display.</p>"
@@ -134,14 +134,14 @@
       },
       {
         "version": "1.8.0",
-        "details": "Fixed 0-9, * and # emojis showing incorrect image on iOS 6 keyboard"
+        "details": "Fixed 0-9, * and # emojis showing incorrect image on iOS 6 keyboard."
       },
       {
         "version": "1.8.0~b6",
         "details": [
-          "Fixed bunny dancers and people wrestling emojis not having silhouette effect",
-          "Fixed handshake emojis rendering incorrectly in the skin tone chooser panel",
-          "Added Unicode 17.0 emojis"
+          "Fixed bunny dancers and people wrestling emojis not having silhouette effect.",
+          "Fixed handshake emojis rendering incorrectly in the skin tone chooser panel.",
+          "Added Unicode 17.0 emojis."
         ]
       }
     ],
@@ -159,15 +159,15 @@
       },
       {
         "version": "1.0.12",
-        "details": "Fixed incorrect emoji category icon ordering"
+        "details": "Fixed incorrect emoji category icon ordering."
       },
       {
         "version": "1.0.11",
-        "details": "Depends on EmojiLibrary 1.6.1+"
+        "details": "Depends on EmojiLibrary 1.6.1+."
       },
       {
         "version": "1.0.10",
-        "details": "Adopted fixes related to emoji split keyboard from EmojiPort (iOS 6.0-8.2)"
+        "details": "Adopted fixes related to emoji split keyboard from EmojiPort (iOS 6.0-8.2)."
       }
     ],
     "description": "<p>Latest emojis for iOS 5.1</p><p>This EmojiPort variant ports some of the iOS 6 variant for best compatibility on iOS 5. The manual way is recommended, as written in <a target=\"_blank\" href=\"https://poomsmart.github.io/emojiport\">here</a>.</p>"
@@ -180,33 +180,33 @@
     "changes": [
       {
         "version": "1.8.10",
-        "details": "Fixed a memory leak issue on iOS 6"
+        "details": "Fixed a memory leak issue on iOS 6."
       },
       {
         "version": "1.8.9",
-        "details": "Fixed incorrect emoji category icon ordering on iOS 6"
+        "details": "Fixed incorrect emoji category icon ordering on iOS 6."
       },
       {
         "version": "1.8.8",
-        "details": "Fixed the tweak not working on iOS 7 - 8, 32-bit devices"
+        "details": "Fixed the tweak not working on iOS 7 - 8, 32-bit devices."
       },
       {
         "version": "1.8.5",
-        "details": "Compiled with ARC"
+        "details": "Compiled with ARC."
       },
       {
         "version": "1.8.4",
-        "details": "Fixed crash on iOS 6 due to using modern-only libroot"
+        "details": "Fixed crash on iOS 6 due to using modern-only libroot."
       },
       {
         "version": "1.8.3",
-        "details": "Depends on EmojiLibrary 1.6.1+"
+        "details": "Depends on EmojiLibrary 1.6.1+."
       },
       {
         "version": "1.8.2",
         "details": [
-          "Fixed emoji category images not displaying correctly",
-          "Updated for new EmojiLibrary"
+          "Fixed emoji category images not displaying correctly.",
+          "Updated for new EmojiLibrary."
         ]
       }
     ],
@@ -221,8 +221,8 @@
       {
         "version": "1.7.1",
         "details": [
-          "Combined with EmojiPort (iOS 8.3 - 8.4)",
-          "Updated for new EmojiLibrary"
+          "Combined with EmojiPort (iOS 8.3 - 8.4).",
+          "Updated for new EmojiLibrary."
         ]
       }
     ],
@@ -236,24 +236,24 @@
       {
         "version": "1.4.5",
         "details": [
-          "Fixed emoji keyword search to use LocaleData_16",
-          "Depends on EmojiPort Resources (iOS 10+) 1.9.0+"
+          "Fixed emoji keyword search to use LocaleData_16.",
+          "Depends on EmojiPort Resources (iOS 10+) 1.9.0+."
         ]
       },
       {
         "version": "1.4.3",
-        "details": "Loads EmojiResource tweak if present"
+        "details": "Loads EmojiResource tweak if present."
       },
       {
         "version": "1.4.2",
-        "details": "Depends on EmojiLibrary 1.6.1+"
+        "details": "Depends on EmojiLibrary 1.6.1+."
       },
       {
         "version": "1.4.1",
         "details": [
-          "Updated for new EmojiLibrary",
-          "Depends on EmojiPort Resources (iOS 10+) 1.5.0+",
-          "Use _NSGetExecutablePath to detect process type"
+          "Updated for new EmojiLibrary.",
+          "Depends on EmojiPort Resources (iOS 10+) 1.5.0+.",
+          "Use _NSGetExecutablePath to detect process type."
         ]
       }
     ],
@@ -267,43 +267,43 @@
     "changes": [
       {
         "version": "1.8.3",
-        "details": "Loads EmojiResource tweak if present"
+        "details": "Loads EmojiResource tweak if present."
       },
       {
         "version": "1.8.2",
-        "details": "Injects the tweak into home screen widgets"
+        "details": "Injects the tweak into home screen widgets."
       },
       {
         "version": "1.8.1",
-        "details": "Fixed memory leak issues"
+        "details": "Fixed memory leak issues."
       },
       {
         "version": "1.8.0",
-        "details": "Updated to support EmojiPort Resources (iOS 10+) 1.9.0+"
+        "details": "Updated to support EmojiPort Resources (iOS 10+) 1.9.0+."
       },
       {
         "version": "1.7.0~b1",
-        "details": "Allows installation on iOS 18.4 - 26.3"
+        "details": "Allows installation on iOS 18.4 - 26.3."
       },
       {
         "version": "1.6.2",
-        "details": "Fixed the tweak not installable on iOS 18.3"
+        "details": "Fixed the tweak not installable on iOS 18.3."
       },
       {
         "version": "1.6.1",
-        "details": "Fixed emoji search engine not working on iOS 17.0+"
+        "details": "Fixed emoji search engine not working on iOS 17.0+."
       },
       {
         "version": "1.6.0~b1",
-        "details": "Added Unicode 16.0 emojis"
+        "details": "Added Unicode 16.0 emojis."
       },
       {
         "version": "1.5.2",
         "details": [
-          "Initial iOS 17.4 emojis support",
-          "(Rootless-only) Removed unnecessary hooks",
-          "Use more correct type encoding for the added methods",
-          "Depends on EmojiLibrary 1.6.1+"
+          "Initial iOS 17.4 emojis support.",
+          "(Rootless-only) General cleanup.",
+          "Use more correct type encoding for the added methods.",
+          "Depends on EmojiLibrary 1.6.1+."
         ]
       }
     ],
@@ -332,7 +332,7 @@
     "changes": [
       {
         "version": "17.0.0",
-        "details": "Updated to Unicode 17.0"
+        "details": "Updated to Unicode 17.0."
       }
     ],
     "description": "<p>Unicode 17.0 (iOS 26.4) Apple's AppleColorEmoji font for EmojiFontManager.</p><br/><p>Regular version of this font has all emoji images in PNG format and better compressed than Apple's EMJC image compression.</p><br/><p>HD version of this font includes additional 160x160 PNG emoji images. They work best if you like large emojis.</p>"
@@ -365,7 +365,7 @@
     "changes": [
       {
         "version": "17.0.0",
-        "details": "Updated to Unicode 17.0"
+        "details": "Updated to Unicode 17.0."
       }
     ],
     "description": "<p>Blobmoji emoji font (Blobified version of Google Noto Emoji) for EmojiFontManager (Unicode 17.0).</p><br/><p>Refer to <a target=\"_blank\" href=\"https://github.com/C1710/blobmoji/blob/main/LICENSE\">here</a> for licensing.</p>"
@@ -377,7 +377,7 @@
     "changes": [
       {
         "version": "15.0.0~d",
-        "details": "Updated to Unicode 15.0"
+        "details": "Updated to Unicode 15.0."
       }
     ],
     "description": "<p>Facebook emoji font for EmojiFontManager (Unicode 15.0).</p><br/><p>Refer to <a target=\"_blank\" href=\"https://github.com/PoomSmart/EmojiFonts/blob/main/COMPATIBILITY.md\">here</a> for known issues and limitations.</p><br/>"
@@ -389,7 +389,7 @@
     "changes": [
       {
         "version": "15.1.1",
-        "details": "Added 160x160 PNG images"
+        "details": "Added 160x160 PNG images."
       }
     ],
     "description": "<p>Windows 11 FluentUI emoji font for EmojiFontManager (Unicode 15.1).</p><br/><p>Refer to <a target=\"_blank\" href=\"https://github.com/PoomSmart/EmojiFonts/blob/main/COMPATIBILITY.md\">here</a> for known issues and limitations.</p>"
@@ -401,7 +401,7 @@
     "changes": [
       {
         "version": "16.0.0",
-        "details": "Updated to JoyPixels 10.0 (Unicode 16.0)"
+        "details": "Updated to JoyPixels 10.0 (Unicode 16.0)."
       }
     ],
     "description": "<p>JoyPixels emoji font for EmojiFontManager (Unicode 16.0).</p><br/><p>Refer to <a target=\"_blank\" href=\"https://github.com/PoomSmart/EmojiFonts/blob/main/COMPATIBILITY.md\">here</a> for known issues and limitations.</p><br/><p>Refer to <a target=\"_blank\" href=\"https://joypixels.com/licenses/free\">here</a> for licensing.</p>"
@@ -413,7 +413,7 @@
     "changes": [
       {
         "version": "16.0.0",
-        "details": "Updated to JoyPixels 10.0 (Unicode 16.0)"
+        "details": "Updated to JoyPixels 10.0 (Unicode 16.0)."
       }
     ],
     "description": "<p>JoyPixels emoji font (with Decal) for EmojiFontManager (Unicode 16.0).</p><br/><p>Refer to <a target=\"_blank\" href=\"https://github.com/PoomSmart/EmojiFonts/blob/main/COMPATIBILITY.md\">here</a> for known issues and limitations.</p><br/><p>Refer to <a target=\"_blank\" href=\"https://joypixels.com/licenses/free\">here</a> for licensing.</p>"
@@ -425,7 +425,7 @@
     "changes": [
       {
         "version": "17.0.0",
-        "details": "Updated to Unicode 17.0"
+        "details": "Updated to Unicode 17.0."
       }
     ],
     "description": "<p>Google Noto Color emoji font for EmojiFontManager (Unicode 17.0).</p><br/><p>Refer to <a target=\"_blank\" href=\"https://github.com/googlefonts/noto-emoji/blob/main/LICENSE\">here</a> for licensing.</p>"
@@ -437,7 +437,7 @@
     "changes": [
       {
         "version": "17.0.0",
-        "details": "Initial release"
+        "details": "Initial release."
       }
     ],
     "description": "<p>Google Noto Color 3D emoji font for EmojiFontManager (Unicode 17.0).</p><br/><p>Refer to <a target=\"_blank\" href=\"https://github.com/googlefonts/noto-emoji/blob/main/LICENSE\">here</a> for licensing.</p>"
@@ -448,7 +448,7 @@
     "changes": [
       {
         "version": "15.1.0",
-        "details": "Updated to Unicode 15.1"
+        "details": "Updated to Unicode 15.1."
       }
     ],
     "description": "<p>Google Noto Color Cursed emoji font for EmojiFontManager (Unicode 15.1).</p><br/><p>Try it for yourself... it's cursed.</p>"
@@ -460,7 +460,7 @@
     "changes": [
       {
         "version": "17.0.0",
-        "details": "Updated to Unicode 17.0"
+        "details": "Updated to Unicode 17.0."
       }
     ],
     "description": "<p>OpenMoji emoji font for EmojiFontManager (Unicode 17.0).</p><br/><p>Refer to <a target=\"_blank\" href=\"https://github.com/PoomSmart/EmojiFonts/blob/main/COMPATIBILITY.md\">here</a> for known issues and limitations.</p><br/><p>Refer to <a target=\"_blank\" href=\"https://github.com/hfg-gmuend/openmoji/blob/master/LICENSE.txt\">here</a> for licensing.</p>"
@@ -472,7 +472,7 @@
     "changes": [
       {
         "version": "17.0.0",
-        "details": "Updated to One UI 9.0 (Unicode 17.0)"
+        "details": "Updated to One UI 9.0 (Unicode 17.0)."
       }
     ],
     "description": "<p>Samsung One UI (9.0) emoji font for EmojiFontManager (Unicode 17.0).</p><br/><p>Refer to <a target=\"_blank\" href=\"https://github.com/PoomSmart/EmojiFonts/blob/main/COMPATIBILITY.md\">here</a> for known issues and limitations.</p>"
@@ -484,7 +484,7 @@
     "changes": [
       {
         "version": "15.0.0",
-        "details": "Updated to Unicode 15.0"
+        "details": "Updated to Unicode 15.0."
       }
     ],
     "description": "<p>Toss Face (토스페이스) emoji font for EmojiFontManager (Unicode 15.0).</p><br/><p>Refer to <a target=\"_blank\" href=\"https://github.com/PoomSmart/EmojiFonts/blob/main/COMPATIBILITY.md\">here</a> for known issues and limitations.</p><br/><p>Refer to <a target=\"_blank\" href=\"https://toss.im/tossface\">here</a> for licensing.</p>"
@@ -496,7 +496,7 @@
     "changes": [
       {
         "version": "17.0.0",
-        "details": "Updated to Unicode 17.0"
+        "details": "Updated to Unicode 17.0."
       }
     ],
     "description": "<p>Twitter Twemoji emoji font for EmojiFontManager (Unicode 17.0).</p>"
@@ -508,7 +508,7 @@
     "changes": [
       {
         "version": "17.0.0",
-        "details": "Updated to Unicode 17.0"
+        "details": "Updated to Unicode 17.0."
       }
     ],
     "description": "<p>WhatsApp emoji font for EmojiFontManager (Unicode 17.0).</p><br/><p>Refer to <a target=\"_blank\" href=\"https://github.com/PoomSmart/EmojiFonts/blob/main/COMPATIBILITY.md\">here</a> for known issues and limitations.</p>"
