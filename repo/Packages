@@ -2276,6 +2276,44 @@ Depiction: https://poomsmart.github.io/repo/depictions/emojiattributes.html
 Name: EmojiAttributes
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojiattributes.json
 
+Package: com.ps.emojiattributes
+Version: 1.10.4
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 632
+Depends: firmware (>= 5.1), mobilesubstrate, com.opa334.libundirect (>= 1.1.6) | cy+cpu.arm
+Conflicts: com.ps.flexmoji
+Filename: ./debs/emojiport/com.ps.emojiattributes_1.10.4_iphoneos-arm.deb
+Size: 57936
+MD5sum: 33ccf33a1fa2c964f30d74db5d855a55
+SHA1: 6d576087931209e864e9a528a6f4297f70ca43b8
+SHA256: 4a8edf50aee38990a9b900c14ba99f6261d35994b17d1f95854ab21b2317e2c6
+Section: Tweaks
+Description: Various under-the-hood fixes for emoji display.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/emojiattributes.html
+Name: EmojiAttributes
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojiattributes.json
+
+Package: com.ps.emojiattributes
+Version: 1.10.4
+Architecture: iphoneos-arm64
+Maintainer: PoomSmart
+Installed-Size: 476
+Depends: firmware (>= 5.1), mobilesubstrate, com.opa334.libundirect (>= 1.1.6) | cy+cpu.arm
+Conflicts: com.ps.flexmoji
+Filename: ./debs/emojiport/com.ps.emojiattributes_1.10.4_iphoneos-arm64.deb
+Size: 34524
+MD5sum: 02e410ea7e2cb4b76c9cb890ac13e622
+SHA1: b4cf8addbc39f43ad947885000ad4eaa1dd075c8
+SHA256: 9c4bbbb78d08474f0df52ec19ab27b2ae11e9053133c35f98a451ffc54a32ab9
+Section: Tweaks
+Description: Various under-the-hood fixes for emoji display.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/emojiattributes.html
+Name: EmojiAttributes
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojiattributes.json
+
 Package: com.ps.emojidarkstyle
 Version: 1.0.6
 Architecture: iphoneos-arm
