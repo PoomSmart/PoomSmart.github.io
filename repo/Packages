@@ -66,6 +66,24 @@ Depiction: https://poomsmart.github.io/repo/depictions/advancedmapenabler.html
 Name: Advanced Map Enabler
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/advancedmapenabler.json
 
+Package: com.ps.advancedmapenabler
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/backport/com.ps.advancedmapenabler_1.0.0_iphoneos-arm64e.deb
+Size: 2838
+MD5sum: 010910de19dbc86b72cad4b813d329b1
+SHA1: 8131633be1c275099f3f53fec52c8ba0dfef24b7
+SHA256: 5089af14869e72a25e6ccb56d58a53429fffdd65421c5cfd30992f4b4af95e5a
+Section: Tweaks
+Description: Enable Advanced Map (globe) on unsupported iOS 15 devices
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/advancedmapenabler.html
+Name: Advanced Map Enabler
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/advancedmapenabler.json
+
 Package: com.ps.amber
 Version: 1.0.2
 Architecture: iphoneos-arm
@@ -410,6 +428,24 @@ Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/amber.json
 
 Package: com.ps.amber
 Version: 1.4.2
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 308
+Depends: mobilesubstrate, gsc.camera-flash, firmware (>= 15.0)
+Filename: ./debs/camera/com.ps.amber_1.4.2_iphoneos-arm64e.deb
+Size: 10894
+MD5sum: 3f9cd5cd3767d1051c7773911472223a
+SHA1: b37a464a6347dee530ec265616099e7f6c31fedb
+SHA256: 42b54ae0eedb51cedcb8c1ea0961009e4f2290c9e4a091a01765ea3460393488
+Section: Tweaks
+Description: Amber-ifies your flashlight LEDs.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/amber.html
+Name: Amber
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/amber.json
+
+Package: com.ps.amber
+Version: 1.4.2
 Architecture: iphoneos-arm
 Maintainer: PoomSmart
 Installed-Size: 308
@@ -443,6 +479,22 @@ Author: PoomSmart
 Depiction: https://poomsmart.github.io/repo/depictions/amber.html
 Name: Amber
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/amber.json
+
+Package: com.ps.ambercctoggle
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 184
+Depends: firmware (>= 15.0), gsc.camera-flash, com.opa334.ccsupport, com.ps.amber (>= 1.1.0)
+Filename: ./debs/camera/com.ps.ambercctoggle_1.0.0_iphoneos-arm64e.deb
+Size: 7130
+MD5sum: 4038aa441628a6ce3d586b54120a4cac
+SHA1: dc914ebac298f8385337b24cca0cd041d13da460
+SHA256: 8d02ee7cfa6b81e772c7dafe2d387ac1081e828c8b138619852a9971f532120f
+Section: Tweaks
+Description: Control Center toggle for Amber tweak.
+Author: PoomSmart
+Name: Amber CC Toggle
 
 Package: com.ps.ambercctoggle
 Version: 1.0.0
@@ -629,6 +681,23 @@ Name: AppColorClose (iOS 12+)
 
 Package: com.ps.appcolorclose
 Version: 1.2.4
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 208
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: org.thebigboss.appcolorclose, com.spicat.appcolorclose
+Filename: ./debs/springboard/com.ps.appcolorclose_1.2.4_iphoneos-arm64e.deb
+Size: 25106
+MD5sum: f2e49080c5691094743740d1d8063449
+SHA1: dc3a1a64a51d4f0f99b542b8d08aa3b26dd65fb0
+SHA256: 91ef699f5fe5a41cdfdb116fd698a22f7edaa4031328bb74176ea18f6bb6be17
+Section: Tweaks
+Description: Tints app close box based on app icon color.
+Author: PoomSmart
+Name: AppColorClose (iOS 12+)
+
+Package: com.ps.appcolorclose
+Version: 1.2.4
 Architecture: iphoneos-arm64
 Maintainer: PoomSmart
 Installed-Size: 208
@@ -700,6 +769,25 @@ Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/apppad.json
 
 Package: com.ps.apppad
 Version: 1.1.3
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 188
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.4), firmware (>= 15.0)
+Conflicts: com.yourepo.isaact1012.requirefullarm64e, com.matrix.requirefull
+Filename: ./debs/springboard/com.ps.apppad_1.1.3_iphoneos-arm64e.deb
+Size: 14636
+MD5sum: 9224efaee651cf045db022c85183fa6d
+SHA1: 18857eba43b0527a9280509a13c13a6032e98502
+SHA256: 796bfa0e7679e46a2ed247d1b2f02a3887868f66f8382251f383218d70249a33
+Section: Tweaks
+Description: Full screen, Split and Slideover for every app on iPad.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/apppad.html
+Name: AppPad
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/apppad.json
+
+Package: com.ps.apppad
+Version: 1.1.3
 Architecture: iphoneos-arm64
 Maintainer: PoomSmart
 Installed-Size: 188
@@ -747,6 +835,24 @@ Size: 13462
 MD5sum: 0534a6e9e2703f17b47e67811c3ef867
 SHA1: 00dea15ecdc12767fa4afb346c954f03c7543a05
 SHA256: 859e8834d3b1e8a8a9b1e129b7e5342b81b5146970fc689cbf26be40aa1c790d
+Section: Tweaks
+Description: Runs apps in iPhone mode on iPad.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/appphone.html
+Name: AppPhone
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/appphone.json
+
+Package: com.ps.appphone
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 188
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.4), firmware (>= 15.0)
+Filename: ./debs/springboard/com.ps.appphone_1.0.0_iphoneos-arm64e.deb
+Size: 13398
+MD5sum: 47a90034112a0bd778cbb4a88094d011
+SHA1: 34accc04a6b4079addc746e0723becf7eb8f8de7
+SHA256: 39b1513059bbb3c81d3a1ced5200066c18de2dcc60e49af6875b3f7956f4c6bb
 Section: Tweaks
 Description: Runs apps in iPhone mode on iPad.
 Author: PoomSmart
@@ -860,6 +966,24 @@ Name: backupd_fix Legacy
 
 Package: com.ps.batteryhealthenabler
 Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 152
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/battery/com.ps.batteryhealthenabler_1.0.0_iphoneos-arm64e.deb
+Size: 5406
+MD5sum: ad23235ebaf5faaf7ea982fdecd64499
+SHA1: e654167a883bbbf3c9fa91520880254bfc114175
+SHA256: 3268e6341dbaa72d81085553a4a1f7a423973201fbc0fedfeb87f8cd5ca55125
+Section: Tweaks
+Description: Enable Battery Health on unsupported devices.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/batteryhealthenabler.html
+Name: Battery Health Enabler
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/batteryhealthenabler.json
+
+Package: com.ps.batteryhealthenabler
+Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: PoomSmart
 Installed-Size: 152
@@ -925,6 +1049,24 @@ Section: Tweaks
 Description: Bigger emoji for iMessages
 Author: PoomSmart
 Name: Bigmoji
+
+Package: com.ps.blobmojiefm
+Version: 17.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 0
+Depends: com.ps.efmfontdl, firmware (>= 15.0)
+Filename: ./debs/emojifont/com.ps.blobmojiefm_17.0.0_iphoneos-arm64e.deb
+Size: 768
+MD5sum: db34e4089c5353f90f78991e8787e630
+SHA1: 84764bb5420b273cbc06382615781cc45723a139
+SHA256: d6c7e0f2756af48c5163525fff417223633c23de7312d7ac1defea0c82d4b6d6
+Section: Fonts (EFM)
+Description: Unicode 17.0 Google Blobmoji (EFM)
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/blobmojiefm.html
+Name: Blobmoji Unicode 17.0 (EFM)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/blobmojiefm.json
 
 Package: com.ps.blobmojiefm
 Version: 17.0.0
@@ -1066,6 +1208,25 @@ Size: 45352
 MD5sum: 3fac0b07e74bd0e56f656a9782744187
 SHA1: 2a603bbceec379a587ac43fa9d3b0ec34719b315
 SHA256: 5ea8d271ead1907c0adfe0accbdf690c64136303ccda8506b4cd381db073e1f7
+Section: Tweaks
+Description: Colored blur for SpringBoard icon badges.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/blurrybadges.html
+Name: BlurryBadges (iOS 13+)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/blurrybadges.json
+
+Package: com.ps.blurrybadges
+Version: 1.5.5
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 436
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: org.thebigboss.blurrybadges, com.spicat.blurrybadges
+Filename: ./debs/springboard/com.ps.blurrybadges_1.5.5_iphoneos-arm64e.deb
+Size: 43192
+MD5sum: 1f0c9a74b74a1f3ba9fd8fc8a77988b6
+SHA1: c350eb6f1e23fb2c10c53296ff1861085845ff22
+SHA256: 7d0ee7f3034a2dd788c36ce9f14d404780f4d5197077815fb58ec9280aa3f2d7
 Section: Tweaks
 Description: Colored blur for SpringBoard icon badges.
 Author: PoomSmart
@@ -1328,6 +1489,24 @@ Depiction: https://poomsmart.github.io/repo/depictions/cahighfps.html
 Name: CAHighFPS
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/cahighfps.json
 
+Package: com.ps.cahighfps
+Version: 1.5.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 344
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), com.opa334.altlist (>= 1.0.4)
+Filename: ./debs/app/com.ps.cahighfps_1.5.0_iphoneos-arm64e.deb
+Size: 8496
+MD5sum: f3106b8c25447f9eba0c08d029a86aaf
+SHA1: 08b0d724743557c3f81373ad08f01ecbb6d0f20b
+SHA256: 85f8ac973f0dcc5d2a44857ef74548ac29cb5c4029dacf09d41def51f4612b41
+Section: Tweaks
+Description: Makes CoreAnimation, Metal, and OpenGL apps use the highest available FPS, or a custom rate.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/cahighfps.html
+Name: CAHighFPS
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/cahighfps.json
+
 Package: com.ps.calleridfs
 Version: 0.0.2
 Architecture: iphoneos-arm
@@ -1428,6 +1607,27 @@ Depiction: https://poomsmart.github.io/repo/depictions/camelapsedplus.html
 Name: CamElapsed+
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/camelapsedplus.json
 
+Package: com.ps.camelapsedplus
+Version: 1.0.2
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 196
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: org.thebigboss.camelapsedplus
+Replaces: org.thebigboss.camelapsedplus
+Provides: org.thebigboss.camelapsedplus
+Filename: ./debs/camera/com.ps.camelapsedplus_1.0.2_iphoneos-arm64e.deb
+Size: 20194
+MD5sum: a54314a5d356663ff8e7b41cb90b1c08
+SHA1: 213b6e7a17d07bfe10fdb89614ceba5b4e717c0a
+SHA256: b703bea9a2dcc78aa576c8fc3d0e523757482fc335995f557755242b480b7436
+Section: Tweaks
+Description: Adds sub-seconds to an elapsed time when recording a video in iOS Camera app.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/camelapsedplus.html
+Name: CamElapsed+
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/camelapsedplus.json
+
 Package: com.ps.cameragridflipswitch
 Version: 1.0.0
 Architecture: iphoneos-arm
@@ -1484,6 +1684,27 @@ Section: Tweaks
 Description: Specify available camera modes.
 Author: PoomSmart
 Name: CameraModes
+
+Package: com.ps.cameramodes
+Version: 1.2.3
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 400
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: org.thebigboss.cameramodes
+Replaces: org.thebigboss.cameramodes
+Provides: org.thebigboss.cameramodes
+Filename: ./debs/camera/com.ps.cameramodes_1.2.3_iphoneos-arm64e.deb
+Size: 36584
+MD5sum: a8565d52468ab2747c58446a0dc34494
+SHA1: ec928b65a884ef0913bfea4fc0b4ac95c8f64cc0
+SHA256: 210d47e03e19427887ff0872feff31d395fe8a6fb87188b9c90af01fddcc922f
+Section: Tweaks
+Description: Specifies available camera modes.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/cameramodes.html
+Name: CameraModes
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/cameramodes.json
 
 Package: com.ps.cameramodes
 Version: 1.2.3
@@ -1574,6 +1795,25 @@ SHA1: 294e673892aae38c6d17eb202eb6b7552ddb5f15
 SHA256: c4a174e0bec525e50feb92c1849b2a372c125a1573f43709afe9f4fd6a518fa0
 Section: Tweaks
 Description: Toggle Wi-Fi and Bluetooth On/Off from Control Center (iOS 11+)
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/cconoff.html
+Name: CC On & Off
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/cconoff.json
+
+Package: com.ps.cconandoff
+Version: 1.1.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 152
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Conflicts: com.jakeashacks.realcc
+Filename: ./debs/springboard/com.ps.cconandoff_1.1.0_iphoneos-arm64e.deb
+Size: 5462
+MD5sum: 644d96344097edb770042f2b98b50e00
+SHA1: 82a645feecad42f84426e6ce6307da63425ae391
+SHA256: a9a5c0208abaa53e9f611eb7ce65625e215d796ed9bceb490c2d4e54695a2132
+Section: Tweaks
+Description: Toggle Wi-Fi and Bluetooth On/Off from Control Center (iOS 11+).
 Author: PoomSmart
 Depiction: https://poomsmart.github.io/repo/depictions/cconoff.html
 Name: CC On & Off
@@ -1816,6 +2056,24 @@ Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/chatgptweblegac
 
 Package: com.ps.chatgptweblegacycompat
 Version: 1.3.13
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 1372
+Depends: mobilesubstrate (>= 0.9.5000), com.ps.polyfills (>= 2.18.2), firmware (>= 15.0), firmware (<< 16.0)
+Filename: ./debs/app/chatgpt/com.ps.chatgptweblegacycompat_1.3.13_iphoneos-arm64e.deb
+Size: 118918
+MD5sum: 560855f1415b51c3e3268e5c90933733
+SHA1: b0bfb83551a237ac283405822e8623491413e33c
+SHA256: a899a7235dd1fa15e10fddc09264e3c1b6bd523d548a92bbc8958f0816e214a7
+Section: Tweaks
+Description: Makes ChatGPT website functional on iOS 15.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/chatgptweblegacycompat.html
+Name: ChatGPTWebLegacyCompat
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/chatgptweblegacycompat.json
+
+Package: com.ps.chatgptweblegacycompat
+Version: 1.3.13
 Architecture: iphoneos-arm64
 Maintainer: PoomSmart
 Installed-Size: 1372
@@ -1831,6 +2089,22 @@ Author: PoomSmart
 Depiction: https://poomsmart.github.io/repo/depictions/chatgptweblegacycompat.html
 Name: ChatGPTWebLegacyCompat
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/chatgptweblegacycompat.json
+
+Package: com.ps.coreroutine14-17fix
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/system/com.ps.coreroutine14-17fix_1.0.0_iphoneos-arm64e.deb
+Size: 3330
+MD5sum: 5af66cee55c3daff6b40a45a362d4a59
+SHA1: a8d33d9ac1d65f0a83be6ee6fa5b14cb3a5b63b4
+SHA256: 5c508b1520f4736941ccd8ca123f694b7dbd72286aa010587b3a6607e4e77415
+Section: Tweaks
+Description: Prevents routined crashes during Location Services data restore on iOS 14 through 17.
+Author: PoomSmart
+Name: CoreRoutine 14-17 Fix
 
 Package: com.ps.coreroutine14-17fix
 Version: 1.0.0
@@ -1891,6 +2165,24 @@ Size: 852
 MD5sum: fd99934ae056068d696067c5b53df0fc
 SHA1: 1218ce33d85bb85a202f8433b1a9e651d13be1eb
 SHA256: 26ac64457d4df8e57d473bb4b1eb6a172b1914e371dee63ebf268b06581c93d5
+Section: Tweaks
+Description: Custom Sec-Fetch headers rules for Polyfills
+ This package ships sec-rules consumed by the Polyfills tweak to add
+ Sec-Fetch-* headers for specific sites.
+Author: PoomSmart
+Name: Custom Sec Headers
+
+Package: com.ps.customsecheaders
+Version: 1.0.2
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 8
+Depends: firmware (>= 15.0)
+Filename: ./debs/app/polyfills/extensions/com.ps.customsecheaders_1.0.2_iphoneos-arm64e.deb
+Size: 934
+MD5sum: bb2d19fb8a9d2c9ff315fb9d560440dd
+SHA1: fd61e4fc9185a2b2574f5e8bcaed2b8735657e25
+SHA256: 687a61e442d5c8f270087a155d7e6b6600d4f9af5423b9f73e1f69eb4bc0a202
 Section: Tweaks
 Description: Custom Sec-Fetch headers rules for Polyfills
  This package ships sec-rules consumed by the Polyfills tweak to add
@@ -2056,6 +2348,24 @@ Depiction: https://poomsmart.github.io/repo/depictions/efmfontdl.html
 Name: EFM Font Downloader
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/efmfontdl.json
 
+Package: com.ps.efmfontdl
+Version: 1.0.6
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 8
+Depends: wget, curl, firmware (>= 15.0)
+Filename: ./debs/emojifont/com.ps.efmfontdl_1.0.6_iphoneos-arm64e.deb
+Size: 1562
+MD5sum: 502ef596a1f2c828a331f083eed311b5
+SHA1: c1c5c21ac5ca661bab5ce60a073e790acfd094f9
+SHA256: ebeb3d2b6530b8f3af8f06188dcb7874e926dcf4197d94a76ae41ff53d97fc48
+Section: Fonts (EFM)
+Description: Shell script to download emoji font for EFM.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/efmfontdl.html
+Name: EFM Font Downloader
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/efmfontdl.json
+
 Package: com.ps.efmfontdl-insecure
 Version: 1.0.5
 Architecture: iphoneos-arm
@@ -2097,6 +2407,22 @@ Author: PoomSmart
 Depiction: https://poomsmart.github.io/repo/depictions/efmfontdl.html
 Name: EFM Font Downloader (Insecure)
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/efmfontdl.json
+
+Package: com.ps.efmfontsetter
+Version: 99.3
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 0
+Depends: defaults | ws.hbang.common, sudo, com.ps.emojifontmanager, com.ps.emojifontefm, firmware (>= 15.0)
+Filename: ./debs/emojifont/com.ps.efmfontsetter_99.3_iphoneos-arm64e.deb
+Size: 770
+MD5sum: 62a70d9759a4783f5220fba468871de2
+SHA1: c1aa2d5c76ae80512a806f300576889baff03fd7
+SHA256: 5cdf36c1d72a7689fa46fc33c5b14ad6b4ecb738b74559d01067fac32c833124
+Section: Utilities
+Description: Apply AppleColorEmoji EFM font with a shell script.
+Author: PoomSmart
+Name: EFM Font Setter
 
 Package: com.ps.efmfontsetter
 Version: 99.3
@@ -2157,6 +2483,22 @@ Size: 5996
 MD5sum: b55474e15108b2cad7cb5f52668cf7b9
 SHA1: 141a33f97c2db0bfd5123fc82bc2ef6e33602277
 SHA256: 09a0038dadd60403f816fbc078edcf82edd760731bcaa1c4ffb02354f1a9230b
+Section: Tweaks
+Description: Emoji on camera modes.
+Author: PoomSmart
+Name: EModeji
+
+Package: com.ps.emodeji
+Version: 1.0.3
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/camera/com.ps.emodeji_1.0.3_iphoneos-arm64e.deb
+Size: 5628
+MD5sum: ce8743899e666b7cd1d9690b916597cf
+SHA1: ac9d3f689982b4377741653863a98863f3d33e70
+SHA256: 9f7af126fffd2e13debc9d7fd8f0bb7e1fde7d18fa1d7d1c28cf071a57dea733
 Section: Tweaks
 Description: Emoji on camera modes.
 Author: PoomSmart
@@ -2314,6 +2656,25 @@ Depiction: https://poomsmart.github.io/repo/depictions/emojiattributes.html
 Name: EmojiAttributes
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojiattributes.json
 
+Package: com.ps.emojiattributes
+Version: 1.10.4
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 476
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libundirect (>= 1.1.6) | cy+cpu.arm
+Conflicts: com.ps.flexmoji
+Filename: ./debs/emojiport/com.ps.emojiattributes_1.10.4_iphoneos-arm64e.deb
+Size: 34444
+MD5sum: 8a70c8f76dfa1f86b787ae6b5a53de78
+SHA1: 3424cac5860de9bcd0a1dd63859187a9fbd2251b
+SHA256: 7d84380e385cccf84d612c72bfde5fba2cd1700efc84aa2cf8e2aa8900d15a3c
+Section: Tweaks
+Description: Various under-the-hood fixes for emoji display.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/emojiattributes.html
+Name: EmojiAttributes
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojiattributes.json
+
 Package: com.ps.emojidarkstyle
 Version: 1.0.6
 Architecture: iphoneos-arm
@@ -2368,6 +2729,24 @@ Name: EmojiDarkStyle
 
 Package: com.ps.emojidarkstyle
 Version: 1.1.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 308
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.1)
+Recommends: com.ps.emojiresources (>= 1.3.0)
+Conflicts: com.ps.emojiresourcesdark
+Filename: ./debs/keyboard/com.ps.emojidarkstyle_1.1.0_iphoneos-arm64e.deb
+Size: 29176
+MD5sum: ec06639676d4190aed4102991d115567
+SHA1: 4522f93728cd1452fe9942b37dc0d32537252e22
+SHA256: ddd03e9c9f7ca5c27b3546c187cea65cb8ba3daa0c05aebaac9ac0584937b97d
+Section: Tweaks
+Description: Dark emoji keyboard category icons (iOS 18.1 style).
+Author: PoomSmart
+Name: EmojiDarkStyle
+
+Package: com.ps.emojidarkstyle
+Version: 1.1.0
 Architecture: iphoneos-arm
 Maintainer: PoomSmart
 Installed-Size: 276
@@ -2383,6 +2762,24 @@ Section: Tweaks
 Description: Dark emoji keyboard category icons (iOS 18.1 style).
 Author: PoomSmart
 Name: EmojiDarkStyle
+
+Package: com.ps.emojifontefm
+Version: 17.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 0
+Depends: com.ps.efmfontdl, firmware (>= 15.0)
+Filename: ./debs/emojifont/com.ps.emojifontefm_17.0.0_iphoneos-arm64e.deb
+Size: 772
+MD5sum: 3e9b280ab375fbf297f1d0d758cdbf97
+SHA1: 5ce1f9970bc950458089e7a91238db3466959405
+SHA256: 0ce082e0a2939a0e499461dd61c4ae0740bac4c6c0dc70f40ee716dea2c17a59
+Section: Fonts (EFM)
+Description: Unicode 17.0 AppleColorEmoji font (EFM)
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/emojifontefm.html
+Name: AppleColorEmoji Unicode 17.0 (EFM)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojifontefm.json
 
 Package: com.ps.emojifontefm
 Version: 17.0.0
@@ -2456,6 +2853,24 @@ Depiction: https://poomsmart.github.io/repo/depictions/emojifontflipefm.html
 Name: AppleColorEmoji Unicode 17.0 HD Flip (EFM)
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojifontflipefm.json
 
+Package: com.ps.emojifontflipefm
+Version: 17.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 0
+Depends: com.ps.efmfontdl, firmware (>= 15.0)
+Filename: ./debs/emojifont/com.ps.emojifontflipefm_17.0.0_iphoneos-arm64e.deb
+Size: 794
+MD5sum: 3952c828cd9f1485d2448f3e06528664
+SHA1: 02cbb9ae311bcdd2720f5e71934284ce42da3c50
+SHA256: 690c8d56ef03446e681e622c35096f23283fd05848074034e2e87923a03c8a85
+Section: Fonts (EFM)
+Description: Unicode 17.0 AppleColorEmoji font HD Flip (EFM)
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/emojifontflipefm.html
+Name: AppleColorEmoji Unicode 17.0 HD Flip (EFM)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojifontflipefm.json
+
 Package: com.ps.emojifonthdefm
 Version: 17.0.0
 Architecture: iphoneos-arm
@@ -2491,6 +2906,42 @@ Author: PoomSmart
 Depiction: https://poomsmart.github.io/repo/depictions/emojifontefm.html
 Name: AppleColorEmoji Unicode 17.0 HD (EFM)
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojifontefm.json
+
+Package: com.ps.emojifonthdefm
+Version: 17.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 0
+Depends: com.ps.efmfontdl, firmware (>= 15.0)
+Filename: ./debs/emojifont/com.ps.emojifonthdefm_17.0.0_iphoneos-arm64e.deb
+Size: 788
+MD5sum: 6b59035731ff839e36f122aa0fae798b
+SHA1: 0ad32bae72d9f00ec805ec8cc0dd6c589a6d8844
+SHA256: 8a224e4e5df0ff2d0a48d153949207e10d75690e58ab271eca6177c126197f7e
+Section: Fonts (EFM)
+Description: Unicode 17.0 AppleColorEmoji font HD (EFM)
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/emojifontefm.html
+Name: AppleColorEmoji Unicode 17.0 HD (EFM)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojifontefm.json
+
+Package: com.ps.emojifontlqefm
+Version: 17.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 0
+Depends: com.ps.efmfontdl, firmware (>= 15.0)
+Filename: ./debs/emojifont/com.ps.emojifontlqefm_17.0.0_iphoneos-arm64e.deb
+Size: 794
+MD5sum: 7a70a4341a0482ad4bfdfd6c697c4da9
+SHA1: 82f3e5e1558477f2e1ce7975ff20beae607ae671
+SHA256: 0c1a047b867be00fa2f0ee16fd2ba748875887a68613aeb8aac9825f04af3086
+Section: Fonts (EFM)
+Description: AppleColorEmoji font but low quality (Unicode 17.0) (EFM)
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/emojifontlqefm.html
+Name: AppleColorEmoji Low Quality (EFM)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojifontlqefm.json
 
 Package: com.ps.emojifontlqefm
 Version: 17.0.0
@@ -2796,6 +3247,25 @@ Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojifontmanage
 
 Package: com.ps.emojifontmanager
 Version: 1.5.2
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 372
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: ./debs/emojifontmanager/com.ps.emojifontmanager_1.5.2_iphoneos-arm64e.deb
+Size: 32618
+MD5sum: 85b9671e836720594997c7a9f854f964
+SHA1: 6346cb9bd602fc81a88e7689d1451bc69f0f8d64
+SHA256: b5a2ed1869b497c93b30e9cfc809efe3ad99a046192ea8ea4b60a538ca18a78c
+Section: Tweaks
+Description: Emoji font override and management.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/emojifontmanager.html
+Icon: file:///Library/PreferenceBundles/EFMPref.bundle/EFMPref@2x.png
+Name: EmojiFontManager
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojifontmanager.json
+
+Package: com.ps.emojifontmanager
+Version: 1.5.2
 Architecture: iphoneos-arm64
 Maintainer: PoomSmart
 Installed-Size: 372
@@ -2843,6 +3313,24 @@ Size: 764
 MD5sum: 7dbf18a2da0adce8ca0d9f46894921dd
 SHA1: 51c2410ce78dcff141857754a703b212fdde43c2
 SHA256: 7a66523aec15e6f3312acb3892b64eb6891f6b88fa7567905f73862aa8eed0fb
+Section: Fonts (EFM)
+Description: AppleColorEmoji font with pixellated effect (Unicode 17.0) (EFM)
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/emojifontpxefm.html
+Name: AppleColorEmoji Pixellated (EFM)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojifontpxefm.json
+
+Package: com.ps.emojifontpxefm
+Version: 17.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 0
+Depends: com.ps.efmfontdl, firmware (>= 15.0)
+Filename: ./debs/emojifont/com.ps.emojifontpxefm_17.0.0_iphoneos-arm64e.deb
+Size: 796
+MD5sum: b2dffc5b46158c5dd9caf76aa9c0bd5f
+SHA1: 5253a7929fa948a6a3969fa4967e7fc509c227df
+SHA256: f4bea40bf0775980b8eda138fc8499489dfb3105d52e6659d5a774f12e2ba5fb
 Section: Fonts (EFM)
 Description: AppleColorEmoji font with pixellated effect (Unicode 17.0) (EFM)
 Author: PoomSmart
@@ -3029,6 +3517,25 @@ Depiction: https://poomsmart.github.io/repo/depictions/emojilibrary.html
 Name: EmojiLibrary
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojilibrary.json
 
+Package: com.ps.emojilibrary
+Version: 1.8.1
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 424
+Depends: firmware (>= 15.0)
+Filename: ./debs/emojiport/com.ps.emojilibrary_1.8.1_iphoneos-arm64e.deb
+Size: 36706
+MD5sum: 3ff8a36bea7d2e16e4698fee30497a85
+SHA1: 2899b1a3e0e69421498a194343dd14e96b42970c
+SHA256: b21926dd51a198fa3ab5707d0861aaf9f86958fe23df50ab25bf5fa8b130c558
+Section: Development
+Description: Master library for PoomSmart's emoji tweaks.
+Tag: role::developer
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/emojilibrary.html
+Name: EmojiLibrary
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojilibrary.json
+
 Package: com.ps.emojilocalization
 Version: 1.1.2
 Architecture: iphoneos-arm
@@ -3136,6 +3643,24 @@ Name: EmojiPort Resources — iOS 16 Assets
 
 Package: com.ps.emojiport10resources-assets16
 Version: 1.9.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 47348
+Depends: firmware (<< 17.0), firmware (>= 15.0)
+Conflicts: com.ps.emojiport10resources (<< 1.9.0)
+Replaces: com.ps.emojiport10resources (<< 1.9.0)
+Filename: ./debs/emojiport/com.ps.emojiport10resources-assets16_1.9.0_iphoneos-arm64e.deb
+Size: 16252426
+MD5sum: aae2af3de517b7996ab7d649d632d1f1
+SHA1: e1d45d1e40eefe039019935d81fa09b32cbdc6b3
+SHA256: 182236a6c022c91592523781207fdb874b4ff7dc02a2cdbf4c79a639f23e58dc
+Section: Tweaks
+Description: CFBurstTrie keyword index files for iOS 16 and earlier
+Author: PoomSmart
+Name: EmojiPort Resources — iOS 16 Assets
+
+Package: com.ps.emojiport10resources-assets16
+Version: 1.9.0
 Architecture: iphoneos-arm
 Maintainer: PoomSmart
 Installed-Size: 47348
@@ -3170,6 +3695,24 @@ Description: Marisa LOUDS trie keyword index files for iOS 17+
 Author: PoomSmart
 Name: EmojiPort Resources — iOS 17+ Assets
 
+Package: com.ps.emojiport10resources-assets17
+Version: 1.9.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 29708
+Depends: firmware (>= 17.0)
+Conflicts: com.ps.emojiport10resources (<< 1.9.0)
+Replaces: com.ps.emojiport10resources (<< 1.9.0)
+Filename: ./debs/emojiport/com.ps.emojiport10resources-assets17_1.9.0_iphoneos-arm64e.deb
+Size: 15981982
+MD5sum: e55c7c3c23d27e7c3fbbdb00f76868c8
+SHA1: c18a9f7cc108be277142547e4a6f453c7dc095f4
+SHA256: 1d790b43429d991d0c1e88dda5673fbf95ac87229947f17f503100a35d1c8ef4
+Section: Tweaks
+Description: Marisa LOUDS trie keyword index files for iOS 17+
+Author: PoomSmart
+Name: EmojiPort Resources — iOS 17+ Assets
+
 Package: com.ps.emojiport10resources-indexes
 Version: 1.10.0
 Architecture: iphoneos-arm
@@ -3183,6 +3726,24 @@ Size: 48036088
 MD5sum: c67b9d1aad9686b70595ee0860a14273
 SHA1: 68060b9b5510ee3744e8f11c648456c133ed4e7f
 SHA256: 103c3040b6a14aee97fd947f49bd1bbb1ea3daff3702525ef4ac909e24c81e9f
+Section: Tweaks
+Description: Search indexes and speech strings for iOS 12+
+Author: PoomSmart
+Name: EmojiPort Resources (iOS 12+ Indexes)
+
+Package: com.ps.emojiport10resources-indexes
+Version: 1.10.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 219972
+Depends: firmware (>= 15.0)
+Conflicts: com.ps.emojiport10resources (<< 1.10.0)
+Replaces: com.ps.emojiport10resources (<< 1.10.0)
+Filename: ./debs/emojiport/com.ps.emojiport10resources-indexes_1.10.0_iphoneos-arm64e.deb
+Size: 43153422
+MD5sum: 7d8a8887d7848a23561c71c7e64a7e87
+SHA1: 548a7f370571f944bc38af7cf774948cd08efe46
+SHA256: 07b199e337b3cc3210ac6173075960096d7df6a2f006783d2acede5baf608c67
 Section: Tweaks
 Description: Search indexes and speech strings for iOS 12+
 Author: PoomSmart
@@ -3743,6 +4304,25 @@ Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojiport_12.js
 
 Package: com.ps.emojiportpe
 Version: 1.8.3
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 336
+Depends: firmware (>= 15.0), firmware (<< 26.4), com.ps.emojiattributes (>= 1.10.0~b1), com.ps.emojilibrary (>= 1.8.0~b7), com.ps.emojiport10resources (>= 1.9.0)
+Recommends: com.ps.emojiresources (>= 1.3.0)
+Filename: ./debs/emojiport/com.ps.emojiportpe_1.8.3_iphoneos-arm64e.deb
+Size: 13310
+MD5sum: be58c7215fe8dd20ed416ef1de6fe833
+SHA1: 83e247bda137ae6f56a4de5fb33d1b007babcf8a
+SHA256: 7944dd44837e953f6ba3ef6d30e4c4ce07bab3f76bbf6b66622462581e72fd32
+Section: Tweaks
+Description: Latest emojis for iOS 12.0-26.3
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/emojiport_12.html
+Name: EmojiPort (iOS 12.0-26.3)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojiport_12.json
+
+Package: com.ps.emojiportpe
+Version: 1.8.3
 Architecture: iphoneos-arm64
 Maintainer: PoomSmart
 Installed-Size: 336
@@ -3893,6 +4473,22 @@ Name: EmojiResources
 
 Package: com.ps.emojiresources
 Version: 1.3.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 656
+Depends: firmware (>= 15.0), firmware (<< 18.1), mobilesubstrate
+Filename: ./debs/emojiport/com.ps.emojiresources_1.3.0_iphoneos-arm64e.deb
+Size: 59010
+MD5sum: 67dae6e1080daf9cb6f9aa39b7655db5
+SHA1: 5fb45447101b520c79e9cf1ba156c7c73ab8a35a
+SHA256: 09284b7a4bc83305910e942134a74237a588b8494a878477edd3ff718b5c962e
+Section: Tweaks
+Description: Latest emoji category icons.
+Author: PoomSmart
+Name: EmojiResources
+
+Package: com.ps.emojiresources
+Version: 1.3.0
 Architecture: iphoneos-arm
 Maintainer: PoomSmart
 Installed-Size: 624
@@ -3977,6 +4573,24 @@ Depiction: https://poomsmart.github.io/repo/depictions/expandedclassicscreen.htm
 Name: ExpandedClassicScreen
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/expandedclassicscreen.json
 
+Package: com.ps.expandedclassicscreen
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), gsc.ipad
+Filename: ./debs/springboard/com.ps.expandedclassicscreen_1.0.0_iphoneos-arm64e.deb
+Size: 2958
+MD5sum: ea193be35e9b0a5e7020a941bbdb9a69
+SHA1: f02b2bfbac8cc7643cded29319b5fa1907cbaea3
+SHA256: 7d62c557ad7f41b20073f311e6090845e6c8e94be6df98148a6f2e9c8718e108
+Section: Tweaks
+Description: Use 414x736 (iPhone 6s+) resolution for classic apps.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/expandedclassicscreen.html
+Name: ExpandedClassicScreen
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/expandedclassicscreen.json
+
 Package: com.ps.expandlesscamcontrols
 Version: 1.0.0
 Architecture: iphoneos-arm
@@ -3994,6 +4608,24 @@ Author: PoomSmart
 Depiction: https://poomsmart.github.io/repo/depictions/expandlesscamcontrols.html
 Name: ExpandlessCamControls
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/expandlesscamcontrols.json
+
+Package: com.ps.fbemojiefm
+Version: 15.0.0~d
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 0
+Depends: com.ps.efmfontdl, firmware (>= 15.0)
+Filename: ./debs/emojifont/com.ps.fbemojiefm_15.0.0~d_iphoneos-arm64e.deb
+Size: 770
+MD5sum: 8a3aecbc9f699a613e9cc304c484489f
+SHA1: 5ba4cbebe1d8a3712213e3f3754eb28f9fb2de67
+SHA256: f060c85aa0e5c88f23d0ff2b668dc3f303122f8cb644dfda7a4b3364ce794433
+Section: Fonts (EFM)
+Description: Unicode 15.0 Facebook Emoji (EFM)
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/fbemojiefm.html
+Name: Facebook Emoji Unicode 15.0 (EFM)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/fbemojiefm.json
 
 Package: com.ps.fbemojiefm
 Version: 15.0.0~d
@@ -4050,6 +4682,25 @@ Description: Toggle flashlight LEDs while taking panorama.
 Author: PoomSmart
 Name: Flashorama
 
+Package: com.ps.flashorama
+Version: 1.7.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: org.thebigboss.flashorama, com.spicat.flashorama
+Replaces: org.thebigboss.flashorama, com.spicat.flashorama
+Provides: org.thebigboss.flashorama, com.spicat.flashorama
+Filename: ./debs/camera/com.ps.flashorama_1.7.0_iphoneos-arm64e.deb
+Size: 6358
+MD5sum: 4668c08aa39405013d81c8976fa1192e
+SHA1: d5197ffa28543fb8a65dc4729a113d5645a4bac2
+SHA256: 2a211a2cf6afac45630c40a475fb423790be35bc6e9ad493fadf893bebba6ceb
+Section: Tweaks
+Description: Toggle flashlight LEDs while taking panorama.
+Author: PoomSmart
+Name: Flashorama
+
 Package: com.ps.flexibleflipswitch
 Version: 0.0.2-5
 Architecture: iphoneos-arm
@@ -4065,6 +4716,24 @@ Section: Addons (Flipswitch)
 Description: Flipswitch for FLEXible.
 Author: PoomSmart
 Name: FLEXible Flipswitch
+
+Package: com.ps.fluentuicolorefm
+Version: 15.1.1
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 0
+Depends: com.ps.efmfontdl, firmware (>= 15.0)
+Filename: ./debs/emojifont/com.ps.fluentuicolorefm_15.1.1_iphoneos-arm64e.deb
+Size: 792
+MD5sum: 2c964c0e6d13bbcf033ce2cb4afb243f
+SHA1: bc16c7f7d3d94c5a8257e8a32f3dc1b6a4f7d6ab
+SHA256: 3d0cf8c8cda07a2ec7d668f526277cba05bd34e7509e368214af8f45ddfe9c78
+Section: Fonts (EFM)
+Description: Unicode 15.1 FluentUI Color Emoji (Windows 11) (EFM)
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/fluentuiefm.html
+Name: FluentUI Color Unicode 15.1 (EFM)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/fluentuiefm.json
 
 Package: com.ps.fluentuicolorefm
 Version: 15.1.1
@@ -4100,6 +4769,24 @@ Description: Unicode 15.1 FluentUI Color Emoji (Windows 11) (EFM)
 Author: PoomSmart
 Depiction: https://poomsmart.github.io/repo/depictions/fluentuiefm.html
 Name: FluentUI Color Unicode 15.1 (EFM)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/fluentuiefm.json
+
+Package: com.ps.fluentuiflatefm
+Version: 15.1.1
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 0
+Depends: com.ps.efmfontdl, firmware (>= 15.0)
+Filename: ./debs/emojifont/com.ps.fluentuiflatefm_15.1.1_iphoneos-arm64e.deb
+Size: 792
+MD5sum: 12bc4e77ebebeaea5749e75c11048c49
+SHA1: 1e1e9045bb8815da1135682119421551ebd1ab37
+SHA256: 0def3f5386beac479818170f778369051897db2e4c5dcb0bbe378e4b7b8e33ec
+Section: Fonts (EFM)
+Description: Unicode 15.1 FluentUI Flat Emoji (Windows 11) (EFM)
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/fluentuiefm.html
+Name: FluentUI Flat Unicode 15.1 (EFM)
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/fluentuiefm.json
 
 Package: com.ps.fluentuiflatefm
@@ -4186,6 +4873,22 @@ Description: Restores -[SpringBoard _accessibilityFrontMostApplication] on iOS 2
 Author: PoomSmart
 Name: FrontMostApp
 
+Package: com.ps.frontmostapp
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 27.0)
+Filename: ./debs/springboard/com.ps.frontmostapp_1.0.0_iphoneos-arm64e.deb
+Size: 3306
+MD5sum: 7f9fdf00ba2603d1521320649ef16148
+SHA1: c4c4e3e98110274faa9c291f7e9e4e5cbd5a0053
+SHA256: 90d8f21f7ea3ad8cff6e8c085fc9eb2b2ea7939ebfdc3f740ed01e81c79d4c5d
+Section: Tweaks
+Description: Restores -[SpringBoard _accessibilityFrontMostApplication] on iOS 27 and later.
+Author: PoomSmart
+Name: FrontMostApp
+
 Package: com.ps.gboardall
 Version: 1.0.2
 Architecture: iphoneos-arm64
@@ -4229,6 +4932,22 @@ Size: 3440
 MD5sum: 1841c2c43040e5b1b68e8117f5416ba6
 SHA1: c7b015a195dee84ab40b22104c3e79bd617de9cf
 SHA256: 8c87366c1b3d7034c6550671a0d4a8c34c840662299dc5334233c6145e4470cd
+Section: Tweaks
+Description: Allow unsupported emojis to show on Gboard keyboard.
+Author: PoomSmart
+Name: GboardAll
+
+Package: com.ps.gboardall
+Version: 1.0.3
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 136
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: ./debs/keyboard/com.ps.gboardall_1.0.3_iphoneos-arm64e.deb
+Size: 3438
+MD5sum: afee02e86ea0bac55264d06aef107442
+SHA1: 7ae104404a0cf0817518525dc91df62d1bdbf23e
+SHA256: e7ab0b3554e9cebe7412adaf43c161d403f5b8bf90e6ed8b91b82ee3601e6af8
 Section: Tweaks
 Description: Allow unsupported emojis to show on Gboard keyboard.
 Author: PoomSmart
@@ -4358,6 +5077,24 @@ Depiction: https://poomsmart.github.io/repo/depictions/githublegacyfix.html
 Name: GitHub Legacy Fix
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/githublegacyfix.json
 
+Package: com.ps.githublegacyfix
+Version: 1.0.2
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 72
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 16.0)
+Filename: ./debs/app/github/com.ps.githublegacyfix_1.0.2_iphoneos-arm64e.deb
+Size: 8126
+MD5sum: 9d8b41130279c5c4dc2fce911abccc15
+SHA1: cebc489efa12641d4e8b63f6d249e5366180f063
+SHA256: a3e8f1fd33765906be03c7c57d5e5b43affa761648deafc9793b950ae4ddca1f
+Section: Tweaks
+Description: Fixes up GraphQL fields to make old GitHub iOS app work again.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/githublegacyfix.html
+Name: GitHub Legacy Fix
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/githublegacyfix.json
+
 Package: com.ps.githubweblegacycompat
 Version: 2.3.26
 Architecture: iphoneos-arm
@@ -4432,6 +5169,24 @@ Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/githubweblegacy
 
 Package: com.ps.githubweblegacycompat
 Version: 2.5.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 516
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 16.4), com.ps.polyfills (>= 2.34.0)
+Filename: ./debs/app/github/com.ps.githubweblegacycompat_2.5.0_iphoneos-arm64e.deb
+Size: 45720
+MD5sum: 388a1e71b66945da2b58f784b4acf36f
+SHA1: 33c1c533aeded1fc6eee0c1a235bfc5edaade52a
+SHA256: 6c40a14ae72c842073d0692b1a65f27870ff9135360e733f4be335bda04f9b98
+Section: Tweaks
+Description: Makes GitHub website more accessible on iOS < 16.4
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/githubweblegacycompat.html
+Name: GitHubWebLegacyCompat
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/githubweblegacycompat.json
+
+Package: com.ps.githubweblegacycompat
+Version: 2.5.0
 Architecture: iphoneos-arm
 Maintainer: PoomSmart
 Installed-Size: 548
@@ -4484,6 +5239,24 @@ Section: Addons (Flipswitch)
 Description: Flipswitch toggle for grayscale mode.
 Author: PoomSmart
 Name: Grayscale Flipswitch
+
+Package: com.ps.hdavatar
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 152
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/chat/com.ps.hdavatar_1.0.0_iphoneos-arm64e.deb
+Size: 3298
+MD5sum: b82fdcd37f20fe7843a9200606b865c7
+SHA1: 9dbd61f3f25cfa3a4daff7c86ae9fb592e331f85
+SHA256: acd793f205cd094b3b1e2d7d040c8fa781e7d1a38ace1105dd2b4e6a0692614c
+Section: Tweaks
+Description: Double the size of Animoji/Memoji stickers.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/hdavatar.html
+Name: HD Avatar
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/hdavatar.json
 
 Package: com.ps.hdavatar
 Version: 1.0.0
@@ -4585,6 +5358,22 @@ Description: Best UIKit graphics for older devices.
 Author: PoomSmart
 Name: HighGraphics
 
+Package: com.ps.highgraphics
+Version: 1.1.1
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/system/com.ps.highgraphics_1.1.1_iphoneos-arm64e.deb
+Size: 3940
+MD5sum: ed5aafe9e5c9e54ddbb29d053735d0d9
+SHA1: 752306c0c9e7838553f62f7405628235e77322f6
+SHA256: 513e919d1a06350d0a8440d04e0ac93e5e352be0997fdc7f4503708baeae2935
+Section: Tweaks
+Description: Best UIKit graphics for older devices.
+Author: PoomSmart
+Name: HighGraphics
+
 Package: com.ps.igclassiclayout
 Version: 1.0.2
 Architecture: iphoneos-arm
@@ -4620,6 +5409,25 @@ Author: PoomSmart
 Depiction: https://poomsmart.github.io/repo/depictions/igetmorechoices.html
 Name: IGetMoreChoices
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/igetmorechoices.json
+
+Package: com.ps.igotallemojis
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 136
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), com.ps.emojilibrary
+Conflicts: com.spicat.igotallemojis
+Replaces: com.spicat.igotallemojis
+Provides: com.spicat.igotallemojis
+Filename: ./debs/facebook/com.ps.igotallemojis_1.0.1_iphoneos-arm64e.deb
+Size: 4374
+MD5sum: fa97b37779d2c83bc1d791678d2a9716
+SHA1: 73f882b912ba4320637961fd2032bb9b043914d5
+SHA256: 28e5de4e51917d0550926c9afc3222e024797a94898dbf5fed9930bc634468fa
+Section: Tweaks
+Description: Ensure you have latest emojis on Facebook and Instagram.
+Author: PoomSmart
+Name: IGotAllEmojis
 
 Package: com.ps.igotallemojis
 Version: 1.0.1
@@ -4677,6 +5485,22 @@ Name: IGotNoSecret
 
 Package: com.ps.igotnosecret
 Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 88
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/facebook/com.ps.igotnosecret_1.0.0_iphoneos-arm64e.deb
+Size: 2396
+MD5sum: e925caf07df03746ccdc068051cb2d86
+SHA1: 4bdb7532ae336b1ef69d0bde21585a8966a8e150
+SHA256: 862f965d6d55e46eb357c6a19d36c13b6a73ee5a097c637b279b1556b63f1169
+Section: Tweaks
+Description: Unblur the Instagram stories that need messaging first to reveal.
+Author: PoomSmart
+Name: IGotNoSecret
+
+Package: com.ps.igotnosecret
+Version: 1.0.0
 Architecture: iphoneos-arm
 Maintainer: PoomSmart
 Installed-Size: 88
@@ -4727,6 +5551,80 @@ Depiction: https://poomsmart.github.io/repo/depictions/injectionfoundation.html
 Name: Injection Foundation
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/injectionfoundation.json
 
+Package: com.ps.injectionfoundation
+Version: 1.0.2
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 136
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 7.0)
+Filename: ./debs/system/com.ps.injectionfoundation_1.0.2_iphoneos-arm.deb
+Size: 7672
+MD5sum: bfa1048fb2a0f5e2f79fe31abd373c02
+SHA1: bc52c5f5030fa839592735e7780cd5875c5d66de
+SHA256: b9435cf027cde58b6509328604dc04e8cb008bd8e40ad3181767555fea2de2c9
+Section: Tweaks
+Description: Injects UIKit tweaks into Foundation apps.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/injectionfoundation.html
+Name: Injection Foundation
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/injectionfoundation.json
+
+Package: com.ps.injectionfoundation
+Version: 1.0.2
+Architecture: iphoneos-arm64
+Maintainer: PoomSmart
+Installed-Size: 56
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 7.0)
+Filename: ./debs/system/com.ps.injectionfoundation_1.0.2_iphoneos-arm64.deb
+Size: 4952
+MD5sum: 161adfda0a7b81af6bd229b76374e603
+SHA1: f0f147b047e1afd06fc692e67c9840caa8dad3c9
+SHA256: 95b12e702ed84527813403add3b7f24a623e814c5d414785bfe6a55328ec2ab5
+Section: Tweaks
+Description: Injects UIKit tweaks into Foundation apps.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/injectionfoundation.html
+Name: Injection Foundation
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/injectionfoundation.json
+
+Package: com.ps.injectionfoundation
+Version: 1.0.2
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 56
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/system/com.ps.injectionfoundation_1.0.2_iphoneos-arm64e.deb
+Size: 4888
+MD5sum: a2089ac8a0549663f901dad4ccb15ff5
+SHA1: 2d36d1810f3d957173ff266e656e98177ea78df8
+SHA256: 253f8a34639dd8e79c31c30d45482cd6bc1f6e9249c0f544735560e7408b593a
+Section: Tweaks
+Description: Injects UIKit tweaks into Foundation apps.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/injectionfoundation.html
+Name: Injection Foundation
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/injectionfoundation.json
+
+Package: com.ps.internalphotos
+Version: 1.3.0
+Architecture: iphoneos-arm64e
+Installed-Size: 172
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: org.thebigboss.internalphotos
+Replaces: org.thebigboss.internalphotos
+Provides: org.thebigboss.internalphotos
+Filename: ./debs/camera/com.ps.internalphotos_1.3.0_iphoneos-arm64e.deb
+Size: 9110
+MD5sum: 8370524d87e79fd04feb1dca2908c92f
+SHA1: e527f4ac422d92ed0fe096462ff57c0afa6cdb69
+SHA256: 4e9d75d54235a6a8cf7471d3cff2b84000b18947c5b644ce6bc455346057287d
+Section: Tweaks
+Description: Enables hidden Photos internal settings.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/internalphotos.html
+Name: InternalPhotos
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/internalphotos.json
+
 Package: com.ps.internalphotos
 Version: 1.3.0
 Architecture: iphoneos-arm
@@ -4766,6 +5664,24 @@ Author: PoomSmart
 Depiction: https://poomsmart.github.io/repo/depictions/internalphotos.html
 Name: InternalPhotos
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/internalphotos.json
+
+Package: com.ps.joypixelsdecalefm
+Version: 16.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 0
+Depends: com.ps.efmfontdl, firmware (>= 15.0)
+Filename: ./debs/emojifont/com.ps.joypixelsdecalefm_16.0.0_iphoneos-arm64e.deb
+Size: 792
+MD5sum: be8c75b197e687e94ea98d15c14f3982
+SHA1: 2f3da24c0415107d19f291e2d0372baa4371f653
+SHA256: 8307167bb9b10cf9cd9751b1355f6ce1df8bc4887ce79802d58129b20fd0e042
+Section: Fonts (EFM)
+Description: Unicode 16.0 JoyPixels 10 Emoji (with Decal) (EFM)
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/joypixelsdecalefm.html
+Name: JoyPixels Decal Unicode 16.0 (EFM)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/joypixelsdecalefm.json
 
 Package: com.ps.joypixelsdecalefm
 Version: 16.0.0
@@ -4817,6 +5733,27 @@ Size: 778
 MD5sum: d323b3a8e649b59191d5c9c1212c5974
 SHA1: 2c60011cc3c760020094d3f6479939d79fce3498
 SHA256: 0aa7c044175b1139b64aa4cd114c423a9bf44a98e672405c6c573b11ceeff164
+Section: Fonts (EFM)
+Description: Unicode 16.0 JoyPixels 10 Emoji (EFM)
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/joypixelsefm.html
+Name: JoyPixels Unicode 16.0 (EFM)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/joypixelsefm.json
+
+Package: com.ps.joypixelsefm
+Version: 16.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 0
+Depends: com.ps.efmfontdl, firmware (>= 15.0)
+Conflicts: com.ps-vxbakerxv.joypixelsefm
+Replaces: com.ps-vxbakerxv.joypixelsefm
+Provides: com.ps-vxbakerxv.joypixelsefm
+Filename: ./debs/emojifont/com.ps.joypixelsefm_16.0.0_iphoneos-arm64e.deb
+Size: 812
+MD5sum: 0accb833a39b91e5f857047e2ad77828
+SHA1: 83e6088ecd5c5a94bd1a63643cb21fa3d0aff6dd
+SHA256: fff725eb620f9013eae1322ae849b794e8ab9d2fdb95763e6d5d78bf97ad55e1
 Section: Fonts (EFM)
 Description: Unicode 16.0 JoyPixels 10 Emoji (EFM)
 Author: PoomSmart
@@ -4920,6 +5857,24 @@ Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/latesttranslate
 
 Package: com.ps.latesttranslate
 Version: 6.0.1
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 46592
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 17.0)
+Filename: ./debs/backport/com.ps.latesttranslate_6.0.1_iphoneos-arm64e.deb
+Size: 207722
+MD5sum: 747fe4cc6b339ea62d958b884f645a34
+SHA1: 6986a2c70c154b8682a31d78efe92cde0e9f1159
+SHA256: 2fb787b71d84cac649bb5d28dcbafa621b3ceac617967a82bb58452c5cdbd5ed
+Section: Tweaks
+Description: Make Apple's Translate app support all languages to date.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/latesttranslate.html
+Name: LatestTranslate
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/latesttranslate.json
+
+Package: com.ps.latesttranslate
+Version: 6.0.1
 Architecture: iphoneos-arm
 Maintainer: PoomSmart
 Installed-Size: 46592
@@ -5008,6 +5963,79 @@ Depiction: https://poomsmart.github.io/repo/depictions/letmeblock.html
 Name: LetMeBlock
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/letmeblock.json
 
+Package: com.ps.letmeblock
+Version: 1.3.2
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 204
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 9.0), com.opa334.libsandy
+Filename: ./debs/network/com.ps.letmeblock_1.3.2_iphoneos-arm.deb
+Size: 8938
+MD5sum: b39572fcfd0f38109b14a9807c69bd4d
+SHA1: eef72e7db15e56cf297950a36d95dc494b21663b
+SHA256: c3459b816988ead654452e6f4e4a11321aa1e6c2d960e6f05b67214b2f03718f
+Section: Tweaks
+Description: Makes mDNSResponder care more about /etc/hosts.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/letmeblock.html
+Name: LetMeBlock
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/letmeblock.json
+
+Package: com.ps.letmeblock
+Version: 1.3.2
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 140
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), com.opa334.libsandy
+Filename: ./debs/network/com.ps.letmeblock_1.3.2_iphoneos-arm64e.deb
+Size: 6186
+MD5sum: 0e4bf716169087ecd8aec81bcd58e1a3
+SHA1: 2ae39f2fb8ce7b8c99b976105a5f057b35c0062b
+SHA256: 3f7b33abaa6b2656f87ed5c7897d7c21094f28eae5be23525018a7530425f451
+Section: Tweaks
+Description: Makes mDNSResponder care more about /etc/hosts.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/letmeblock.html
+Name: LetMeBlock
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/letmeblock.json
+
+Package: com.ps.letmeblock
+Version: 1.3.2
+Architecture: iphoneos-arm64
+Maintainer: PoomSmart
+Installed-Size: 140
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 9.0), com.opa334.libsandy
+Filename: ./debs/network/com.ps.letmeblock_1.3.2_iphoneos-arm64.deb
+Size: 6256
+MD5sum: 4dfc5fcb18aa19e689c6464a662286c0
+SHA1: c94d0e52209535a69306c96e33a8fd4d93fdde7b
+SHA256: 4fd23dcb722dd0bab4c86dcb6595510c59a15da404916d1245a957a0b3caf6fb
+Section: Tweaks
+Description: Makes mDNSResponder care more about /etc/hosts.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/letmeblock.html
+Name: LetMeBlock
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/letmeblock.json
+
+Package: com.ps.letmeswitch
+Version: 1.2.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: org.thebigboss.letmeswitch
+Replaces: org.thebigboss.letmeswitch
+Provides: org.thebigboss.letmeswitch
+Filename: ./debs/keyboard/com.ps.letmeswitch_1.2.0_iphoneos-arm64e.deb
+Size: 6764
+MD5sum: 04fe27ace713a521edd3a49a363d443d
+SHA1: fde7da4a57cedcf6d5283d9d62ba4cc5b6873a0b
+SHA256: bd43622d301a29b0a19f27d9ab9ea9e27f0b472cc641ac525546231495def5a0
+Section: Tweaks
+Description: Keyboard choosing from 3rd-party keyboard.
+Author: PoomSmart
+Name: LetMeSwitch
+
 Package: com.ps.letmeswitch
 Version: 1.2.0
 Architecture: iphoneos-arm64
@@ -5073,6 +6101,22 @@ Size: 3142
 MD5sum: 177d051f00d10aa6a846f79996703ca3
 SHA1: ed7e4b13981d317fa7a76612c2a63314b6c81294
 SHA256: b16ba62191ff10a79456b45c1e87c623176f3e2a07abf8521ade4914a2121a16
+Section: Tweaks
+Description: Safari Quick Search results without truncation.
+Author: PoomSmart
+Name: LineBreakLiberator
+
+Package: com.ps.linebreakliberator
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/system/com.ps.linebreakliberator_1.0.1_iphoneos-arm64e.deb
+Size: 3148
+MD5sum: 21e755d557f047625eb1516d6398b63c
+SHA1: 457091542afab3a3055abeb8b00e2f6ed519cb81
+SHA256: 28f59bf1569a6c048f508f091663720e40c440e0523bef056978939a13a4d225
 Section: Tweaks
 Description: Safari Quick Search results without truncation.
 Author: PoomSmart
@@ -5157,6 +6201,22 @@ Size: 3610
 MD5sum: abe67d975d5b94d27ed02aa604e6c48c
 SHA1: 4eccb1ec30d5df8e3cc8c952b262625f8c15cd5e
 SHA256: b35a5c95c57d17a94f00f5b684b6552d64e1d4ee3ab19250d3c02d1e35eb8863
+Section: Tweaks
+Description: Fix drag-and-drop emoji sticker feature for A10/A10X devices.
+Author: PoomSmart
+Name: NoANEEmojiSticker
+
+Package: com.ps.noaneemojisticker
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 104
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 17.0), cy+model.ipad (= 7.1) | cy+model.ipad (= 7.2) | cy+model.ipad (= 7.3) | cy+model.ipad (= 7.4) | cy+model.ipad (= 7.5) | cy+model.ipad (= 7.6) | cy+model.ipad (= 7.11) | cy+model.ipad (= 7.12)
+Filename: ./debs/keyboard/com.ps.noaneemojisticker_1.0.0_iphoneos-arm64e.deb
+Size: 3588
+MD5sum: 0451f689fb6356da9ee7b4ae10093849
+SHA1: aefa7efee64aaf88238dfbf1755b6198bbc5aa44
+SHA256: 33b1a2fe6b3553318e86e414e65fbb4fbcb92bc7271f4b7d93c73e06fbccea9a
 Section: Tweaks
 Description: Fix drag-and-drop emoji sticker feature for A10/A10X devices.
 Author: PoomSmart
@@ -5270,6 +6330,42 @@ Depiction: https://poomsmart.github.io/repo/depictions/noswiftatruntime.html
 Name: NoSwiftAtRuntime
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/noswiftatruntime.json
 
+Package: com.ps.noswiftatruntime
+Version: 1.0.2
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 172
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 17.0), com.opa334.altlist (>= 1.0.4)
+Filename: ./debs/system/com.ps.noswiftatruntime_1.0.2_iphoneos-arm64e.deb
+Size: 4292
+MD5sum: 88de2049943e1e4caa6890222beda417
+SHA1: 72e95af57d56d57c16d9bd77ed844cd1832ce3ee
+SHA256: 63abd5ac2619b9b5abc773d0184160ee5350671d64b1a8b4ea5a46647dbcb5c9
+Section: Tweaks
+Description: Avoids crashing when inspecting runtime on apps with incompatible Swift classes on iOS <= 16.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/noswiftatruntime.html
+Name: NoSwiftAtRuntime
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/noswiftatruntime.json
+
+Package: com.ps.notoemoji3defm
+Version: 17.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 0
+Depends: com.ps.efmfontdl, firmware (>= 15.0)
+Filename: ./debs/emojifont/com.ps.notoemoji3defm_17.0.0_iphoneos-arm64e.deb
+Size: 794
+MD5sum: 6d42c3d50bd496ffe79f696413a068c1
+SHA1: 50a7883a8d291f2077ddc59a6012c90d1acf49c1
+SHA256: a26eca366b1c402cb5a98f87a07f684ea1d6c8a7c226d477594204c564089cce
+Section: Fonts (EFM)
+Description: Unicode 17.0 Google Noto Color Emoji 3D (EFM)
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/notoemoji3defm.html
+Name: Noto Color Emoji 3D Unicode 17.0 (EFM)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/notoemoji3defm.json
+
 Package: com.ps.notoemoji3defm
 Version: 17.0.0
 Architecture: iphoneos-arm64
@@ -5305,6 +6401,24 @@ Author: PoomSmart
 Depiction: https://poomsmart.github.io/repo/depictions/notoemoji3defm.html
 Name: Noto Color Emoji 3D Unicode 17.0 (EFM)
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/notoemoji3defm.json
+
+Package: com.ps.notoemojicursedefm
+Version: 15.1.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 0
+Depends: com.ps.efmfontdl, firmware (>= 15.0)
+Filename: ./debs/emojifont/com.ps.notoemojicursedefm_15.1.0_iphoneos-arm64e.deb
+Size: 798
+MD5sum: 1ef2991f42d51f9b8680dbce159d798a
+SHA1: 7b221b7dcdb8c47be94b48268ee961f921e9265b
+SHA256: ef4330ac118e00cc030837a2e250d617894a4b30f3657557da7c49b75c386166
+Section: Fonts (EFM)
+Description: Unicode 15.1 Google Noto Color Emoji Cursed (EFM)
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/notoemojicursedefm.html
+Name: Noto Color Emoji Cursed Unicode 15.1 (EFM)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/notoemojicursedefm.json
 
 Package: com.ps.notoemojicursedefm
 Version: 15.1.0
@@ -5353,6 +6467,24 @@ Size: 748
 MD5sum: a147af5ea57884ea3879e551d59e535e
 SHA1: 9707b6fe99a8489fb68f5c8396cf0b8cd1b997d0
 SHA256: 92aafb147e242b2fc6433b5acdf9938df66a9789d79d8f4b8cac69a4b809802f
+Section: Fonts (EFM)
+Description: Unicode 17.0 Google Noto Color Emoji (EFM)
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/notoemojiefm.html
+Name: Noto Color Emoji Unicode 17.0 (EFM)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/notoemojiefm.json
+
+Package: com.ps.notoemojiefm
+Version: 17.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 0
+Depends: com.ps.efmfontdl, firmware (>= 15.0)
+Filename: ./debs/emojifont/com.ps.notoemojiefm_17.0.0_iphoneos-arm64e.deb
+Size: 784
+MD5sum: f3c525290655ebe9949e6924412eaaa8
+SHA1: dbbd65d36f0b82b566c30b35aeb22060198fb3fa
+SHA256: 2eb6815e3572126715d7168f0ac0d34dd559e47ed1d3f9110393e91f7da7fd94
 Section: Fonts (EFM)
 Description: Unicode 17.0 Google Noto Color Emoji (EFM)
 Author: PoomSmart
@@ -5416,6 +6548,24 @@ Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/noytmpremium.js
 
 Package: com.ps.noytmpremium
 Version: 1.0.2
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 56
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/youtube/com.ps.noytmpremium_1.0.2_iphoneos-arm64e.deb
+Size: 3352
+MD5sum: ccf5c5c73e7aca5ff4fc57ce70e725c3
+SHA1: 218e8a1d87fd5ef796f196b14a09fc9c61e34f47
+SHA256: d8324d0fe8e85e066ef28f8948e750fd7346725defa721a8818a479d14fe104d
+Section: Tweaks
+Description: Removes YouTube Music Premium upsell elements.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/noytmpremium.html
+Name: NoYTMPremium
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/noytmpremium.json
+
+Package: com.ps.noytmpremium
+Version: 1.0.2
 Architecture: iphoneos-arm
 Maintainer: PoomSmart
 Installed-Size: 56
@@ -5468,6 +6618,24 @@ Depiction: https://poomsmart.github.io/repo/depictions/noytpremium.html
 Name: NoYTPremium
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/noytpremium.json
 
+Package: com.ps.noytpremium
+Version: 1.0.7
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 72
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/youtube/com.ps.noytpremium_1.0.7_iphoneos-arm64e.deb
+Size: 2860
+MD5sum: c23b708fd37e83426ccd39cc5838830c
+SHA1: 63d0cad3cfd55fd9cf310f894d1894d9532d608d
+SHA256: 20b68d8d62b3e2d9695f0bb15147fafde872ed77f79eefe89430db4035b4b9bd
+Section: Tweaks
+Description: Removes YouTube Premium upsells.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/noytpremium.html
+Name: NoYTPremium
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/noytpremium.json
+
 Package: com.ps.oneuiefm
 Version: 17.0.0
 Architecture: iphoneos-arm64
@@ -5504,6 +6672,24 @@ Depiction: https://poomsmart.github.io/repo/depictions/oneuiefm.html
 Name: Samsung One UI 9.0 Unicode 17.0 (EFM)
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/oneuiefm.json
 
+Package: com.ps.oneuiefm
+Version: 17.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 0
+Depends: com.ps.efmfontdl, firmware (>= 15.0)
+Filename: ./debs/emojifont/com.ps.oneuiefm_17.0.0_iphoneos-arm64e.deb
+Size: 782
+MD5sum: 1647d1e5539178fc2027011050460661
+SHA1: 3203a22741d3fb4d4e992c5380daa6fa5512fd30
+SHA256: 3a9d661c5bcb287f62267cd4efdc1f8bffcd30187808c084052cd0e325227967
+Section: Fonts (EFM)
+Description: Samsung One UI 9.0 Emoji (Unicode 17.0) (EFM)
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/oneuiefm.html
+Name: Samsung One UI 9.0 Unicode 17.0 (EFM)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/oneuiefm.json
+
 Package: com.ps.openmojiefm
 Version: 17.0.0
 Architecture: iphoneos-arm64
@@ -5533,6 +6719,24 @@ Size: 736
 MD5sum: 5ce5833c26021b5ac8fc5bc6ce994ab8
 SHA1: 652c1c0960ed794d6e5b4c9a246d210be2c5fb93
 SHA256: 612cd12c8b5d1fe3914597de9ff506d925d438324bab5420eaef7d05c942be47
+Section: Fonts (EFM)
+Description: Unicode 17.0 OpenMoji Emoji (EFM)
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/openmojiefm.html
+Name: OpenMoji Unicode 17.0 (EFM)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/openmojiefm.json
+
+Package: com.ps.openmojiefm
+Version: 17.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 0
+Depends: com.ps.efmfontdl, firmware (>= 15.0)
+Filename: ./debs/emojifont/com.ps.openmojiefm_17.0.0_iphoneos-arm64e.deb
+Size: 770
+MD5sum: 79706805b9cad3e8f0fed9442f44263a
+SHA1: 36bcf09decb9f0924cf86708e59e5eeab50e828a
+SHA256: 2f612f63047d436c52140b8fb8a0e895a396c39156e9b76e87b78c9ed202c15c
 Section: Fonts (EFM)
 Description: Unicode 17.0 OpenMoji Emoji (EFM)
 Author: PoomSmart
@@ -5624,6 +6828,27 @@ Depiction: https://poomsmart.github.io/repo/depictions/padgrid.html
 Name: PadGrid
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/padgrid.json
 
+Package: com.ps.padgrid
+Version: 1.2.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 192
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader, com.ichitaso.iconorder | me.nepeta.iconstate | com.eswick.iconlayoutmanager
+Conflicts: com.ps.pad56
+Replaces: com.ps.pad56
+Provides: com.ps.pad56
+Filename: ./debs/springboard/com.ps.padgrid_1.2.0_iphoneos-arm64e.deb
+Size: 8286
+MD5sum: b82a9ad228dad79fd7ae5724b65bb04d
+SHA1: 1bdb7b17fe650da785e5a3a1ee00649aac8751a0
+SHA256: 81554f6e165a00ed3d6f54042ae3b107af86eb43da76d53a06eea96e1cb5bee0
+Section: Tweaks
+Description: Increase home screen icon grid size for iPad.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/padgrid.html
+Name: PadGrid
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/padgrid.json
+
 Package: com.ps.pearltracking
 Version: 0.0.1
 Architecture: iphoneos-arm
@@ -5696,6 +6921,24 @@ Depiction: https://poomsmart.github.io/repo/depictions/pearltracking.html
 Name: PearlTracking
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/pearltracking.json
 
+Package: com.ps.pearltracking
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 364
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 26.0), com.opa334.ccsupport
+Filename: ./debs/system/com.ps.pearltracking_1.0.0_iphoneos-arm64e.deb
+Size: 25410
+MD5sum: 1d59abaa0d85796665c1d9a9e215d3b0
+SHA1: 6b4d4262091a87f24720d9d86e7c22ac65847e59
+SHA256: 45f8b216ca1a32b989bd17d9ecdac0343da0e43167549d7e917030e653877bfd
+Section: Tweaks
+Description: Moves the mouse cursor with your face.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/pearltracking.html
+Name: PearlTracking
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/pearltracking.json
+
 Package: com.ps.pencilpro
 Version: 1.0.0
 Architecture: iphoneos-arm64
@@ -5743,6 +6986,24 @@ Size: 7388
 MD5sum: a1bb49239be0281761e5ff69029329bf
 SHA1: a88b88f5eb0397cd1d9586314b4bc06b349843e5
 SHA256: 244c6e048a87155977e95d258672507ce64a803dde9fdfb85d484539b1853211
+Section: Tweaks
+Description: Apple Pencil can do better.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/pencilpro.html
+Name: Pencil Pro
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/pencilpro.json
+
+Package: com.ps.pencilpro
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 168
+Depends: firmware (>= 15.0), gsc.ipad, mobilesubstrate
+Filename: ./debs/system/com.ps.pencilpro_1.0.1_iphoneos-arm64e.deb
+Size: 5250
+MD5sum: 43b8e05ce26ca429f64d60abe774eafa
+SHA1: 123339417d5ad16384d052719619345b7fa2d9ca
+SHA256: c3bf1274d58deb4b58cae717cdec82846537fc38c3a98a7db0525995ac32f73c
 Section: Tweaks
 Description: Apple Pencil can do better.
 Author: PoomSmart
@@ -7426,6 +8687,24 @@ Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/polyfills.json
 
 Package: com.ps.polyfills
 Version: 2.37.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 1996
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader, com.ps.polyfillsregexp (>= 1.3.1), com.ps.customsecheaders | firmware (>= 16.4)
+Filename: ./debs/app/polyfills/com.ps.polyfills_2.37.0_iphoneos-arm64e.deb
+Size: 316286
+MD5sum: f9f0e7fc894aabc2f327aecdfa8ec52f
+SHA1: b467b896d374ade33d027427b3d2ef50537ebcbf
+SHA256: be1038cf2d29ecc71149c5cff766f52b54054e8cedb297cb632e16132d81354a
+Section: Tweaks
+Description: Injects JavaScript Polyfills to iOS web views.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/polyfills.html
+Name: Polyfills
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/polyfills.json
+
+Package: com.ps.polyfills
+Version: 2.37.0
 Architecture: iphoneos-arm
 Maintainer: PoomSmart
 Installed-Size: 2172
@@ -7459,6 +8738,22 @@ Author: PoomSmart
 Depiction: https://poomsmart.github.io/repo/depictions/polyfills.html
 Name: Polyfills
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/polyfills.json
+
+Package: com.ps.polyfillscc
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 184
+Depends: firmware (>= 15.0), com.opa334.ccsupport, com.ps.polyfills (>= 1.11.0)
+Filename: ./debs/app/polyfills/com.ps.polyfillscc_1.0.0_iphoneos-arm64e.deb
+Size: 15956
+MD5sum: 139bd37ad4025fffa59be5fe3078cb2b
+SHA1: 1d8628ed000dec8b394c7f38bc4df6a589867a63
+SHA256: 0d6693b9f9a76b534f08c0ffcd9844d959ec64f03c7a7bc9c435192c06abd2b3
+Section: Tweaks
+Description: Control Center toggle for Polyfills tweak.
+Author: PoomSmart
+Name: Polyfills CC Toggle
 
 Package: com.ps.polyfillscc
 Version: 1.0.0
@@ -7606,6 +8901,22 @@ Name: Debug (Polyfills)
 
 Package: com.ps.polyfillsdebug
 Version: 1.2.1
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 28
+Depends: com.ps.polyfills (>= 2.12.0), firmware (>= 15.0)
+Filename: ./debs/app/polyfills/extensions/com.ps.polyfillsdebug_1.2.1_iphoneos-arm64e.deb
+Size: 5944
+MD5sum: 766b273d91797c5ac0d4f6369c02fc0a
+SHA1: a1fa488c2cdf001572a660cba702e5cc3f911df8
+SHA256: 2f2f2ec68caf75a9bb57997ed20ee751ad9cbaf478e42c8730f6fd2888240180
+Section: Tweaks
+Description: Prints browser console logs directly to the web page.
+Author: PoomSmart
+Name: Debug (Polyfills)
+
+Package: com.ps.polyfillsdebug
+Version: 1.2.1
 Architecture: iphoneos-arm
 Maintainer: PoomSmart
 Installed-Size: 28
@@ -7693,6 +9004,27 @@ Size: 4114
 MD5sum: 13460425bac5ea3571cd999afc267b0d
 SHA1: b040a7fc6fccfcb98be73b730e60329fffd5cc6b
 SHA256: f290fe72d9bf724f2474c62b6ee5dcb979ef8525884a70efda11ebfee7797a89
+Section: Tweaks
+Description: Polyfills for RegExp lookbehind assertions (iOS < 16.4) and indices (iOS < 15.0) in JavaScript.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/polyfillsregexp.html
+Name: RegExp Lookbehind/Indices (Polyfills)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/polyfillsregexp.json
+
+Package: com.ps.polyfillsregexp
+Version: 1.3.2
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 16
+Depends: firmware (>= 15.0)
+Conflicts: com.ps.polyfillsregexplookbehind
+Replaces: com.ps.polyfillsregexplookbehind
+Provides: com.ps.polyfillsregexplookbehind
+Filename: ./debs/app/polyfills/extensions/com.ps.polyfillsregexp_1.3.2_iphoneos-arm64e.deb
+Size: 4178
+MD5sum: e6a7f7b1d16dca29201826c92c0b3b88
+SHA1: eac0f26eaf831345ee83b27ea23d27f66cc091bb
+SHA256: 6eb284d84f5a00ade3f7b1d6a948ff61b0d10876fb16b75a886d1022b95bcd63
 Section: Tweaks
 Description: Polyfills for RegExp lookbehind assertions (iOS < 16.4) and indices (iOS < 15.0) in JavaScript.
 Author: PoomSmart
@@ -7921,6 +9253,24 @@ Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/quadhighcurrent
 
 Package: com.ps.quadhighcurrent
 Version: 1.1.4
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 136
+Depends: mobilesubstrate, firmware (>= 15.0), gsc.camera-flash
+Filename: ./debs/camera/com.ps.quadhighcurrent_1.1.4_iphoneos-arm64e.deb
+Size: 3872
+MD5sum: 0b54a3a54cf384e720b6bfcdfe86a998
+SHA1: aeb8f15d67ceaf99cac3acf62e2c30e3e2eaf9e2
+SHA256: d53de3555f4aa0faa928d49944c04ba078441b1780ae4457804700ed0974ed76
+Section: Tweaks
+Description: Utilizes "high current" for Quad-LEDs devices.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/quadhighcurrent.html
+Name: QuadHighCurrent
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/quadhighcurrent.json
+
+Package: com.ps.quadhighcurrent
+Version: 1.1.4
 Architecture: iphoneos-arm64
 Maintainer: PoomSmart
 Installed-Size: 136
@@ -7954,6 +9304,22 @@ Author: PoomSmart
 Depiction: https://poomsmart.github.io/repo/depictions/quadhighcurrent.html
 Name: QuadHighCurrent
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/quadhighcurrent.json
+
+Package: com.ps.quicknotesenabler
+Version: 1.2.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 88
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 16.0), gsc.ipad
+Filename: ./debs/backport/com.ps.quicknotesenabler_1.2.0_iphoneos-arm64e.deb
+Size: 3562
+MD5sum: b5d2977ec8ace5daefb468756b8ec1af
+SHA1: 6fb50e1399fa2cd2b60ce3089769eee9f10e1e8b
+SHA256: 427f77534b16eb21e1de98e751385b1fbe0b90f2fc42eb4e9710ba7b5510fa61
+Section: Tweaks
+Description: Enable Quick Notes on unsupported iPadOS 15 devices.
+Author: PoomSmart
+Name: Quick Notes Enabler
 
 Package: com.ps.quicknotesenabler
 Version: 1.2.0
@@ -8038,6 +9404,27 @@ Size: 4472
 MD5sum: 21f892ed678c4e391262da1a786b9c21
 SHA1: 9925c31f8428b6030a1b0c6c406fd089b23aa447
 SHA256: 11f15d95bdc37f6adce4bccdf05168d7145174f86cd3045c097f3cd5ddec6567
+Section: Tweaks
+Description: Toggles flashlight LEDs while recording video.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/recordntorch.html
+Name: Record 'n' Torch (iOS 11+)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/recordntorch.json
+
+Package: com.ps.recordntorch
+Version: 1.8.5
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), gsc.camera-flash, firmware (<< 27.0) | com.opa334.libundirect (>= 1.1.6)
+Conflicts: org.thebigboss.recordntorch, com.spicat.recordntorch
+Replaces: org.thebigboss.recordntorch, com.spicat.recordntorch
+Provides: org.thebigboss.recordntorch, com.spicat.recordntorch
+Filename: ./debs/camera/com.ps.recordntorch_1.8.5_iphoneos-arm64e.deb
+Size: 6462
+MD5sum: a66ea39505ef595c455b19c12d730893
+SHA1: a61e2701d113d21c2bcebee419eb161e92e33ff1
+SHA256: da890f5c6fe6cd3e62894000c4f6cce3e7cc8a02e07261ea136d33120ef1b198
 Section: Tweaks
 Description: Toggles flashlight LEDs while recording video.
 Author: PoomSmart
@@ -8323,6 +9710,27 @@ Depiction: https://poomsmart.github.io/repo/depictions/recordpause.html
 Name: RecordPause
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/recordpause.json
 
+Package: com.ps.recordpause
+Version: 2.0.7
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 216
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Conflicts: org.thebigboss.recordpause, com.spicat.recordpause
+Replaces: org.thebigboss.recordpause, com.spicat.recordpause
+Provides: org.thebigboss.recordpause, com.spicat.recordpause
+Filename: ./debs/camera/com.ps.recordpause_2.0.7_iphoneos-arm64e.deb
+Size: 11724
+MD5sum: 5f87df9fbfee1e118a33b19bd30aad6b
+SHA1: eecfddfbf4e66d04c7c06097f25b2db75958c39e
+SHA256: dfb20683497ff98ee4c0911d979c6f948db85aedd8b9aa0343b93e8767c2195a
+Section: Tweaks
+Description: Pauses/resumes video recording in iOS Camera app.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/recordpause.html
+Name: RecordPause
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/recordpause.json
+
 Package: com.ps.reducemotionflipswitch
 Version: 1.0.0
 Architecture: iphoneos-arm
@@ -8469,6 +9877,24 @@ Depiction: https://poomsmart.github.io/repo/depictions/replaykitmax.html
 Name: ReplayKit Max
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/replaykitmax.json
 
+Package: com.ps.replaykitmax
+Version: 2.0.1
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 372
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Filename: ./debs/system/com.ps.replaykitmax_2.0.1_iphoneos-arm64e.deb
+Size: 32714
+MD5sum: d6ee4d6dea36a8fa23a2b673b16c18a3
+SHA1: 9b61520c07a00b025fb5e77fdd6910c1c9cfb944
+SHA256: 8676670052a9c79162076e2e1a41fe7a448b12adcb9443f33c6099c85e502e75
+Section: Tweaks
+Description: Records screen without resolution cap.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/replaykitmax.html
+Name: ReplayKit Max
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/replaykitmax.json
+
 Package: com.ps.sfsymbols
 Version: 1.1.0
 Architecture: iphoneos-arm64
@@ -8543,6 +9969,24 @@ Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/sfsymbols.json
 
 Package: com.ps.sfsymbols
 Version: 1.2.1
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 204
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 18.0), com.ps.sfsymbolsassets
+Filename: ./debs/backport/com.ps.sfsymbols_1.2.1_iphoneos-arm64e.deb
+Size: 17004
+MD5sum: ea04f6cd72d3b231a70bcdcb191f7a1b
+SHA1: 5f4bb131d4974b5708af401bcc7522d3acee6dbc
+SHA256: 12e553212e03902e345c5a101eeedf15a733ed0cd485f37eefe92b9cd03f7d28
+Section: Tweaks
+Description: Backports latest SF Symbols to older iOS versions.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/sfsymbols.html
+Name: SFSymbols
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/sfsymbols.json
+
+Package: com.ps.sfsymbols
+Version: 1.2.1
 Architecture: iphoneos-arm
 Maintainer: PoomSmart
 Installed-Size: 204
@@ -8606,6 +10050,24 @@ Size: 55173896
 MD5sum: d7f7ea22dffe357d9b59d62e7770a630
 SHA1: 674ebd247fd3f2fb37d0022aef268f1bdc12e618
 SHA256: d02147f9f379907c09d3b53abb9e0ccc1d23d9d7c3db374de0b1d58866e7adee
+Section: Tweaks
+Description: SF Symbols from the latest iOS version.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/sfsymbols.html
+Name: SFSymbols Assets
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/sfsymbols.json
+
+Package: com.ps.sfsymbolsassets
+Version: 18.6
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 159220
+Depends: firmware (>= 15.0)
+Filename: ./debs/backport/com.ps.sfsymbolsassets_18.6_iphoneos-arm64e.deb
+Size: 57683852
+MD5sum: 405cc277630f9ac80d7350ead15fe1d7
+SHA1: 16557dd29cc82365fafe2102c1fb62227a3e29a3
+SHA256: e8c104732bc356aa19d40cb56070dc986c7fe163f7bb99109efb21f60170a05e
 Section: Tweaks
 Description: SF Symbols from the latest iOS version.
 Author: PoomSmart
@@ -8718,6 +10180,44 @@ Section: Tweaks
 Description: Office 2013-styled cursor animation.
 Author: PoomSmart
 Name: SmoothCursor
+
+Package: com.ps.smoothcursor
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: org.thebigboss.smoothcursor, com.ps.smoothcursorios13
+Replaces: org.thebigboss.smoothcursor, com.ps.smoothcursorios13
+Provides: org.thebigboss.smoothcursor, com.ps.smoothcursorios13
+Filename: ./debs/keyboard/com.ps.smoothcursor_1.0.0_iphoneos-arm64e.deb
+Size: 4882
+MD5sum: 8af7bc42a9582bca76dd41b25ab4196c
+SHA1: 8af4b8eb1f975820a0527fd198a60ee3115029e8
+SHA256: cc911abfe9a63e4680e779014c1f2f6faa12e1754b9ccab4b943997041a5d51b
+Section: Tweaks
+Description: Office 2013-styled cursor animation.
+Author: PoomSmart
+Name: SmoothCursor
+
+Package: com.ps.smoothkb
+Version: 1.0.3
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: org.thebigboss.smoothpop
+Filename: ./debs/keyboard/com.ps.smoothkb_1.0.3_iphoneos-arm64e.deb
+Size: 3600
+MD5sum: 11b79f75d6ca7b7134e1c8fbe3574f12
+SHA1: 603b53e722a153a781aaf8e14b8d5320a93f4af0
+SHA256: ea91f57d2663eaa6fafde6ce1eb8694198928c8b3e0bed96ceb74e4eb228cc42
+Section: Tweaks
+Description: Fade animation across keyboard typing.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/smoothkb.html
+Name: SmoothKB
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/smoothkb.json
 
 Package: com.ps.smoothkb
 Version: 1.0.3
@@ -8849,6 +10349,24 @@ Size: 5160
 MD5sum: f8505084232124b4f19e09334eecd203
 SHA1: 931d7647a7ae661c40a5a53970d2bf477baa5d73
 SHA256: c9a252e6d678b10ffcdfb381b193f3ad1a30c770bd2941eb79105b733911f6aa
+Section: Tweaks
+Description: Takes still images during video recording for iPadOS.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/stillcaptureenabler.html
+Name: Still Capture Enabler (iPadOS 15+)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/stillcaptureenabler.json
+
+Package: com.ps.stillcaptureenabler
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), gsc.ipad, gsc.still-camera | gsc.front-facing-camera
+Filename: ./debs/camera/com.ps.stillcaptureenabler_1.0.1_iphoneos-arm64e.deb
+Size: 5088
+MD5sum: 52f1fcfe7e23c20cde5217f4f5932f48
+SHA1: 66bbbd63f2c7d8accff791f094dff007fbabe134
+SHA256: d226089db3b606ba8e73a14351941a6b1403f8aa16dc8ae61c79c9bee746228a
 Section: Tweaks
 Description: Takes still images during video recording for iPadOS.
 Author: PoomSmart
@@ -9047,6 +10565,27 @@ Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/tapvideoconfig.
 
 Package: com.ps.tapvideoconfig
 Version: 1.0.5
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 172
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 26.0)
+Conflicts: com.spicat.tapvideoconfig
+Replaces: com.spicat.tapvideoconfig
+Provides: com.spicat.tapvideoconfig
+Filename: ./debs/camera/com.ps.tapvideoconfig_1.0.5_iphoneos-arm64e.deb
+Size: 8756
+MD5sum: bcc1c61fcf65e8b0c6f8ce905adf55f2
+SHA1: 47dd5a99dfe40226561ba8feecba72a52a0b92f4
+SHA256: 0de3ef2004769256eaa6521ee1c0bb95abebe660add79c1f7cfed2747c37d01b
+Section: Tweaks
+Description: Changes video configuration directly in iOS Camera app.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/tapvideoconfig.html
+Name: TapVideoConfig
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/tapvideoconfig.json
+
+Package: com.ps.tapvideoconfig
+Version: 1.0.5
 Architecture: iphoneos-arm
 Maintainer: PoomSmart
 Installed-Size: 140
@@ -9095,6 +10634,24 @@ Size: 736
 MD5sum: 8b2b6173ed7054dce8e97d4520c6a42d
 SHA1: 56372b270d389f4fa0ee87e64aa5ea415e639189
 SHA256: fc99bfdafc9d41e8d77519a7a1e5ba4f2874afc713ee6caab44e5b2cb6c70962
+Section: Fonts (EFM)
+Description: Toss Face Emoji Unicode 15.0 (EFM)
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/tossfaceefm.html
+Name: Toss Face Unicode 15.0 (EFM)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/tossfaceefm.json
+
+Package: com.ps.tossfaceefm
+Version: 15.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 0
+Depends: com.ps.efmfontdl, firmware (>= 15.0)
+Filename: ./debs/emojifont/com.ps.tossfaceefm_15.0.0_iphoneos-arm64e.deb
+Size: 768
+MD5sum: 1cb46d8e8af9ef91d5997868124ac8df
+SHA1: 012be97d1be9e4197d31befc4f67acecff584348
+SHA256: 228bdb05ca714de3ce10b847428adfabb45421040ca6775d9c3485077bae038b
 Section: Fonts (EFM)
 Description: Toss Face Emoji Unicode 15.0 (EFM)
 Author: PoomSmart
@@ -9246,6 +10803,24 @@ Depiction: https://poomsmart.github.io/repo/depictions/trollleds.html
 Name: TrollLEDs
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/trollleds.json
 
+Package: com.ps.trollleds
+Version: 1.13.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 260
+Depends: firmware (>= 15.0), firmware (>= 15.0) | org.swift.libswift (>= 5.0), gsc.camera-flash
+Filename: ./debs/camera/com.ps.trollleds_1.13.0_iphoneos-arm64e.deb
+Size: 82518
+MD5sum: 5c86fad3d9df0a141c11e624322e1fd6
+SHA1: 3d27407d68483681b1a5dade7632e30d984e4114
+SHA256: 02316b5febc797a95c382fe351904071bdff3159a8c610ddb243b1e40a9f7581
+Section: Utilities
+Description: Controls flashlight LEDs with eases.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/trollleds.html
+Name: TrollLEDs
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/trollleds.json
+
 Package: com.ps.twemojiefm
 Version: 17.0.0
 Architecture: iphoneos-arm
@@ -9282,6 +10857,24 @@ Depiction: https://poomsmart.github.io/repo/depictions/twemojiefm.html
 Name: Twemoji 17.0 (EFM)
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/twemojiefm.json
 
+Package: com.ps.twemojiefm
+Version: 17.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 0
+Depends: com.ps.efmfontdl, firmware (>= 15.0)
+Filename: ./debs/emojifont/com.ps.twemojiefm_17.0.0_iphoneos-arm64e.deb
+Size: 766
+MD5sum: 185ffa93327587b06254311fe6e247c2
+SHA1: c3c768ecf7b9011c4ae272166788100c0e81f449
+SHA256: b8f4041a3c3f7e83e753abaddfecf420d11d04e2419a3807a72c4995219b3db3
+Section: Fonts (EFM)
+Description: Twemoji Emoji 17.0 (Unicode 17.0) (EFM)
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/twemojiefm.html
+Name: Twemoji 17.0 (EFM)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/twemojiefm.json
+
 Package: com.ps.uncappedavplayer
 Version: 1.0.0
 Architecture: iphoneos-arm64
@@ -9311,6 +10904,24 @@ Size: 3060
 MD5sum: 0d20576000960a672128d4efc30c47a7
 SHA1: a09376ac06d890cc8efac342dfe46a6d9edcac3a
 SHA256: 1188ff135f025bb3d31df9e47914384c3b4da3fba3f3aa6e0565c804cf3789fb
+Section: Tweaks
+Description: Bypasses the 2x playback speed cap in FigStreamPlayer (mediaserverd).
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/uncappedavplayer.html
+Name: UncappedAVPlayer
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/uncappedavplayer.json
+
+Package: com.ps.uncappedavplayer
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 136
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/system/com.ps.uncappedavplayer_1.0.0_iphoneos-arm64e.deb
+Size: 2924
+MD5sum: 46b9496f973e782f965f87da592b5cb5
+SHA1: 78211ba2047c1615f82cbbc8fe1b6ff95cff34e6
+SHA256: 4bb5825517a4f213f3ef72f1c9b6f3900db2f6b0bca8c33881b6475acfc8c633
 Section: Tweaks
 Description: Bypasses the 2x playback speed cap in FigStreamPlayer (mediaserverd).
 Author: PoomSmart
@@ -9390,6 +11001,24 @@ Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/videohfr.json
 
 Package: com.ps.videohfr
 Version: 1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), gsc.still-camera
+Filename: ./debs/camera/com.ps.videohfr_1.0.1_iphoneos-arm64e.deb
+Size: 3994
+MD5sum: 6383e04e265c9c295c637c49fb7db7b1
+SHA1: c03c4da389f00abd1103e34e87144723cd523442
+SHA256: 09f70feeb2f4927289e6aefcd5341f5767cdf259aef6df49249d1a3e04c16d50
+Section: Tweaks
+Description: Uses slo-mo HFR (720p/1080p 120 and 240, 4K120/100) as normal Camera Video.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/videohfr.html
+Name: VideoHFR
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/videohfr.json
+
+Package: com.ps.videohfr
+Version: 1.0.1
 Architecture: iphoneos-arm64
 Maintainer: PoomSmart
 Installed-Size: 168
@@ -9424,6 +11053,22 @@ Section: Addons (Flipswitch)
 Description: Flipswitch toggle for VoiceOver.
 Author: PoomSmart
 Name: VoiceOver Flipswitch
+
+Package: com.ps.watchinstallfix
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 16.0)
+Filename: ./debs/backport/com.ps.watchinstallfix_1.0.1_iphoneos-arm64e.deb
+Size: 3288
+MD5sum: b3c32825c22d7286fa4519bcf5d800f8
+SHA1: ac5e10d834abd5337021bf10a638f548e8c3f5f5
+SHA256: ecf19a147a6f2f7c04220fd761e6eae170eb873f06d19392667705b634310c04
+Section: Tweaks
+Description: Fixes AppStore apps with extensionless Watch app not installable on incompatible devices.
+Author: PoomSmart
+Name: WatchInstallFix
 
 Package: com.ps.watchinstallfix
 Version: 1.0.1
@@ -9490,6 +11135,41 @@ Section: Tweaks
 Description: Ensure WhatsApp recognizes the latest emojis.
 Author: PoomSmart
 Name: WhatsAllEmojis
+
+Package: com.ps.whatsallemojis
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 72
+Depends: mobilesubstrate (>= 0.9.5000), com.ps.emojilibrary, firmware (>= 15.0)
+Conflicts: com.spicat.whatsallemojis
+Filename: ./debs/app/com.ps.whatsallemojis_1.0.0_iphoneos-arm64e.deb
+Size: 2946
+MD5sum: cb0a6d623007b7de51097bec172daf81
+SHA1: 4f47c2b03c5e2ba73eeb85cda224b160ca9def21
+SHA256: d3f34b7e33616da4a6e9d713ae414fd383b4149fb39ab9757df76d2dca02e752
+Section: Tweaks
+Description: Ensure WhatsApp recognizes the latest emojis.
+Author: PoomSmart
+Name: WhatsAllEmojis
+
+Package: com.ps.whatsappefm
+Version: 17.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 0
+Depends: com.ps.efmfontdl, firmware (>= 15.0)
+Filename: ./debs/emojifont/com.ps.whatsappefm_17.0.0_iphoneos-arm64e.deb
+Size: 772
+MD5sum: c710c9922ce206b2c6db45d0c989a675
+SHA1: beb34fe4575d940c58151af3d937836997d023e0
+SHA256: 0993c4defe4b2f2877f7bf1c18dae0979502e98c8aa24ef208c0d13f432ef9f9
+Section: Fonts (EFM)
+Description: WhatsApp Emoji (Unicode 17.0) (EFM)
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/whatsappefm.html
+Name: WhatsApp Emoji Unicode 17.0 (EFM)
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/whatsappefm.json
 
 Package: com.ps.whatsappefm
 Version: 17.0.0
@@ -9682,6 +11362,24 @@ Size: 15342
 MD5sum: e1eb6811b111599c9c1a90218861a415
 SHA1: a38226806be2dfa79788f6f398b4bde43ff5a217
 SHA256: dabe1750753a4386a1dde464e0a50a255dcad54b7edc7adc6eb0342ab796867b
+Section: Tweaks
+Description: Auto-selects the video quality of choice in iOS YouTube app.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/youchoosequality.html
+Name: YouChooseQuality
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/youchoosequality.json
+
+Package: com.ps.youchoosequality
+Version: 1.0.12
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 208
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/youtube/youchoosequality/com.ps.youchoosequality_1.0.12_iphoneos-arm64e.deb
+Size: 15224
+MD5sum: bdeec44f758d588e48db98eb79c69999
+SHA1: 67d0b055b792b743f66334fa0ebbcc4f1172352c
+SHA256: 536e25035ebec7055c509a163f529ea056926e6a93509211558c8bd470e5f949
 Section: Tweaks
 Description: Auto-selects the video quality of choice in iOS YouTube app.
 Author: PoomSmart
@@ -9979,6 +11677,22 @@ Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/youchoosequalit
 
 Package: com.ps.yougetcaption
 Version: 1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 188
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), com.ps.ytvideooverlay (>= 2.0.0)
+Filename: ./debs/youtube/yougetcaption/com.ps.yougetcaption_1.0.1_iphoneos-arm64e.deb
+Size: 10044
+MD5sum: c28e868c13400811e8f19c64528897cc
+SHA1: e65928d4cfbfbca77802be707beddb8a80f0981f
+SHA256: 40298cef273d2c24a2ea5ec718420212f605bb99a059ced010f8b8e2abdb150d
+Section: Tweaks
+Description: Views and copies caption from YouTube videos.
+Author: PoomSmart
+Name: YouGetCaption
+
+Package: com.ps.yougetcaption
+Version: 1.0.1
 Architecture: iphoneos-arm64
 Maintainer: PoomSmart
 Installed-Size: 188
@@ -10020,6 +11734,24 @@ Size: 8296
 MD5sum: e4076b039055edfc4a37d0ccba14ca27
 SHA1: 5f3d61363b237a261bd07be4a6ee16f7adb80083
 SHA256: af1fc9faef8521a282be66ea472bf53d591a1e7a9a26132d265f79b05d7514f9
+Section: Tweaks
+Description: Enable native PiP in iOS YouTube Music app.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/youmusicpip.html
+Name: YouMusicPiP
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/youmusicpip.json
+
+Package: com.ps.youmusicpip
+Version: 1.1.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 72
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (>= 15.0) | gsc.ipad | com.cabralcole.forceinpicture | com.ps.forceinpicture
+Filename: ./debs/youtube/youmusicpip/com.ps.youmusicpip_1.1.0_iphoneos-arm64e.deb
+Size: 8302
+MD5sum: 50c63ab0fca6cdc65dfa5093d31b615a
+SHA1: 93b3e0c703019aed1143d3a30d3ccd3a63eac9f4
+SHA256: 8ec52cd9a11757eacbb05df53bfddb19485310b8fad6fd9b5749d52829e33cc8
 Section: Tweaks
 Description: Enable native PiP in iOS YouTube Music app.
 Author: PoomSmart
@@ -10254,6 +11986,24 @@ Size: 6198
 MD5sum: 151fc1b208fa9105da9f6d74c0069029
 SHA1: 6501bf2a689b1d75317249dbf676b25bd4ffdc12
 SHA256: 27b098f4ac4da14b8ca719f70eff5432bdd41885160a47e799958577acd744ae
+Section: Tweaks
+Description: Mutes/unmutes videos in YouTube directly.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/youmute.html
+Name: YouMute
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/youmute.json
+
+Package: com.ps.youmute
+Version: 1.4.1
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 128
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), com.ps.ytvideooverlay (>= 2.3.2)
+Filename: ./debs/youtube/youmute/com.ps.youmute_1.4.1_iphoneos-arm64e.deb
+Size: 5948
+MD5sum: 6aa026c902a33f745f933a91c3ec0806
+SHA1: 4e632cd22f2826f48d2616b7d5c6902f46a08482
+SHA256: e8bcf5af1441489031c5167c450944c13c93e98007f6165c7a6ff5b26f9f62f7
 Section: Tweaks
 Description: Mutes/unmutes videos in YouTube directly.
 Author: PoomSmart
@@ -11138,6 +12888,27 @@ Name: YouPiP
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/youpip.json
 
 Package: com.ps.youpip
+Version: 1.13.1
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 216
+Depends: mobilesubstrate, com.ps.ytvideooverlay (>= 2.0.0), firmware (>= 15.0), firmware (>= 15.0) | gsc.ipad | com.ps.forceinpicture (>= 1.0.1)
+Conflicts: com.spicat.youpip
+Replaces: com.spicat.youpip
+Provides: com.spicat.youpip
+Filename: ./debs/youtube/youpip/com.ps.youpip_1.13.1_iphoneos-arm64e.deb
+Size: 29808
+MD5sum: 58c38cb17e74bee759b054950f09243f
+SHA1: af21e0c3e33adf04a028ea237eb4d673605e5991
+SHA256: 0b74a53d214e3ac53d3070e0ff86a09d80498c70795e2b5e70dc759500e297f9
+Section: Tweaks
+Description: Enables native PiP in iOS YouTube app.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/youpip.html
+Name: YouPiP
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/youpip.json
+
+Package: com.ps.youpip
 Version: 1.8.19
 Architecture: iphoneos-arm
 Maintainer: PoomSmart
@@ -11580,6 +13351,42 @@ Author: PoomSmart
 Depiction: https://poomsmart.github.io/repo/depictions/youquality.html
 Name: YouQuality
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/youquality.json
+
+Package: com.ps.youquality
+Version: 1.3.8
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 128
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), com.ps.ytvideooverlay (>= 2.1.1)
+Filename: ./debs/youtube/youquality/com.ps.youquality_1.3.8_iphoneos-arm64e.deb
+Size: 6584
+MD5sum: d78a9abbe914939206a820a10935c61b
+SHA1: 8b36973f0edeb5c5f19903e22c3fe68627b1ae9c
+SHA256: 80501aed9dcfb6159cff87a3c92d67b19198adaf105d8740336993bc1f177471
+Section: Tweaks
+Description: Views/changes video quality in iOS YouTube app faster.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/youquality.html
+Name: YouQuality
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/youquality.json
+
+Package: com.ps.youremembercaption
+Version: 1.1.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 72
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/youtube/com.ps.youremembercaption_1.1.0_iphoneos-arm64e.deb
+Size: 3090
+MD5sum: 6461bf5b9d038e71d6710c9074726c65
+SHA1: cea1ff9eb50f4ec1f6ec1688e81a07e2d9981d83
+SHA256: b990c315e4f2cf91875dec1d158d0b833820e2c3371e0667bbc8bd57c7f4c2a4
+Section: Tweaks
+Description: Makes YouTube remember your video caption setting.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/youremembercaption.html
+Name: YouRememberCaption
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/youremembercaption.json
 
 Package: com.ps.youremembercaption
 Version: 1.1.0
@@ -12168,6 +13975,24 @@ Size: 37798
 MD5sum: eeb2439a67c88971c0119780f161e647
 SHA1: cb10d5efdd6a05004a4073f930ad291779d2e2d4
 SHA256: 49aa956f45bf4e023ecc0ef41b99d2c434851c01b73c0f59c65abad82e2ef380
+Section: Tweaks
+Description: Customizes YouTube video slider and scrubber.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/youslider.html
+Name: YouSlider
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/youslider.json
+
+Package: com.ps.youslider
+Version: 1.4.1
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 240
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), ws.hbang.alderis (>= 1.2)
+Filename: ./debs/youtube/youslider/com.ps.youslider_1.4.1_iphoneos-arm64e.deb
+Size: 37480
+MD5sum: 8649613393be4aef340d730b4e15ad5d
+SHA1: 67f5ca0b531812692bf9d7e6900818909a7d320b
+SHA256: ae83004a35bc8a26a88bd7d6f8d9a9c677a6f2aa91faabe7e8a6bd5f92e9adb3
 Section: Tweaks
 Description: Customizes YouTube video slider and scrubber.
 Author: PoomSmart
@@ -13061,6 +14886,25 @@ Depiction: https://poomsmart.github.io/repo/depictions/youspeed.html
 Name: YouSpeed
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/youspeed.json
 
+Package: com.ps.youspeed
+Version: 1.8.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 224
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), com.ps.ytvideooverlay (>= 2.2.0)
+Conflicts: com.lyvendia.ytspeed
+Filename: ./debs/youtube/youspeed/com.ps.youspeed_1.8.0_iphoneos-arm64e.deb
+Size: 23676
+MD5sum: 81e95e08822bf65b72d117280b802f55
+SHA1: d291fb6425c0f0be39eb1c578acdb54a159c3bc9
+SHA256: 0a920022141077e7d95ddce3a61bb435a1683701a4f8f9e612e38262db0c986e
+Section: Tweaks
+Description: Views/changes video speed in iOS YouTube app faster, and more speed options.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/youspeed.html
+Name: YouSpeed
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/youspeed.json
+
 Package: com.ps.ytabconfig
 Version: 1.6.0
 Architecture: iphoneos-arm64
@@ -13567,6 +15411,24 @@ Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytabconfig.json
 
 Package: com.ps.ytabconfig
 Version: 1.9.2
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 164
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/youtube/ytabconfig/com.ps.ytabconfig_1.9.2_iphoneos-arm64e.deb
+Size: 27458
+MD5sum: 799a052425d4f877ffdc1fcccbca2f26
+SHA1: cea5117411e89c54f4bda7e39c1f506d35d25bda
+SHA256: 41ea4836efc9b921a5a182eb65f54ca826a92be4dcb7df5b757a03ba99c88e90
+Section: Tweaks
+Description: Configures A/B features in iOS YouTube app.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/ytabconfig.html
+Name: YTABConfig
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytabconfig.json
+
+Package: com.ps.ytabconfig
+Version: 1.9.2
 Architecture: iphoneos-arm64
 Maintainer: PoomSmart
 Installed-Size: 164
@@ -13600,6 +15462,24 @@ Author: PoomSmart
 Depiction: https://poomsmart.github.io/repo/depictions/ytabconfig.html
 Name: YTABConfig
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytabconfig.json
+
+Package: com.ps.ytabconfigreset
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 72
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/youtube/ytabconfig/com.ps.ytabconfigreset_1.0.0_iphoneos-arm64e.deb
+Size: 3274
+MD5sum: 99a2c069f8a1a6d89079ace4226cae76
+SHA1: 733c316c05231702500b573e009b90a41d7477b1
+SHA256: 64c5074cb682a391752941de772b4cff46412e64db550ea2352c3168d50b56d4
+Section: Tweaks
+Description: Reset all A/B flags in YTABConfig on YouTube app launch.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/ytabconfigreset.html
+Name: YTABConfig Reset
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytabconfigreset.json
 
 Package: com.ps.ytabconfigreset
 Version: 1.0.0
@@ -13696,6 +15576,25 @@ Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytabgoodies.jso
 
 Package: com.ps.ytabgoodies
 Version: 1.0.7
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 72
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Conflicts: com.ps.ytsystemappearance, com.ps.youarethere
+Filename: ./debs/youtube/ytabgoodies/com.ps.ytabgoodies_1.0.7_iphoneos-arm64e.deb
+Size: 2652
+MD5sum: 6a6b6381db810015e5401477825c1187
+SHA1: f294792397ca79bb6daf988f886491c5d11c97b7
+SHA256: 380b99b98c31c5e7f7f5c76d2f544d48eb6b2078c1f982b2f2e39c1309796738
+Section: Tweaks
+Description: Enforces useful YouTube features that are otherwise 50/50 available to you.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/ytabgoodies.html
+Name: YTABGoodies
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytabgoodies.json
+
+Package: com.ps.ytabgoodies
+Version: 1.0.7
 Architecture: iphoneos-arm64
 Maintainer: PoomSmart
 Installed-Size: 72
@@ -13749,6 +15648,24 @@ Depiction: https://poomsmart.github.io/repo/depictions/ytanotherminiplayer.html
 Name: YTAnotherMiniplayer
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytanotherminiplayer.json
 
+Package: com.ps.ytanotherminiplayer
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 72
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/youtube/com.ps.ytanotherminiplayer_1.0.0_iphoneos-arm64e.deb
+Size: 2338
+MD5sum: 668bd0c126a5def253b52f94ad947e57
+SHA1: dc685ab310c8754dbd3b3df3fd4b33713ab9aab6
+SHA256: 886232991d42d36916a8977a7f7f43fe7055d9e00e6d07e0b28cbeb23fc74224
+Section: Tweaks
+Description: Uses an alternative YouTube miniplayer style.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/ytanotherminiplayer.html
+Name: YTAnotherMiniplayer
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytanotherminiplayer.json
+
 Package: com.ps.ytautofullscreen
 Version: 1.0.4
 Architecture: iphoneos-arm64
@@ -13760,6 +15677,24 @@ Size: 2874
 MD5sum: 6ea3333bd272af4688fe7d4d4871d037
 SHA1: 29a44941418b6b3462f4a7f99b0b136c590bca24
 SHA256: 54ca41e0b5d92874b91d6d475c658c8724787531f1e5213d6132ff4635b0ef2a
+Section: Tweaks
+Description: Automatically play videos in full screen.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/ytautofullscreen.html
+Name: YTAutoFullScreen
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytautofullscreen.json
+
+Package: com.ps.ytautofullscreen
+Version: 1.0.4
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 56
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/youtube/com.ps.ytautofullscreen_1.0.4_iphoneos-arm64e.deb
+Size: 2828
+MD5sum: b6e80530359c1dc0f03ff17f5b4a2b0e
+SHA1: b1d1303452a0ee46a2d586ffcb38f3352e39d77a
+SHA256: 2f9c7caa4eed5dd8c8b1bbbaecbe70787a4a9abf614824556075e444109f756f
 Section: Tweaks
 Description: Automatically play videos in full screen.
 Author: PoomSmart
@@ -13823,6 +15758,24 @@ Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytclassicvideoq
 
 Package: com.ps.ytclassicvideoquality
 Version: 1.5.3
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 72
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/youtube/ytclassicvideoquality/com.ps.ytclassicvideoquality_1.5.3_iphoneos-arm64e.deb
+Size: 4288
+MD5sum: 38693de84a6629d034153948804046bb
+SHA1: b8f85385f90dc3a531d63294eae55c8e141edbec
+SHA256: 6a0e2dff01443b86f537e33df4c2c229e99cdd59be3b5d817f806ff7a472cdab
+Section: Tweaks
+Description: Reverts to the original video quality selector in YouTube app.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/ytclassicvideoquality.html
+Name: YTClassicVideoQuality
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytclassicvideoquality.json
+
+Package: com.ps.ytclassicvideoquality
+Version: 1.5.3
 Architecture: iphoneos-arm
 Maintainer: PoomSmart
 Installed-Size: 56
@@ -13856,6 +15809,22 @@ Author: PoomSmart
 Depiction: https://poomsmart.github.io/repo/depictions/ytclassicvideoquality.html
 Name: YTClassicVideoQuality
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytclassicvideoquality.json
+
+Package: com.ps.ytdarker
+Version: 1.0.3
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 72
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/youtube/com.ps.ytdarker_1.0.3_iphoneos-arm64e.deb
+Size: 2978
+MD5sum: e49f6b52151af73f70cb37448233460c
+SHA1: fbddd189545bfe7372d73743ce242227c9c1552b
+SHA256: 61f26747f8ff60b28a624963dfb09d222470ab08a132108cd3b4dc37ff097917
+Section: Tweaks
+Description: Enable native darker dark mode on YouTube.
+Author: PoomSmart
+Name: YTDarker
 
 Package: com.ps.ytdarker
 Version: 1.0.3
@@ -14276,6 +16245,24 @@ Size: 564642
 MD5sum: 34a771b61bef45830b4cbd5b7d97166b
 SHA1: 76351d276f7b409d5fa64d1c64afeb7c0643745b
 SHA256: 9a9108cfe18f0b3a1910ef9b709d88c169e6e8f4c221f11215f7dd0111ce9b78
+Section: Tweaks
+Description: Makes old YouTube versions work again.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/ytlegacy.html
+Name: YouTube Legacy
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytlegacy.json
+
+Package: com.ps.ytlegacy
+Version: 1.15.1
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 5672
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), com.ps.youspeed | firmware (>= 15.0), com.ps.ytclassicvideoquality | firmware (>= 15.0), weeb.lillie.youtubedislikesreturn (>= 1.13.9) | firmware (>= 15.0)
+Filename: ./debs/youtube/ytlegacy/com.ps.ytlegacy_1.15.1_iphoneos-arm64e.deb
+Size: 564926
+MD5sum: 149b1e0e5ba7bdf9d3f2ee87109699a6
+SHA1: 4b74e778200cee08ef7f9195d1be2876199cb282
+SHA256: 0effcfc42182f4c536f03b8c094704322468c209fe06785a2d75f3ace693d0d0
 Section: Tweaks
 Description: Makes old YouTube versions work again.
 Author: PoomSmart
@@ -15057,6 +17044,24 @@ Depiction: https://poomsmart.github.io/repo/depictions/ytmabconfig.html
 Name: YTMABConfig
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytmabconfig.json
 
+Package: com.ps.ytmabconfig
+Version: 1.1.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 160
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/youtube/ytmabconfig/com.ps.ytmabconfig_1.1.0_iphoneos-arm64e.deb
+Size: 22124
+MD5sum: e174e7c17a20e1c85f22826e6e084c9d
+SHA1: 1d598cfc9c6f0b9eb5a3449be3bb2e911d97c13c
+SHA256: 7926fe2de0575e721444eb912cbb87f2f3d6a9660fc570dd077e6599f681d474
+Section: Tweaks
+Description: Configure A/B features in iOS YouTube Music app.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/ytmabconfig.html
+Name: YTMABConfig
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytmabconfig.json
+
 Package: com.ps.ytnochecklocalnetwork
 Version: 1.0.0
 Architecture: iphoneos-arm
@@ -15086,6 +17091,24 @@ Size: 2756
 MD5sum: 99e24de35c9193d74d7af3aac5edc89d
 SHA1: 23655930353f54c220f8b934fd26f275f46e920b
 SHA256: efa7adf06fe6287307f00be94df2fffb1779f41b35e00301661e6711c68fe35a
+Section: Tweaks
+Description: Remove "Include paid promotion" banner from videos on YouTube app.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/ytnopaidpromo.html
+Name: YTNoPaidPromo
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytnopaidpromo.json
+
+Package: com.ps.ytnopaidpromo
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 72
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/youtube/com.ps.ytnopaidpromo_1.0.0_iphoneos-arm64e.deb
+Size: 2832
+MD5sum: 5f09cfc1ecd59e6e5fb16fc4b707f576
+SHA1: bf27c3042d50c808b57cfdbedb338e778f2d5b1c
+SHA256: 7b71ca1620f1f96322086f27b96eee89813196eb7cc29b1e39e0345701d2bcc6
 Section: Tweaks
 Description: Remove "Include paid promotion" banner from videos on YouTube app.
 Author: PoomSmart
@@ -15147,6 +17170,24 @@ Depiction: https://poomsmart.github.io/repo/depictions/ytreexplore.html
 Name: YTReExplore
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytreexplore.json
 
+Package: com.ps.ytreexplore
+Version: 1.0.4
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 72
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/youtube/com.ps.ytreexplore_1.0.4_iphoneos-arm64e.deb
+Size: 3680
+MD5sum: 3a2064686ad01be0d9a3e28b6ea84ac2
+SHA1: 5de990cc4ab676bcc16ac3d4dab2ce6ba7337631
+SHA256: 4204821d7365b0b828b6cce0e729509f628ed28b5465233c2b3d516a7702719b
+Section: Tweaks
+Description: Removes Shorts tab and replaces with Explore tab in YouTube app.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/ytreexplore.html
+Name: YTReExplore
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytreexplore.json
+
 Package: com.ps.ytshortsprogress
 Version: 1.0.3
 Architecture: iphoneos-arm
@@ -15183,6 +17224,24 @@ Depiction: https://poomsmart.github.io/repo/depictions/ytshortsprogress.html
 Name: YTShortsProgress
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytshortsprogress.json
 
+Package: com.ps.ytshortsprogress
+Version: 1.0.3
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 72
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/youtube/com.ps.ytshortsprogress_1.0.3_iphoneos-arm64e.deb
+Size: 2636
+MD5sum: 8bf53e51878a4cd9239e9bb19774997a
+SHA1: 4187ea81bfaaccf6dfccb65b5c9c438137683e19
+SHA256: 14f4c85719b486ae7a19df0ee3f70454b9be2d11a3b0e390726216d68d016fde
+Section: Tweaks
+Description: Enable YouTube shorts progress/scrubber.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/ytshortsprogress.html
+Name: YTShortsProgress
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytshortsprogress.json
+
 Package: com.ps.ytsilentvote
 Version: 1.0.1
 Architecture: iphoneos-arm
@@ -15194,6 +17253,24 @@ Size: 2762
 MD5sum: e709b534440f04c94eed74e4962b34bd
 SHA1: ff81cf249676c49257e2835794fed93f15270e89
 SHA256: 1e43cb7c8ba44b8ae2ec9bec8bc1d787302f719e6b3259a76d64cfe8ee775aa6
+Section: Tweaks
+Description: No messages will pop up as you like/dislike videos.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/ytsilentvote.html
+Name: YTSilentVote
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytsilentvote.json
+
+Package: com.ps.ytsilentvote
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 72
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/youtube/com.ps.ytsilentvote_1.0.1_iphoneos-arm64e.deb
+Size: 2756
+MD5sum: 464656cef88306543500fd63e4c803f0
+SHA1: c69bcab49b26b0d9bd2efa6b9f6bc91de58bf19c
+SHA256: db61a444bed5ba13690cd77a6979ab50241dc30c1278233e8c97da0c78cc84a3
 Section: Tweaks
 Description: No messages will pop up as you like/dislike videos.
 Author: PoomSmart
@@ -16139,6 +18216,24 @@ Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytuhd.json
 
 Package: com.ps.ytuhd
 Version: 2.7.2
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 1212
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), com.opa334.libundirect (>= 1.1.6)
+Filename: ./debs/youtube/ytuhd/com.ps.ytuhd_2.7.2_iphoneos-arm64e.deb
+Size: 413586
+MD5sum: 162f7ec4e493a7d4d0a79e586edafc8e
+SHA1: 6856a679a325e0f94a167abd9090f93e950cec0f
+SHA256: 9469026568f2b523061525ac58dc4411548a383cdbca0e3fc25daf10db4e50b8
+Section: Tweaks
+Description: Unlocks 1440p and 2160p resolutions in iOS YouTube app.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/ytuhd.html
+Name: YTUHD
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytuhd.json
+
+Package: com.ps.ytuhd
+Version: 2.7.2
 Architecture: iphoneos-arm
 Maintainer: PoomSmart
 Installed-Size: 1196
@@ -16445,6 +18540,23 @@ Description: Removes Shorts from YouTube app's feed.
 Author: PoomSmart
 Name: YTUnShorts
 
+Package: com.ps.ytunshorts
+Version: 1.3.1
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 56
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), com.ps.ytreexplore
+Conflicts: com.ps.ytshortsprogress, com.miro.ytnoshorts
+Filename: ./debs/youtube/ytunshorts/com.ps.ytunshorts_1.3.1_iphoneos-arm64e.deb
+Size: 3308
+MD5sum: 14197c7e0824b677755497fa690051dc
+SHA1: 189f762aa370d16e4559c86b627c89d99d63e109
+SHA256: 2bfb77fb8bc10bcb51b90c015a9d2398fb52f8aab26e3fbe6e96ef8cc7b20e6d
+Section: Tweaks
+Description: Removes Shorts from YouTube app's feed.
+Author: PoomSmart
+Name: YTUnShorts
+
 Package: com.ps.ytvideoerroralert
 Version: 1.0.2
 Architecture: iphoneos-arm64
@@ -16456,6 +18568,22 @@ Size: 3112
 MD5sum: b2ca67e5d8f0ee1db8b3ce6cf76fb56a
 SHA1: abef0ff348a7c0e4191d2696a9ff0c421194fb15
 SHA256: ba546bb7eefb7b2ddf81e26c21f4db067b5b3d8dfdfe1576d5fc5e50c61173d7
+Section: Tweaks
+Description: Alert you with exact details when YouTube video error occurred.
+Author: PoomSmart
+Name: YTVideoErrorAlert
+
+Package: com.ps.ytvideoerroralert
+Version: 1.0.2
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 72
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/youtube/com.ps.ytvideoerroralert_1.0.2_iphoneos-arm64e.deb
+Size: 3052
+MD5sum: 12bb08cee5bf4a780e36619b27c5865c
+SHA1: c2ff1bd91248d7ef367f8d282a12f7ba2b563f7b
+SHA256: 5f212a41e727a8ef844990032e0b83e046d40cb149ab9eae29f782f72d9f1426
 Section: Tweaks
 Description: Alert you with exact details when YouTube video error occurred.
 Author: PoomSmart
@@ -17082,6 +19210,24 @@ Size: 16928
 MD5sum: 99b409e6a405c1640b2486096f105fea
 SHA1: d4a5be8a819f3951376d2c21b22b0f8b11caecef
 SHA256: d3fd8dda3bbdc989fbaf93f4dddf1887431f8aadb85d520410a71af33dc2def1
+Section: Tweaks
+Description: A helper tweak to add buttons on YouTube video overlay.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/ytvideooverlay.html
+Name: YTVideoOverlay
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytvideooverlay.json
+
+Package: com.ps.ytvideooverlay
+Version: 2.3.12
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 152
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/youtube/ytvideooverlay/com.ps.ytvideooverlay_2.3.12_iphoneos-arm64e.deb
+Size: 17038
+MD5sum: 0fbfa1a27dde0f891946e155930965a1
+SHA1: 67c340f20ff7198168a84503f937ae71f2717fbd
+SHA256: 691723d080eb7fae5054f43e25cb110c7433d0d481b93f8800776ef0e6fb2f13
 Section: Tweaks
 Description: A helper tweak to add buttons on YouTube video overlay.
 Author: PoomSmart
@@ -17973,6 +20119,24 @@ Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytx.json
 
 Package: com.ps.ytx
 Version: 1.7.24
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 72
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), com.ps.ytabgoodies
+Filename: ./debs/youtube/ytx/com.ps.ytx_1.7.24_iphoneos-arm64e.deb
+Size: 6266
+MD5sum: e241bc304292a64cfa6ea327471e62cc
+SHA1: 5c494dba4f3e983e19af74198875423b3b198962
+SHA256: fc0239181babd96779ccd410c180f6a5503c522b4eda3f42868c51718733e988
+Section: Tweaks
+Description: A YouTube improvement tweak.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/ytx.html
+Name: YouTube X
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/ytx.json
+
+Package: com.ps.ytx
+Version: 1.7.24
 Architecture: iphoneos-arm
 Maintainer: PoomSmart
 Installed-Size: 56
@@ -18319,6 +20483,24 @@ Depiction: https://poomsmart.github.io/repo/depictions/emojiskinprefs.html
 Name: EmojiSkinPrefs
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojiskinprefs.json
 
+Package: com.vxbakerxv.emojiskinprefs
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 188
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.ps.emojilibrary (>= 1.6.0)
+Filename: ./debs/emojiport/com.vxbakerxv.emojiskinprefs_1.0.1_iphoneos-arm64e.deb
+Size: 15158
+MD5sum: 6cce7bca019b8c9e99bd5dbff10718e9
+SHA1: 8ed566e2c06125956bc37e2b5c2ecae04f8f24cb
+SHA256: 7d02d09a7a776bdb71bdaf3de3ba435fd1cdbc33c4c773b9e280d814f64b0038
+Section: Tweaks
+Description: Defaults emoji skin tone.
+Author: PoomSmart & vXBaKeRXv
+Depiction: https://poomsmart.github.io/repo/depictions/emojiskinprefs.html
+Name: EmojiSkinPrefs
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/emojiskinprefs.json
+
 Package: daniel.analytics
 Version: 0.0.1
 Architecture: iphoneos-arm64
@@ -18420,6 +20602,24 @@ Size: 3156
 MD5sum: 678f2437e39525fc65bcd8ac3ecf86a7
 SHA1: 894bc7d63950c36027d44c7eb9fe3f69ed53a68c
 SHA256: 3ed6779bba2243018fdb99a6e70daf7074abe0f62ab10c5e6b81705571e0584b
+Section: Tweaks
+Description: Enables various enhancements within stock iOS crashlogs
+Author: daniel & PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/osanalytics.html
+Name: OSAnalytics
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/osanalytics.json
+
+Package: daniel.analytics
+Version: 0.0.4
+Architecture: iphoneos-arm64e
+Maintainer: daniel & PoomSmart
+Installed-Size: 136
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/system/daniel.analytics_0.0.4_iphoneos-arm64e.deb
+Size: 2892
+MD5sum: 2defe5caf7456a69feac1f3635837c8e
+SHA1: f6cbf04468dc7323bee3e45dfc487c7fc2b2ef0c
+SHA256: 1fbb77d5b9c4171620bffa46fd0fde30353107cee8e7ff852efa0e9f976678c8
 Section: Tweaks
 Description: Enables various enhancements within stock iOS crashlogs
 Author: daniel & PoomSmart
