@@ -9370,6 +9370,42 @@ Depiction: https://poomsmart.github.io/repo/depictions/videohfr.html
 Name: VideoHFR
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/videohfr.json
 
+Package: com.ps.videohfr
+Version: 1.0.1
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Installed-Size: 200
+Depends: mobilesubstrate, firmware (>= 9.0), gsc.still-camera
+Filename: ./debs/camera/com.ps.videohfr_1.0.1_iphoneos-arm.deb
+Size: 5288
+MD5sum: cdb69beec5789ffc1fc3c76f7a62de72
+SHA1: 2f6517e183c20d809676cd976840b88d6c0efc48
+SHA256: 5494c15b654b2cf5068ac9253dda0bd8b22915bcb6247103954a7968e2dc520a
+Section: Tweaks
+Description: Uses slo-mo HFR (720p/1080p 120 and 240, 4K120/100) as normal Camera Video.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/videohfr.html
+Name: VideoHFR
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/videohfr.json
+
+Package: com.ps.videohfr
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: PoomSmart
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 9.0), gsc.still-camera
+Filename: ./debs/camera/com.ps.videohfr_1.0.1_iphoneos-arm64.deb
+Size: 4044
+MD5sum: e5cbfe67a1abfb77a79b33e86b16955d
+SHA1: e245915683f84401aa5071e0bb8eebcdd1156b82
+SHA256: f30ccf1cbe9ec56fdc4241153b3ebbb9aeabaa6876d6943190c7ee7879e200e3
+Section: Tweaks
+Description: Uses slo-mo HFR (720p/1080p 120 and 240, 4K120/100) as normal Camera Video.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/videohfr.html
+Name: VideoHFR
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/videohfr.json
+
 Package: com.ps.voiceoverflipswitch
 Version: 1.0.0
 Architecture: iphoneos-arm
