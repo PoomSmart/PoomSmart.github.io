@@ -275,5 +275,17 @@
         "details": "Initial release."
       }
     ]
+  },
+  {
+    "file": "dualcaptureenabler",
+    "title": "Dual Capture Enabler",
+    "ios": "[26.0,)",
+    "description": "<p>Enables Dual Capture video in the Camera app on iOS 26 and later, including iPhone models Apple does not list for Dual Capture.</p><br/><p>Open Camera, select Video mode, tap the Camera Controls button, then tap Dual Capture.</p>",
+    "changes": [
+      {
+        "version": "1.0.0",
+        "details": "Initial release."
+      }
+    ]
   }
 ]

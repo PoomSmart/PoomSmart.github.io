@@ -2240,6 +2240,42 @@ Description: Hide *-arm64(e) packages from Cydia.
 Author: PoomSmart
 Name: cyarchfix
 
+Package: com.ps.dualcaptureenabler
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: PoomSmart
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 26.0)
+Filename: ./debs/camera/com.ps.dualcaptureenabler_1.0.0_iphoneos-arm64.deb
+Size: 4684
+MD5sum: 7c2bb6c02cabc6f60a177a8ebe78796c
+SHA1: 1d19dd0c2377f899146c4498a4e25073d54c989c
+SHA256: 15bd7e04a7954c39b9edc613291242515dafa9e3d37ef4cb33f379c81ca31284
+Section: Tweaks
+Description: Enables Dual Capture video on iOS 26 and later.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/dualcaptureenabler.html
+Name: Dual Capture Enabler
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/dualcaptureenabler.json
+
+Package: com.ps.dualcaptureenabler
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: PoomSmart
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 26.0)
+Filename: ./debs/camera/com.ps.dualcaptureenabler_1.0.0_iphoneos-arm64e.deb
+Size: 4624
+MD5sum: 9516749485a7d7903b09d1ff0cfaa7f1
+SHA1: ddd8db75788cf6f03210007fa270f3fdf39f0468
+SHA256: 60ea7527d0f898e656b264c825aee09482475a365b336014816c0408a3dd128a
+Section: Tweaks
+Description: Enables Dual Capture video on iOS 26 and later.
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/dualcaptureenabler.html
+Name: Dual Capture Enabler
+Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/dualcaptureenabler.json
+
 Package: com.ps.efmfontdl
 Version: 1.0.4-2
 Architecture: iphoneos-arm64
